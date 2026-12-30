@@ -1,0 +1,294 @@
+{
+  "study": "H01",
+  "reference_commit": "7c9876ab5320dbbfa494f9a397beda354d315811",
+  "inputs_sha256": {
+    "control/design.json": "15fa092afaab253eb042aa00ceb31b41beec556cb89bef91612bb8c396c2ceff",
+    "control/Bench.java": "1b842aa3b539e5bc47c866a8ea7168cae4c4bfbcb941bf94b5591a4adf536e32",
+    "generated/cad/Lezhandr_R10_core.step": "6f24362ad6d2fa25eb2ce582a382824360fa5465cbc202b13a2fee322782d1fa",
+    "generated/P2/seams.json": "32597297de3f03c270df80ad435944866f202b109ab712d7dd8f34c494e00d26",
+    "generated/P2/pieces.json": "2426f8b2f5fa1660de9196d2f84a4b1f1033bfed882b75269c78d639bc43f35e",
+    "poses.py": "a4672832103f4cc156a209391e8e8e476b070469a4be8ae97bf904162dc42bd4"
+  },
+  "human_heating_authorized": false,
+  "hardware_tested": false,
+  "certified": false,
+  "numerics": {
+    "back": {
+      "uniform_infinite_H_O_C": [
+        49.74272789623103,
+        37.77749507738022
+      ],
+      "spectral_finite_H_O_C": [
+        49.66874968076105,
+        37.7566949589788
+      ],
+      "spectral_max_delta_K": 0.00021197923894789028,
+      "max_peak_change_125ms_K": 0.001959509999998943,
+      "max_peak_change_2_5mm_K": 0.024480849999996224
+    },
+    "seat": {
+      "uniform_infinite_H_O_C": [
+        59.07118846284073,
+        40.44094431259893
+      ],
+      "spectral_finite_H_O_C": [
+        58.80746843609461,
+        40.36638017023884
+      ],
+      "spectral_max_delta_K": 0.00026278390539147267,
+      "max_peak_change_125ms_K": 0.0034862800000041716,
+      "max_peak_change_2_5mm_K": 0.03627911000000239
+    }
+  },
+  "transient_cases": 96,
+  "electrical_cases": 4416,
+  "contradictory_zero_commands": 672,
+  "max_energy_residual_J_rounded": 0.0,
+  "air_no_heater_cases": 81,
+  "connector_cases": 21,
+  "selected_results": {
+    "seat": {
+      "reference": {
+        "peak_H_C": 30.5589,
+        "peak_O_C": 32.3,
+        "ntc_at_H_peak_C": 30.3102,
+        "cut_s": 1800.0,
+        "energy_Wh": 1.5227
+      },
+      "winter": {
+        "peak_H_C": 29.9656,
+        "peak_O_C": 32.1293,
+        "ntc_at_H_peak_C": 29.5104,
+        "cut_s": 1800.0,
+        "energy_Wh": 3.0408
+      },
+      "preheat": {
+        "peak_H_C": 29.3788,
+        "peak_O_C": 22.6756,
+        "ntc_at_H_peak_C": 29.0171,
+        "cut_s": 600.0,
+        "energy_Wh": 1.3792
+      },
+      "patch2": {
+        "peak_H_C": 34.0648,
+        "peak_O_C": 32.9406,
+        "ntc_at_H_peak_C": 29.0797,
+        "cut_s": 1800.0,
+        "energy_Wh": 1.5234
+      },
+      "patch4": {
+        "peak_H_C": 43.7861,
+        "peak_O_C": 34.9374,
+        "ntc_at_H_peak_C": 28.1204,
+        "cut_s": 1800.0,
+        "energy_Wh": 1.5246
+      },
+      "pressed4": {
+        "peak_H_C": 41.2627,
+        "peak_O_C": 37.9952,
+        "ntc_at_H_peak_C": 28.177,
+        "cut_s": 1800.0,
+        "energy_Wh": 1.5304
+      },
+      "pressed4_center": {
+        "peak_H_C": 30.7208,
+        "peak_O_C": 32.1022,
+        "ntc_at_H_peak_C": 30.7208,
+        "cut_s": 1800.0,
+        "energy_Wh": 0.6965
+      },
+      "pressed4_shift": {
+        "peak_H_C": 41.2491,
+        "peak_O_C": 37.9749,
+        "ntc_at_H_peak_C": 28.1637,
+        "cut_s": 1800.0,
+        "energy_Wh": 1.4892
+      },
+      "pressed4_cap10": {
+        "peak_H_C": 39.4471,
+        "peak_O_C": 36.9747,
+        "ntc_at_H_peak_C": 28.8176,
+        "cut_s": 1800.0,
+        "energy_Wh": 1.4546
+      },
+      "pressed4_cap5": {
+        "peak_H_C": 36.5133,
+        "peak_O_C": 35.2215,
+        "ntc_at_H_peak_C": 29.6444,
+        "cut_s": 1800.0,
+        "energy_Wh": 1.3203
+      },
+      "seam4": {
+        "peak_H_C": 37.2673,
+        "peak_O_C": 34.9614,
+        "ntc_at_H_peak_C": 28.0036,
+        "cut_s": 1800.0,
+        "energy_Wh": 1.2283
+      },
+      "one_frozen": {
+        "peak_H_C": 28.3666,
+        "peak_O_C": 31.4419,
+        "ntc_at_H_peak_C": 28.0043,
+        "cut_s": 98.0,
+        "energy_Wh": 0.4586
+      },
+      "both_frozen": {
+        "peak_H_C": 58.8077,
+        "peak_O_C": 40.3665,
+        "ntc_at_H_peak_C": 20.0,
+        "cut_s": 1800.0,
+        "energy_Wh": 10.0
+      },
+      "both_frozen_guard": {
+        "peak_H_C": 37.014,
+        "peak_O_C": 33.4099,
+        "ntc_at_H_peak_C": 20.0,
+        "cut_s": 185.75,
+        "energy_Wh": 1.0319
+      },
+      "short": {
+        "peak_H_C": 37.7863,
+        "peak_O_C": 33.492,
+        "ntc_at_H_peak_C": 37.0018,
+        "cut_s": 159.25,
+        "energy_Wh": 1.0705
+      },
+      "short_weld": {
+        "peak_H_C": 65.5363,
+        "peak_O_C": 42.2949,
+        "ntc_at_H_peak_C": 64.0989,
+        "cut_s": -1.0,
+        "energy_Wh": 16.1333
+      },
+      "short_weld_guard": {
+        "peak_H_C": 37.0158,
+        "peak_O_C": 33.2852,
+        "ntc_at_H_peak_C": 36.2243,
+        "cut_s": 150.75,
+        "energy_Wh": 1.0134
+      }
+    },
+    "back": {
+      "reference": {
+        "peak_H_C": 30.2137,
+        "peak_O_C": 32.2036,
+        "ntc_at_H_peak_C": 30.1358,
+        "cut_s": 1800.0,
+        "energy_Wh": 1.9473
+      },
+      "winter": {
+        "peak_H_C": 29.2609,
+        "peak_O_C": 31.9313,
+        "ntc_at_H_peak_C": 29.1185,
+        "cut_s": 1800.0,
+        "energy_Wh": 3.8393
+      },
+      "preheat": {
+        "peak_H_C": 28.5545,
+        "peak_O_C": 22.4395,
+        "ntc_at_H_peak_C": 28.4474,
+        "cut_s": 600.0,
+        "energy_Wh": 1.7437
+      },
+      "patch2": {
+        "peak_H_C": 32.8306,
+        "peak_O_C": 32.7778,
+        "ntc_at_H_peak_C": 29.0403,
+        "cut_s": 1800.0,
+        "energy_Wh": 1.9644
+      },
+      "patch4": {
+        "peak_H_C": 40.6958,
+        "peak_O_C": 34.5442,
+        "ntc_at_H_peak_C": 27.8627,
+        "cut_s": 1800.0,
+        "energy_Wh": 1.9976
+      },
+      "pressed4": {
+        "peak_H_C": 38.961,
+        "peak_O_C": 36.7228,
+        "ntc_at_H_peak_C": 27.9883,
+        "cut_s": 1800.0,
+        "energy_Wh": 1.9994
+      },
+      "pressed4_center": {
+        "peak_H_C": 30.6297,
+        "peak_O_C": 32.0815,
+        "ntc_at_H_peak_C": 30.6297,
+        "cut_s": 1800.0,
+        "energy_Wh": 0.9184
+      },
+      "pressed4_shift": {
+        "peak_H_C": 38.9602,
+        "peak_O_C": 36.7214,
+        "ntc_at_H_peak_C": 27.9889,
+        "cut_s": 1800.0,
+        "energy_Wh": 1.9799
+      },
+      "pressed4_cap10": {
+        "peak_H_C": 37.3919,
+        "peak_O_C": 35.7677,
+        "ntc_at_H_peak_C": 28.694,
+        "cut_s": 1800.0,
+        "energy_Wh": 1.8743
+      },
+      "pressed4_cap5": {
+        "peak_H_C": 35.0672,
+        "peak_O_C": 34.3235,
+        "ntc_at_H_peak_C": 29.5748,
+        "cut_s": 1800.0,
+        "energy_Wh": 1.6597
+      },
+      "seam4": {
+        "peak_H_C": 30.6514,
+        "peak_O_C": 32.1173,
+        "ntc_at_H_peak_C": 30.5668,
+        "cut_s": 1800.0,
+        "energy_Wh": 1.0489
+      },
+      "one_frozen": {
+        "peak_H_C": 28.2414,
+        "peak_O_C": 31.4597,
+        "ntc_at_H_peak_C": 28.0011,
+        "cut_s": 135.25,
+        "energy_Wh": 0.6267
+      },
+      "both_frozen": {
+        "peak_H_C": 49.669,
+        "peak_O_C": 37.7568,
+        "ntc_at_H_peak_C": 20.0,
+        "cut_s": 1800.0,
+        "energy_Wh": 10.0
+      },
+      "both_frozen_guard": {
+        "peak_H_C": 37.0016,
+        "peak_O_C": 33.633,
+        "ntc_at_H_peak_C": 20.0,
+        "cut_s": 275.25,
+        "energy_Wh": 1.5292
+      },
+      "short": {
+        "peak_H_C": 37.4564,
+        "peak_O_C": 33.6413,
+        "ntc_at_H_peak_C": 37.0019,
+        "cut_s": 229.25,
+        "energy_Wh": 1.5411
+      },
+      "short_weld": {
+        "peak_H_C": 54.4567,
+        "peak_O_C": 39.1296,
+        "ntc_at_H_peak_C": 54.0412,
+        "cut_s": -1.0,
+        "energy_Wh": 16.1333
+      },
+      "short_weld_guard": {
+        "peak_H_C": 37.0128,
+        "peak_O_C": 33.5132,
+        "ntc_at_H_peak_C": 36.549,
+        "cut_s": 221.25,
+        "energy_Wh": 1.4873
+      }
+    }
+  },
+  "scope": "Boundary scenarios, not predictions of skin temperature or installed hardware. Counterexamples are expected."
+}

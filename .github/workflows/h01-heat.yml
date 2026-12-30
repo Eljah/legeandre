@@ -1,0 +1,44 @@
+name: H01 heat faults and geometry
+on:
+  push:
+    branches: ['study/h01-heating-safety-20261230']
+    paths: ['studies/heat_H01/**', 'revisions/R10/**', '.github/workflows/h01-heat.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: revisions/R10/requirements.txt
+      - name: Install numerical and CAD libraries
+        run: python -m pip install -r revisions/R10/requirements.txt
+      - name: Replay faults on the R10 controller and compute transients
+        run: python studies/heat_H01/run.py /tmp/H01
+      - name: Compare with review tables and published geometry
+        run: |
+          python studies/heat_H01/check.py /tmp/H01
+          echo "H01 reproduced failure cases. Physical heating is unqualified." >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: H01-thermal-simulations
+          path: /tmp/H01/
+          retention-days: 30
