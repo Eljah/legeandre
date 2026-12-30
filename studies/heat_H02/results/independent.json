@@ -1,0 +1,16 @@
+{
+  "back": {
+    "modal_lift_300_K": 0.7700168313542102,
+    "solver_diff_K": 0.00010166864578986523,
+    "grid_peak_diff_K": 0.017170700000001204,
+    "worst_assumed_patch_W_m2": 389.9033297529538,
+    "diagnostic_upper_C": 33.250698174006445
+  },
+  "seat": {
+    "modal_lift_300_K": 0.7976895127711084,
+    "solver_diff_K": 0.00010798722889160395,
+    "grid_peak_diff_K": 0.01843730000000221,
+    "worst_assumed_patch_W_m2": 408.6687306501547,
+    "diagnostic_upper_C": 33.50340557275542
+  }
+}

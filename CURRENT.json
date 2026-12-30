@@ -13,5 +13,6 @@
   "passive_laptop_metal_link_enabled": false,
   "control_simulation": "R10",
   "assisted_exit_only": true,
-  "prototype_heating_enabled": false
+  "prototype_heating_enabled": false,
+  "thermal_protection_study": "H02_OFFLINE_ONLY"
 }

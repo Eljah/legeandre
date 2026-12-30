@@ -1,0 +1,17 @@
+event,seen_demand,intended_zones,actual_back_A,actual_seat_A,read_contacts,read_V,read_back_A,read_seat_A,diagnosis,unexpected_W_after_response
+zero_back_reading_while_on,3,3,0.214285714,0.176470588,7,12.0,0.0,0.176470588,BACK_CURRENT,0.0
+zero_seat_reading_while_on,3,3,0.214285714,0.176470588,7,12.0,0.214285714,0.0,SEAT_CURRENT,0.0
+k0_weld_current_zero,0,0,0.0,0.0,1,12.0,0.0,0.0,K0_VOLTAGE,0.0
+k0_weld_rail_blind,0,0,0.0,0.0,1,0.0,0.0,0.0,CONTACTS,0.0
+k0_weld_rail_and_aux_blind,0,0,0.0,0.0,0,0.0,0.0,0.0,NONE,0.0
+q_short_latent_under_open_KB,2,2,0.0,0.176470588,5,12.0,0.0,0.176470588,NONE,0.0
+branch_weld_and_short,2,2,0.214285714,0.176470588,7,12.0,0.214285714,0.176470588,CONTACTS,0.0
+branch_weld_and_short_I_blind,2,2,0.214285714,0.176470588,7,12.0,0.0,0.176470588,CONTACTS,0.0
+branch_weld_and_short_aux_blind,2,2,0.214285714,0.176470588,5,12.0,0.214285714,0.176470588,BACK_CURRENT,0.0
+branch_weld_and_short_both_blind,2,2,0.214285714,0.176470588,5,12.0,0.0,0.176470588,NONE,2.571428571
+three_forced_closed,0,0,0.214285714,0.0,3,12.0,0.214285714,0.0,K0_VOLTAGE,2.571428571
+three_closed_explicit_TF_open,0,0,0.0,0.0,3,12.0,0.0,0.0,K0_VOLTAGE,0.0
+three_closed_all_blind,0,0,0.214285714,0.0,0,0.0,0.0,0.0,NONE,2.571428571
+tf_open_missing_load,1,1,0.0,0.0,3,12.0,0.0,0.0,BACK_CURRENT,0.0
+stale_expected_current_after_TF_open,1,1,0.0,0.0,3,12.0,0.214285714,0.0,NONE,0.0
+false_permission_all_inputs_held,3,0,0.214285714,0.176470588,7,12.0,0.214285714,0.176470588,NONE,4.68907563

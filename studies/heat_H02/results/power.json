@@ -1,0 +1,13 @@
+{
+  "simulation_only": true, "hardware_validated": false,
+  "rows": 27648, "stopped_or_both_off_with_up_to_two_stuck": 8640,
+  "nonzero_in_above_subset": 0, "single_stuck_unrequested_rows": 0,
+  "two_stuck_mixed_request_unrequested_before_response": 108,
+  "up_to_two_stuck_unrequested_after_ideal_feedback_response": 0,
+  "any_fault_rows_with_diagnostic": 22896,
+  "unrequested_before_response_all_masks": 2889,
+  "unrequested_after_response_all_masks": 2457,
+  "peak_back_W": 3.275187970, "peak_seat_W": 2.697213622, "peak_total_W": 5.972401592,
+  "mixed_two_stuck_extra_J_for_100ms_only": 0.327518797,
+  "scope": "Settled states, not rates. Ideal feedback and independent drives. 100 ms excludes physical release delays. No TF trip or fuse clearing time credited."
+}

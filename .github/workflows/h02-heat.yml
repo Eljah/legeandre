@@ -1,0 +1,48 @@
+name: H02 thermal protection and cold inserts
+on:
+  push:
+    branches: ['design/h02-thermal-protection-20261230']
+    paths: ['studies/heat_H02/**', 'studies/heat_H01/**', 'revisions/R10/**', '.github/workflows/h02-heat.yml', 'CURRENT.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bench:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+          cache-dependency-path: studies/heat_H02/pom.xml
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: revisions/R10/requirements.txt
+      - name: Run supervisory, electrical and thermal simulations
+        run: mvn -B -ntp -f studies/heat_H02/pom.xml clean verify -Dbench.out=/tmp/H02
+      - name: Install CAD and validation tools
+        run: python -m pip install -r revisions/R10/requirements.txt
+      - name: Build R10 insert pockets and reimport STEP
+        run: python studies/heat_H02/cad/run.py /tmp/H02/cad
+      - name: Cross-check temperatures and compare all reference tables
+        run: |
+          python studies/heat_H02/check.py /tmp/H02
+          echo "H02 is an offline bench study. No prototype heating or human use." >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: H02-offline-bench
+          path: /tmp/H02/
+          retention-days: 30
+          if-no-files-found: error
