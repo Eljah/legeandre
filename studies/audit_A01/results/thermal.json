@@ -1,0 +1,281 @@
+{
+  "envelope": {
+    "cover_area_m2": 3.4930386885327573,
+    "limits_R07_W": [
+      20.0,
+      20.0,
+      12.0
+    ],
+    "limits_R08_W": {
+      "back": 20,
+      "seat": 20
+    },
+    "sum_R08_W": 40,
+    "max_abs_reproduction_error_W": 2.842170943040401e-14,
+    "n": 81,
+    "by_ambient_C": {
+      "0": {
+        "n": 27,
+        "min_W": 60.30918748107146,
+        "max_W": 250.1537073919991,
+        "in_budget_R08": 0,
+        "in_budget_52W": 0
+      },
+      "10": {
+        "n": 27,
+        "min_W": 11.921038449890133,
+        "max_W": 132.78689685661482,
+        "in_budget_R08": 7,
+        "in_budget_52W": 11
+      },
+      "20": {
+        "n": 27,
+        "min_W": 0.0,
+        "max_W": 15.420086321230556,
+        "in_budget_R08": 27,
+        "in_budget_52W": 27
+      }
+    },
+    "reference": {
+      "ambient_C": 10,
+      "R_m2K_W": 1.2,
+      "airflow_m3_h": 10,
+      "laptop_retained_fraction": 0.15,
+      "laptop_air_W": 5.25,
+      "demand_W": 58.06790121749526,
+      "above_limit_W": 18.067901217495262
+    },
+    "changes": [
+      {
+        "ambient_C": 10,
+        "R_m2K_W": 0.8,
+        "airflow_m3_h": 4,
+        "laptop_retained_fraction": 0,
+        "demand_W": 47.02689685661481,
+        "above_limit_W": 7.026896856614812
+      },
+      {
+        "ambient_C": 10,
+        "R_m2K_W": 0.8,
+        "airflow_m3_h": 4,
+        "laptop_retained_fraction": 0.15,
+        "demand_W": 41.77689685661481,
+        "above_limit_W": 1.7768968566148118
+      },
+      {
+        "ambient_C": 10,
+        "R_m2K_W": 1.6,
+        "airflow_m3_h": 10,
+        "laptop_retained_fraction": 0.15,
+        "demand_W": 49.331038449890144,
+        "above_limit_W": 9.331038449890144
+      },
+      {
+        "ambient_C": 10,
+        "R_m2K_W": 1.6,
+        "airflow_m3_h": 10,
+        "laptop_retained_fraction": 0.3,
+        "demand_W": 44.081038449890144,
+        "above_limit_W": 4.081038449890144
+      }
+    ],
+    "scope": "Optimistic transfer of all available electrical heat into air. No human or fabric validation."
+  },
+  "receivers": {
+    "n": 18,
+    "max_error_W": 1.3500311979441904e-13,
+    "max_error_C": 8.171241461241152e-14,
+    "reference_10C_lining_0_35": {
+      "back": {
+        "heater_W": 8.6,
+        "minimum_C": 26.427823228498447,
+        "maximum_C": 32.588008381486624
+      },
+      "seat": {
+        "heater_W": 6.278,
+        "minimum_C": 26.5257195260024,
+        "maximum_C": 32.8700228481401
+      }
+    },
+    "back_grid_sensitivity": [
+      {
+        "grid_mm": 40.0,
+        "one_cell_edge_peak_C": 34.891676350825854,
+        "fixed_20mm_edge_peak_C": 32.56981751804439
+      },
+      {
+        "grid_mm": 20.0,
+        "one_cell_edge_peak_C": 32.588008381486624,
+        "fixed_20mm_edge_peak_C": 32.588008381486624
+      },
+      {
+        "grid_mm": 10.0,
+        "one_cell_edge_peak_C": 31.740467715960882,
+        "fixed_20mm_edge_peak_C": 32.588460578447894
+      },
+      {
+        "grid_mm": 5.0,
+        "one_cell_edge_peak_C": 31.358010115368764,
+        "fixed_20mm_edge_peak_C": 32.58894304820975
+      },
+      {
+        "grid_mm": 2.5,
+        "one_cell_edge_peak_C": 31.176061581033412,
+        "fixed_20mm_edge_peak_C": 32.589063718176384
+      }
+    ],
+    "desktop_link_G_W_K": 0,
+    "scope": "Fixed skin and ambient boundary. The published unheated edge changes with mesh spacing."
+  },
+  "electrical": {
+    "R01_ohm": [
+      7.2,
+      7.2,
+      12.0,
+      18.0
+    ],
+    "R01_full_power": {
+      "12": {
+        "W": 60.0,
+        "A": 5.0
+      },
+      "13.2": {
+        "W": 72.6,
+        "A": 5.5
+      }
+    },
+    "R08_heater_resistances_qualified": false,
+    "R07_ideal_Cu_20K_W": 0.40945424251786966,
+    "R07_ideal_Cu_mass_for_20W_at_20K_kg": 8.203580562659846,
+    "scope": "R01 and R07 reference calculations only. R08 has no direct metal link."
+  },
+  "harness": {
+    "routes": {
+      "W01_POWER_TO_DESK": {
+        "cut_mm": 1200,
+        "cut_rounding_extra_mm": 11.972797020440794,
+        "polyline_length_mm": 857.9612406382604,
+        "curve_length_mm": 858.0272029795592,
+        "max_outer_y_mm": -267.0,
+        "target_for_comparison": "LAPTOP_BASE",
+        "end_to_target_transverse_gap_mm": 74.99999989954634
+      },
+      "W02_USB_DATA": {
+        "cut_mm": 1250,
+        "cut_rounding_extra_mm": 17.14148008067582,
+        "polyline_length_mm": 902.8038147109116,
+        "curve_length_mm": 902.8585199193242,
+        "max_outer_y_mm": -277.0,
+        "target_for_comparison": "LAPTOP_BASE",
+        "end_to_target_transverse_gap_mm": 84.99999989954634
+      },
+      "W03_BACK_HEATER": {
+        "cut_mm": 1025,
+        "cut_rounding_extra_mm": 8.442100948869324,
+        "polyline_length_mm": 816.4733534746869,
+        "curve_length_mm": 816.5578990511307,
+        "max_outer_y_mm": -227.0,
+        "target_for_comparison": "EH08_BACK_CASSETTE",
+        "end_to_target_transverse_gap_mm": 19.9940972767769
+      },
+      "W04_SEAT_HEATER": {
+        "cut_mm": 750,
+        "cut_rounding_extra_mm": 4.8464064030782765,
+        "polyline_length_mm": 545.1426508323427,
+        "curve_length_mm": 545.1535935969217,
+        "max_outer_y_mm": -227.0,
+        "target_for_comparison": "EH08_SEAT_CASSETTE",
+        "end_to_target_transverse_gap_mm": 19.99409727677687
+      },
+      "W05_BACK_NTC": {
+        "cut_mm": 825,
+        "cut_rounding_extra_mm": 23.36194698371446,
+        "polyline_length_mm": 601.6036779716054,
+        "curve_length_mm": 601.6380530162855,
+        "max_outer_y_mm": -232.0,
+        "target_for_comparison": "EH08_BACK_CASSETTE",
+        "end_to_target_transverse_gap_mm": 24.9940972767769
+      },
+      "W06_SEAT_NTC": {
+        "cut_mm": 750,
+        "cut_rounding_extra_mm": 12.39614573997278,
+        "polyline_length_mm": 537.5964834772237,
+        "curve_length_mm": 537.6038542600272,
+        "max_outer_y_mm": -232.0,
+        "target_for_comparison": "EH08_SEAT_CASSETTE",
+        "end_to_target_transverse_gap_mm": 24.99409727677687
+      }
+    },
+    "R02_K1_chain_mentions_Z01": false,
+    "R08_Z01_route_explicit": false,
+    "scope": "Nominal static Y distances from cable centerline ends. No ports, jumper leads, disconnects, bend certification or dynamic loop simulation inferred."
+  },
+  "controller": {
+    "stock_test_result": "TOTAL 50 PASS",
+    "channels_duty_positive_at_25C_target_31C": 4,
+    "relay_with_first_pair_at_C": {
+      "37": true,
+      "38": true,
+      "39": true,
+      "40": false
+    },
+    "R08_candidate_cutoff_C": 37,
+    "local_arm_with_last_four_NTC_absent": false,
+    "reason": "SENSOR",
+    "scope": "R02 host controller, first pair raised while other pairs stay at 25 C. No physical output."
+  },
+  "raw_boards": {
+    "A1_4zone_power": {
+      "components": 33,
+      "pads": 86,
+      "labeled_pins": 82,
+      "nc_pins": 4,
+      "BOM_PCB_graph_match": true,
+      "SCH_values_match": true,
+      "PCB_pin_nets_match": true,
+      "SCH_pin_nets_match": true
+    },
+    "A2_sensor_watchdog": {
+      "components": 65,
+      "pads": 153,
+      "labeled_pins": 145,
+      "nc_pins": 8,
+      "BOM_PCB_graph_match": true,
+      "SCH_values_match": true,
+      "PCB_pin_nets_match": true,
+      "SCH_pin_nets_match": true
+    }
+  },
+  "kicad": {
+    "version": "10.0.8",
+    "scope": "Legacy .sch import issues do not imply physical PCB open circuits or validate parity.",
+    "A1_4zone_power": {
+      "netgraph_components": 33,
+      "drc": {
+        "warning:silk_over_copper": 1
+      },
+      "unconnected_items": 0,
+      "erc": {
+        "error:label_dangling": 82,
+        "warning:endpoint_off_grid": 72,
+        "warning:unconnected_wire_endpoint": 82,
+        "warning:no_connect_dangling": 4
+      },
+      "sch_exported_components": 0,
+      "sch_exported_nets": 0
+    },
+    "A2_sensor_watchdog": {
+      "netgraph_components": 65,
+      "drc": {},
+      "unconnected_items": 0,
+      "erc": {
+        "error:label_dangling": 145,
+        "warning:endpoint_off_grid": 139,
+        "warning:unconnected_wire_endpoint": 145,
+        "warning:no_connect_dangling": 8
+      },
+      "sch_exported_components": 0,
+      "sch_exported_nets": 0
+    }
+  }
+}

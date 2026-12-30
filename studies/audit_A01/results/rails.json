@@ -1,0 +1,78 @@
+{
+  "scope": "Positions of specified CAD edges at common X at 1 mm intervals. Also estimated symmetric nearest-sample deviation every 0.05 mm. Neither metric measures physical openings. No allowance for guards, tapes or deformation.",
+  "hood_vs_lower_1": {
+    "max_nearest_sample_mm": 17.76343309011135,
+    "x_range": [
+      55,
+      820
+    ],
+    "max_same_x_mm": 36.259319628509225,
+    "at_x_mm": 82.0,
+    "delta_yz_mm": [
+      -35.40221958310613,
+      7.837162018992025
+    ],
+    "first_length_mm": 1378.244967847882,
+    "second_length_mm": 1365.9565959413962
+  },
+  "quilt_vs_lower_1": {
+    "max_nearest_sample_mm": 34.795007757769696,
+    "x_range": [
+      965,
+      2230
+    ],
+    "max_same_x_mm": 34.795007757769696,
+    "at_x_mm": 965.0,
+    "delta_yz_mm": [
+      -25.537273586141055,
+      23.63345557995774
+    ],
+    "first_length_mm": 1370.0416283315285,
+    "second_length_mm": 1349.6174981673664
+  },
+  "z01_vs_quilt": {
+    "max_nearest_sample_mm": 38.32859467462948,
+    "x_range": [
+      965,
+      2230
+    ],
+    "max_same_x_mm": 38.32859467462948,
+    "at_x_mm": 2230.0,
+    "delta_yz_mm": [
+      18.310706955582816,
+      33.67193461205943
+    ],
+    "first_length_mm": 1350.1280487015167,
+    "second_length_mm": 1370.0416283315285
+  },
+  "hood_vs_lower_-1": {
+    "max_nearest_sample_mm": 17.76343308599663,
+    "x_range": [
+      55,
+      820
+    ],
+    "max_same_x_mm": 36.25931962531262,
+    "at_x_mm": 82.0,
+    "delta_yz_mm": [
+      35.402219579984546,
+      7.837162018303545
+    ],
+    "first_length_mm": 1378.2449678481212,
+    "second_length_mm": 1365.9565959419474
+  },
+  "quilt_vs_lower_-1": {
+    "max_nearest_sample_mm": 34.79500775774446,
+    "x_range": [
+      965,
+      2230
+    ],
+    "max_same_x_mm": 34.79500775774446,
+    "at_x_mm": 965.0,
+    "delta_yz_mm": [
+      25.53727358610888,
+      23.633455579955353
+    ],
+    "first_length_mm": 1370.0416283315726,
+    "second_length_mm": 1349.6174981673732
+  }
+}

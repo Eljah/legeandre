@@ -1,0 +1,2391 @@
+{
+  "inputs": {
+    "r08_locked": 5,
+    "r08_mismatch": [],
+    "r09_manifest": 1355,
+    "r09_missing_or_changed": []
+  },
+  "patterns": 655,
+  "quantity": 656,
+  "materials": {
+    "outer": 94,
+    "lining": 140,
+    "insulation": 76,
+    "technical": 25,
+    "inner_bag": 288,
+    "webbing": 32
+  },
+  "exports": {
+    "dxf_checked": 655,
+    "csv_rows": 655,
+    "inconsistent": [],
+    "dxf_notches": 7844,
+    "dxf_attachment_entities": 0,
+    "dxf_fold_entities": 0,
+    "attachment_panels": 69,
+    "attachment_marks": 0,
+    "narrow_under_20_mm": 46,
+    "narrowest_mm": 8.000000000000004,
+    "narrowest_ids": [
+      "G08_BACK_-1_START",
+      "G08_BACK_-1_END",
+      "G08_BACK_1_START",
+      "G08_BACK_1_END"
+    ]
+  },
+  "markers": {
+    "copies": 656,
+    "correct_counts": true,
+    "translation_mismatch": [],
+    "roll_min_margin_mm": 14.999999999996362,
+    "min_separating_axis_gap_mm": 19.999999999996362,
+    "length_m": {
+      "inner_bag": 17.30191191236782,
+      "insulation": 11.675907501521591,
+      "lining": 21.424610126229872,
+      "outer": 15.176298985691226,
+      "technical": 6.031599981435419,
+      "webbing": 1.0834008536870234
+    }
+  },
+  "seams": {
+    "segments": 8355,
+    "chains": 1289,
+    "free_or_attachment_edges": 2732,
+    "declared_exactly_once": true,
+    "all_segments_chained_once": true,
+    "max_source_endpoint_error_mm": 8.280668476544534e-05,
+    "max_segment_delta_mm": 0.0015582886034906096,
+    "max_chain_delta_mm": 0.011160758572032137,
+    "length_shorter_side_m": 328.39418471906396,
+    "outer_outer_chains": 153,
+    "outer_outer_m": 40.8076919532912,
+    "zipper_chains_all_segments_marked_lockstitch": [
+      "J0047",
+      "J0082",
+      "J0130",
+      "J0185",
+      "J0233",
+      "J0273",
+      "J0334",
+      "J0384",
+      "J0417",
+      "J0465",
+      "J0523",
+      "J0572",
+      "J0614",
+      "J0662",
+      "J0710",
+      "J0758"
+    ]
+  },
+  "hardware": {
+    "sleeves": [
+      {
+        "id": "W01_POWER_TO_DESK_SLEEVE",
+        "cut_mm": 94.0,
+        "sew_mm": 70.0,
+        "seam_allowance_mm": 12,
+        "simple_fold_mm": 35.0,
+        "declared_mm": 23
+      },
+      {
+        "id": "W02_USB_DATA_SLEEVE",
+        "cut_mm": 94.0,
+        "sew_mm": 70.0,
+        "seam_allowance_mm": 12,
+        "simple_fold_mm": 35.0,
+        "declared_mm": 23
+      },
+      {
+        "id": "W03_BACK_HEATER_SLEEVE",
+        "cut_mm": 94.0,
+        "sew_mm": 70.0,
+        "seam_allowance_mm": 12,
+        "simple_fold_mm": 35.0,
+        "declared_mm": 23
+      },
+      {
+        "id": "W04_SEAT_HEATER_SLEEVE",
+        "cut_mm": 94.0,
+        "sew_mm": 70.0,
+        "seam_allowance_mm": 12,
+        "simple_fold_mm": 35.0,
+        "declared_mm": 23
+      },
+      {
+        "id": "W05_BACK_NTC_SLEEVE",
+        "cut_mm": 94.0,
+        "sew_mm": 70.0,
+        "seam_allowance_mm": 12,
+        "simple_fold_mm": 35.0,
+        "declared_mm": 23
+      },
+      {
+        "id": "W06_SEAT_NTC_SLEEVE",
+        "cut_mm": 94.0,
+        "sew_mm": 70.0,
+        "seam_allowance_mm": 12,
+        "simple_fold_mm": 35.0,
+        "declared_mm": 23
+      }
+    ],
+    "laps": [
+      {
+        "id": "Z01_MAIN_RIGHT_STORM_LAP",
+        "cut_mm": 134.0,
+        "sew_mm": 110.0,
+        "seam_allowance_mm": 12,
+        "simple_fold_mm": 55.0,
+        "declared_mm": 43,
+        "r08_guard_mm": 65
+      },
+      {
+        "id": "Z02_HOOD_SERVICE_STORM_LAP",
+        "cut_mm": 134.0,
+        "sew_mm": 110.0,
+        "seam_allowance_mm": 12,
+        "simple_fold_mm": 55.0,
+        "declared_mm": 43,
+        "r08_guard_mm": 65
+      },
+      {
+        "id": "Z03_FILL_SERVICE_STORM_LAP",
+        "cut_mm": 134.0,
+        "sew_mm": 110.0,
+        "seam_allowance_mm": 12,
+        "simple_fold_mm": 55.0,
+        "declared_mm": 43,
+        "r08_guard_mm": 65
+      },
+      {
+        "id": "Z04_ELECTRIC_SERVICE_STORM_LAP",
+        "cut_mm": 134.0,
+        "sew_mm": 110.0,
+        "seam_allowance_mm": 12,
+        "simple_fold_mm": 55.0,
+        "declared_mm": 43,
+        "r08_guard_mm": 65
+      }
+    ],
+    "note": "Simple half-fold and two 12 mm allowances, no extra turnbacks or material thickness.",
+    "e01_absent_ids": [
+      "Z05a",
+      "Z05b",
+      "Z06"
+    ],
+    "r09_leg_cover_operation": "left permanent soft join; right release attachment, never a wire crossing",
+    "z05a": {
+      "x_mm": 845.0,
+      "z_min_mm": 140.0,
+      "panels_cut": [
+        {
+          "id": "O08_SMOOTH_LOWER_O6_A_B_B",
+          "material": "outer",
+          "flat_mm": 558.1871210445984,
+          "cad_mm": 557.1255219174159
+        },
+        {
+          "id": "O08_SMOOTH_LOWER_O6_A_B_A_B_B_B_A",
+          "material": "outer",
+          "flat_mm": 58.27361224542226,
+          "cad_mm": 58.273612245422285
+        },
+        {
+          "id": "O08_SMOOTH_LOWER_I6_A_B_B",
+          "material": "lining",
+          "flat_mm": 526.50341437255,
+          "cad_mm": 525.5337732505157
+        },
+        {
+          "id": "O08_SMOOTH_LOWER_I6_A_B_A_B_B_B_A",
+          "material": "lining",
+          "flat_mm": 91.30139485622553,
+          "cad_mm": 91.30139485622556
+        },
+        {
+          "id": "O08_SMOOTH_LOWER_W6_A_B_B",
+          "material": "insulation",
+          "flat_mm": 542.3461685346624,
+          "cad_mm": 541.3294483312609
+        },
+        {
+          "id": "O08_SMOOTH_LOWER_W6_A_B_A_B_B_B_A",
+          "material": "insulation",
+          "flat_mm": 74.17147805900599,
+          "cad_mm": 74.17147805900598
+        },
+        {
+          "id": "O08_SMOOTH_LOWER_RIGHT",
+          "material": "lining",
+          "flat_mm": 42.23076923076921,
+          "cad_mm": 42.230769230769226
+        }
+      ],
+      "outer_flat_mm": 616.4607332900206,
+      "note": "Lengths of cut traces through individual layers, not zipper order lengths."
+    },
+    "z05b": {
+      "x_mm": 2140.0,
+      "z_min_mm": 140.0,
+      "panels_cut": [
+        {
+          "id": "O08_SMOOTH_LOWER_O6_B_B_B_B_A",
+          "material": "outer",
+          "flat_mm": 205.56706963180727,
+          "cad_mm": 205.68577585735298
+        },
+        {
+          "id": "O08_SMOOTH_LOWER_I6_B_B_B_B",
+          "material": "lining",
+          "flat_mm": 205.96629102593175,
+          "cad_mm": 206.0679993927613
+        },
+        {
+          "id": "O08_SMOOTH_LOWER_W6_B_B_B_B_A",
+          "material": "insulation",
+          "flat_mm": 205.76772184835113,
+          "cad_mm": 205.8742323974162
+        },
+        {
+          "id": "O08_SMOOTH_LOWER_RIGHT",
+          "material": "lining",
+          "flat_mm": 60.00000000000003,
+          "cad_mm": 60.0
+        }
+      ],
+      "outer_flat_mm": 205.56706963180727,
+      "note": "Lengths of cut traces through individual layers, not zipper order lengths."
+    },
+    "different_panels_cut": 10,
+    "alternatives": {
+      "common_side_band_ends_x_mm": [
+        263.6363636363636,
+        472.27272727272725,
+        1003.6538461538462,
+        1647.5,
+        1969.423076923077,
+        2130.3846153846152
+      ],
+      "closest": [
+        {
+          "original_x_mm": 845.0,
+          "candidate_x_mm": 1003.6538461538462,
+          "shift_mm": 158.6538461538462,
+          "still_cuts": [
+            "O08_SMOOTH_LOWER_RIGHT"
+          ]
+        },
+        {
+          "original_x_mm": 2140.0,
+          "candidate_x_mm": 2130.3846153846152,
+          "shift_mm": -9.615384615384755,
+          "still_cuts": [
+            "O08_SMOOTH_LOWER_RIGHT"
+          ]
+        }
+      ],
+      "note": "Alternative stations for review only. E01 movement would have to be retested."
+    }
+  },
+  "metric": {
+    "grid_panels": 542,
+    "triangles": 39148,
+    "flat_area_m2": 34.428216831925226,
+    "inverted_or_degenerate": [],
+    "solver_not_converged": [
+      "O08_SMOOTH_LOWER_O1_A_B_A",
+      "O08_SMOOTH_LOWER_O1_A_A_A",
+      "O08_SMOOTH_LOWER_I1_B",
+      "O08_SMOOTH_LOWER_I1_A_A_A",
+      "O08_SMOOTH_LOWER_W1_B",
+      "O08_SMOOTH_LOWER_W1_A_A_A",
+      "O08_SMOOTH_LOWER_O2_B",
+      "O08_SMOOTH_LOWER_I2_B",
+      "O08_SMOOTH_LOWER_I2_A_A",
+      "O08_SMOOTH_LOWER_W2_B",
+      "O08_SMOOTH_LOWER_W2_A_A",
+      "O08_SMOOTH_LOWER_O5_B",
+      "O08_SMOOTH_LOWER_I5",
+      "O08_SMOOTH_LOWER_W5_B",
+      "O08_SMOOTH_LOWER_I6_A_A_A",
+      "H08_CANOPY_O4_A",
+      "H08_CANOPY_I4_A",
+      "H08_CANOPY_W4_A",
+      "L08_CONTINUOUS_COVER_I1",
+      "L08_CONTINUOUS_COVER_W1",
+      "L08_CONTINUOUS_COVER_I4",
+      "L08_CONTINUOUS_COVER_W4",
+      "S08_WRAP_-1_O1",
+      "S08_WRAP_-1_I1",
+      "S08_WRAP_-1_W1",
+      "S08_WRAP_1_O1",
+      "S08_WRAP_1_I1",
+      "S08_WRAP_1_W1",
+      "S08_WRAP_1_O2",
+      "S08_WRAP_1_I2",
+      "S08_WRAP_1_W2"
+    ],
+    "max_edge_xyz_to_uv_pct": 1.8386444406379376,
+    "principal_uv_to_xyz": [
+      {
+        "abs_pct_above": 2,
+        "triangles": 1019,
+        "panels": 113,
+        "flat_area_m2": 0.8545809802557514,
+        "pct_of_grid_area": 2.4822109853313687
+      },
+      {
+        "abs_pct_above": 5,
+        "triangles": 215,
+        "panels": 42,
+        "flat_area_m2": 0.13233019254029502,
+        "pct_of_grid_area": 0.3843655138641553
+      },
+      {
+        "abs_pct_above": 10,
+        "triangles": 47,
+        "panels": 19,
+        "flat_area_m2": 0.021845687525623384,
+        "pct_of_grid_area": 0.06345285796319812
+      }
+    ],
+    "flagged_panels": [
+      {
+        "id": "O08_SMOOTH_LOWER_O5_B",
+        "material": "outer",
+        "max_abs_pct": 123.92182519222379,
+        "principal_pct": [
+          123.92182519222379,
+          -4.435196077083958
+        ],
+        "area_mm2": 79.82632182190478,
+        "uv_condition": 99.7348693252276,
+        "xyz_centroid_mm": [
+          2327.1153846153848,
+          84.3553628078517,
+          42.665850741750724
+        ],
+        "max_edge_pct_panel": 0.5197285514395134,
+        "triangle_index": 248
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W5_B",
+        "material": "insulation",
+        "max_abs_pct": 62.77955736582514,
+        "principal_pct": [
+          62.77955736582514,
+          -3.2625682467723682
+        ],
+        "area_mm2": 74.46178780817573,
+        "uv_condition": 83.94045091131842,
+        "xyz_centroid_mm": [
+          2327.1153846153848,
+          69.89072485702509,
+          61.47239801236842
+        ],
+        "max_edge_pct_panel": 0.30310174910481713,
+        "triangle_index": 248
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O2_B",
+        "material": "outer",
+        "max_abs_pct": 54.976490539835844,
+        "principal_pct": [
+          54.976490539835844,
+          -11.152392288353607
+        ],
+        "area_mm2": 240.91518257400034,
+        "uv_condition": 32.44297582017366,
+        "xyz_centroid_mm": [
+          2327.1153846153848,
+          -93.36378206914829,
+          48.11718737241821
+        ],
+        "max_edge_pct_panel": 1.4444002624368846,
+        "triangle_index": 245
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W2_B",
+        "material": "insulation",
+        "max_abs_pct": 36.7603266535389,
+        "principal_pct": [
+          36.7603266535389,
+          -8.300657073018701
+        ],
+        "area_mm2": 195.87486157225848,
+        "uv_condition": 31.818897320982344,
+        "xyz_centroid_mm": [
+          2327.1153846153848,
+          -77.25315745736124,
+          66.29429675161724
+        ],
+        "max_edge_pct_panel": 1.0449685777294992,
+        "triangle_index": 245
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I6_B_B_B_B",
+        "material": "lining",
+        "max_abs_pct": 24.790545817861855,
+        "principal_pct": [
+          14.486672069688545,
+          -24.790545817861855
+        ],
+        "area_mm2": 209.71567557753812,
+        "uv_condition": 28.348670723849477,
+        "xyz_centroid_mm": [
+          2327.1153846153848,
+          63.54603186142444,
+          87.25527201044774
+        ],
+        "max_edge_pct_panel": 1.127995661840675,
+        "triangle_index": 42
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O2_A_A",
+        "material": "outer",
+        "max_abs_pct": 17.004478352359452,
+        "principal_pct": [
+          17.004478352359452,
+          -1.6397145363508447
+        ],
+        "area_mm2": 77.49534533178488,
+        "uv_condition": 28.53833226702185,
+        "xyz_centroid_mm": [
+          66.5909090909091,
+          -74.95887129335296,
+          22.609240249810654
+        ],
+        "max_edge_pct_panel": 0.6463088783989268,
+        "triangle_index": 1
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I2_B",
+        "material": "lining",
+        "max_abs_pct": 16.76768315262467,
+        "principal_pct": [
+          3.040219982231207,
+          -16.76768315262467
+        ],
+        "area_mm2": 89.75475037734911,
+        "uv_condition": 45.04455053515212,
+        "xyz_centroid_mm": [
+          2327.1153846153848,
+          -52.286459068589465,
+          79.53008984863152
+        ],
+        "max_edge_pct_panel": 0.728218116531576,
+        "triangle_index": 247
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O6_A_A_A",
+        "material": "outer",
+        "max_abs_pct": 13.522086923763654,
+        "principal_pct": [
+          5.997102648626895,
+          -13.522086923763654
+        ],
+        "area_mm2": 117.71387432054708,
+        "uv_condition": 20.118213069725982,
+        "xyz_centroid_mm": [
+          66.5909090909091,
+          81.93304266503205,
+          25.09088446146531
+        ],
+        "max_edge_pct_panel": 0.8682708998124289,
+        "triangle_index": 1
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O2_A_B_B_B_B",
+        "material": "outer",
+        "max_abs_pct": 12.085980789499828,
+        "principal_pct": [
+          12.085980789499828,
+          -2.5409679791133066
+        ],
+        "area_mm2": 2412.3411494916318,
+        "uv_condition": 7.835066756250637,
+        "xyz_centroid_mm": [
+          906.6666666666666,
+          -424.9001896062614,
+          39.81976370242159
+        ],
+        "max_edge_pct_panel": 0.8665374442453411,
+        "triangle_index": 10
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W6_A_A_A",
+        "material": "insulation",
+        "max_abs_pct": 11.52112439089208,
+        "principal_pct": [
+          3.4527774351577722,
+          -11.52112439089208
+        ],
+        "area_mm2": 76.05776733514678,
+        "uv_condition": 24.789760503272902,
+        "xyz_centroid_mm": [
+          66.5909090909091,
+          70.02723853515039,
+          37.14819107144201
+        ],
+        "max_edge_pct_panel": 0.7455578418655073,
+        "triangle_index": 1
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W5_A_B",
+        "material": "insulation",
+        "max_abs_pct": 11.481711049609778,
+        "principal_pct": [
+          11.481711049609778,
+          -2.9177739549128057
+        ],
+        "area_mm2": 1810.3810934131159,
+        "uv_condition": 7.415217841705182,
+        "xyz_centroid_mm": [
+          863.3333333333334,
+          341.8173630523117,
+          48.42807029806641
+        ],
+        "max_edge_pct_panel": 1.1838831530165295,
+        "triangle_index": 54
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O6_B_B_B_B_B",
+        "material": "outer",
+        "max_abs_pct": 11.376389622531313,
+        "principal_pct": [
+          5.768841442404904,
+          -11.376389622531313
+        ],
+        "area_mm2": 359.10014699787536,
+        "uv_condition": 25.750015095869323,
+        "xyz_centroid_mm": [
+          2327.1153846153848,
+          96.77631412591472,
+          51.68231397077137
+        ],
+        "max_edge_pct_panel": 0.49223166485063974,
+        "triangle_index": 18
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O1_B",
+        "material": "outer",
+        "max_abs_pct": 10.949359487240894,
+        "principal_pct": [
+          10.949359487240894,
+          -9.253629897184945
+        ],
+        "area_mm2": 865.1257876655598,
+        "uv_condition": 11.16775049212355,
+        "xyz_centroid_mm": [
+          2327.1153846153848,
+          -103.24198482567249,
+          68.61433984342904
+        ],
+        "max_edge_pct_panel": 1.7021847875251406,
+        "triangle_index": 248
+      },
+      {
+        "id": "H08_CANOPY_O4_A",
+        "material": "outer",
+        "max_abs_pct": 10.874580667493161,
+        "principal_pct": [
+          10.874580667493161,
+          -0.4470248346589045
+        ],
+        "area_mm2": 1159.510319901444,
+        "uv_condition": 4.109991800207077,
+        "xyz_centroid_mm": [
+          414.3181818181818,
+          525.2662998186287,
+          550.7566134528298
+        ],
+        "max_edge_pct_panel": 0.6819252262485809,
+        "triangle_index": 98
+      },
+      {
+        "id": "H08_CANOPY_W4_A",
+        "material": "insulation",
+        "max_abs_pct": 10.864714070392623,
+        "principal_pct": [
+          10.864714070392623,
+          -0.448665152758565
+        ],
+        "area_mm2": 1139.3496061247859,
+        "uv_condition": 4.115559899356595,
+        "xyz_centroid_mm": [
+          414.3181818181818,
+          506.29189457841926,
+          549.9526626715441
+        ],
+        "max_edge_pct_panel": 0.6808883799945376,
+        "triangle_index": 98
+      },
+      {
+        "id": "H08_CANOPY_I4_A",
+        "material": "lining",
+        "max_abs_pct": 10.839476266538028,
+        "principal_pct": [
+          10.839476266538028,
+          -0.4498441896606531
+        ],
+        "area_mm2": 1119.3328961286668,
+        "uv_condition": 4.122022730693472,
+        "xyz_centroid_mm": [
+          414.3181818181818,
+          487.3174893382098,
+          549.1487118902585
+        ],
+        "max_edge_pct_panel": 0.6785857944966445,
+        "triangle_index": 98
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W6_B_B_B_B_B",
+        "material": "insulation",
+        "max_abs_pct": 10.189764472022645,
+        "principal_pct": [
+          4.462510819767007,
+          -10.189764472022645
+        ],
+        "area_mm2": 266.3453766921067,
+        "uv_condition": 27.86768936762098,
+        "xyz_centroid_mm": [
+          2327.1153846153848,
+          80.16117299366958,
+          69.46879299060954
+        ],
+        "max_edge_pct_panel": 0.34559751748024503,
+        "triangle_index": 18
+      },
+      {
+        "id": "H08_CANOPY_O1_A",
+        "material": "outer",
+        "max_abs_pct": 10.01378452681938,
+        "principal_pct": [
+          10.01378452681938,
+          -1.7420967897297968
+        ],
+        "area_mm2": 509.4957318421456,
+        "uv_condition": 14.451493963052274,
+        "xyz_centroid_mm": [
+          66.5909090909091,
+          -68.94214718590577,
+          226.5166976933598
+        ],
+        "max_edge_pct_panel": 1.198338985512326,
+        "triangle_index": 8
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I1_A_A_A",
+        "material": "lining",
+        "max_abs_pct": 10.00391108748736,
+        "principal_pct": [
+          1.0266852714026609,
+          -10.00391108748736
+        ],
+        "area_mm2": 83.53060696950678,
+        "uv_condition": 26.695883456564708,
+        "xyz_centroid_mm": [
+          101.36363636363637,
+          -107.56550826453976,
+          49.47407947152581
+        ],
+        "max_edge_pct_panel": 0.23952181386566185,
+        "triangle_index": 9
+      },
+      {
+        "id": "H08_CANOPY_W1_A",
+        "material": "insulation",
+        "max_abs_pct": 9.739129589687412,
+        "principal_pct": [
+          9.739129589687412,
+          -1.5049319643009151
+        ],
+        "area_mm2": 447.00936420855083,
+        "uv_condition": 14.992391950027299,
+        "xyz_centroid_mm": [
+          66.5909090909091,
+          -56.17785689416363,
+          222.6701414773202
+        ],
+        "max_edge_pct_panel": 1.2023699404515975,
+        "triangle_index": 8
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W2_A_A",
+        "material": "insulation",
+        "max_abs_pct": 9.200857671854411,
+        "principal_pct": [
+          9.200857671854411,
+          -0.9643256127128685
+        ],
+        "area_mm2": 61.15174140957296,
+        "uv_condition": 28.72305365263888,
+        "xyz_centroid_mm": [
+          66.5909090909091,
+          -64.07721685227501,
+          35.49640769142981
+        ],
+        "max_edge_pct_panel": 0.620265390554886,
+        "triangle_index": 1
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W1_B",
+        "material": "insulation",
+        "max_abs_pct": 9.142626696060352,
+        "principal_pct": [
+          8.762669636107612,
+          -9.142626696060352
+        ],
+        "area_mm2": 688.418202552246,
+        "uv_condition": 11.182026846269606,
+        "xyz_centroid_mm": [
+          2327.1153846153848,
+          -85.44545910005172,
+          84.4469848452137
+        ],
+        "max_edge_pct_panel": 1.5850503337589972,
+        "triangle_index": 248
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I1_B",
+        "material": "lining",
+        "max_abs_pct": 9.017301407304801,
+        "principal_pct": [
+          6.693789950780804,
+          -9.017301407304801
+        ],
+        "area_mm2": 533.3638275746536,
+        "uv_condition": 11.63025424130161,
+        "xyz_centroid_mm": [
+          2327.1153846153848,
+          -67.64893337443097,
+          100.27962984699836
+        ],
+        "max_edge_pct_panel": 1.455295538865542,
+        "triangle_index": 248
+      },
+      {
+        "id": "S08_WRAP_1_I2",
+        "material": "lining",
+        "max_abs_pct": 8.998446890984491,
+        "principal_pct": [
+          2.581898038418484,
+          -8.998446890984491
+        ],
+        "area_mm2": 443.71158451778496,
+        "uv_condition": 6.091256010315187,
+        "xyz_centroid_mm": [
+          636.969696969697,
+          494.5779501673369,
+          754.9310957138872
+        ],
+        "max_edge_pct_panel": 1.7816132604384083,
+        "triangle_index": 137
+      },
+      {
+        "id": "H08_CANOPY_I2_A_A",
+        "material": "lining",
+        "max_abs_pct": 8.898052400000612,
+        "principal_pct": [
+          8.537525988791606,
+          -8.898052400000612
+        ],
+        "area_mm2": 49.58315071759303,
+        "uv_condition": 229.48019502571566,
+        "xyz_centroid_mm": [
+          66.5909090909091,
+          -1.1742653546802269,
+          277.97222975454014
+        ],
+        "max_edge_pct_panel": 0.05648565295330865,
+        "triangle_index": 8
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O1_A_A_A",
+        "material": "outer",
+        "max_abs_pct": 8.889675629916717,
+        "principal_pct": [
+          2.986341536934334,
+          -8.889675629916717
+        ],
+        "area_mm2": 116.16806767104528,
+        "uv_condition": 21.8804999507799,
+        "xyz_centroid_mm": [
+          66.5909090909091,
+          -83.8264567914021,
+          26.209975253578193
+        ],
+        "max_edge_pct_panel": 0.32731349834000945,
+        "triangle_index": 4
+      },
+      {
+        "id": "S08_WRAP_1_W2",
+        "material": "insulation",
+        "max_abs_pct": 8.852345419176599,
+        "principal_pct": [
+          2.539538956509646,
+          -8.852345419176599
+        ],
+        "area_mm2": 447.18145304424183,
+        "uv_condition": 6.131642949787241,
+        "xyz_centroid_mm": [
+          636.969696969697,
+          494.5779501673369,
+          765.0770556035956
+        ],
+        "max_edge_pct_panel": 1.7430321215625932,
+        "triangle_index": 137
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I6_A_A_A",
+        "material": "lining",
+        "max_abs_pct": 8.737294184323307,
+        "principal_pct": [
+          1.0216170024790028,
+          -8.737294184323307
+        ],
+        "area_mm2": 82.0418394172599,
+        "uv_condition": 25.349422112265216,
+        "xyz_centroid_mm": [
+          101.36363636363637,
+          105.34242061933298,
+          49.20549768141873
+        ],
+        "max_edge_pct_panel": 0.5306289823379773,
+        "triangle_index": 7
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I1_A_A_B_B",
+        "material": "lining",
+        "max_abs_pct": 8.708172620722898,
+        "principal_pct": [
+          1.6835684745622137,
+          -8.708172620722898
+        ],
+        "area_mm2": 381.55431166748,
+        "uv_condition": 3.945481574813759,
+        "xyz_centroid_mm": [
+          275.2272727272727,
+          -348.6071076613493,
+          69.54267013210686
+        ],
+        "max_edge_pct_panel": 1.1907693721371237,
+        "triangle_index": 2
+      },
+      {
+        "id": "S08_WRAP_1_O2",
+        "material": "outer",
+        "max_abs_pct": 8.704165196863556,
+        "principal_pct": [
+          2.49652757836909,
+          -8.704165196863556
+        ],
+        "area_mm2": 450.64892967163365,
+        "uv_condition": 6.172332226017387,
+        "xyz_centroid_mm": [
+          636.969696969697,
+          494.5779501673369,
+          775.223015493304
+        ],
+        "max_edge_pct_panel": 1.7044043194215597,
+        "triangle_index": 137
+      },
+      {
+        "id": "H08_CANOPY_I1_A",
+        "material": "lining",
+        "max_abs_pct": 8.688228994929116,
+        "principal_pct": [
+          8.688228994929116,
+          -1.18247602881707
+        ],
+        "area_mm2": 391.402552890741,
+        "uv_condition": 15.614467611461397,
+        "xyz_centroid_mm": [
+          66.5909090909091,
+          -43.413566602421504,
+          218.8235852612806
+        ],
+        "max_edge_pct_panel": 1.1956423649943648,
+        "triangle_index": 8
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W1_A_A_B_B",
+        "material": "insulation",
+        "max_abs_pct": 8.413138383929686,
+        "principal_pct": [
+          1.6681819789227559,
+          -8.413138383929686
+        ],
+        "area_mm2": 413.1180019698641,
+        "uv_condition": 3.671948370336594,
+        "xyz_centroid_mm": [
+          275.2272727272727,
+          -365.89508308069844,
+          52.876629295356075
+        ],
+        "max_edge_pct_panel": 1.2259978015479733,
+        "triangle_index": 2
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W2_A_B_B_B_B",
+        "material": "insulation",
+        "max_abs_pct": 8.394302849003044,
+        "principal_pct": [
+          8.394302849003044,
+          -1.8256431143327978
+        ],
+        "area_mm2": 2238.6300924802053,
+        "uv_condition": 7.805574506067693,
+        "xyz_centroid_mm": [
+          906.6666666666666,
+          -402.50030662850287,
+          64.73511675011049
+        ],
+        "max_edge_pct_panel": 0.6055075695259982,
+        "triangle_index": 10
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I5",
+        "material": "lining",
+        "max_abs_pct": 8.257311269748458,
+        "principal_pct": [
+          1.4264980465702681,
+          -8.257311269748458
+        ],
+        "area_mm2": 91.56583003010536,
+        "uv_condition": 36.438860332153745,
+        "xyz_centroid_mm": [
+          2327.1153846153848,
+          39.372722713973126,
+          78.35492167991838
+        ],
+        "max_edge_pct_panel": 1.292207378004262,
+        "triangle_index": 485
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W1_A_A_A",
+        "material": "insulation",
+        "max_abs_pct": 8.162448602293459,
+        "principal_pct": [
+          1.9930037462476236,
+          -8.162448602293459
+        ],
+        "area_mm2": 75.12684695308761,
+        "uv_condition": 26.82954404715463,
+        "xyz_centroid_mm": [
+          66.5909090909091,
+          -71.6549169631552,
+          37.842027362551995
+        ],
+        "max_edge_pct_panel": 0.2792462253858652,
+        "triangle_index": 4
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O1_A_A_B_B",
+        "material": "outer",
+        "max_abs_pct": 8.146499574553046,
+        "principal_pct": [
+          1.652988970151359,
+          -8.146499574553046
+        ],
+        "area_mm2": 445.13038703192274,
+        "uv_condition": 3.4360490024722075,
+        "xyz_centroid_mm": [
+          275.2272727272727,
+          -383.1830585000477,
+          36.210588458605265
+        ],
+        "max_edge_pct_panel": 1.257562248926014,
+        "triangle_index": 2
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O5_A_A",
+        "material": "outer",
+        "max_abs_pct": 7.600156601270047,
+        "principal_pct": [
+          7.600156601270047,
+          -1.0402388877524094
+        ],
+        "area_mm2": 83.42933172106845,
+        "uv_condition": 24.316542310488245,
+        "xyz_centroid_mm": [
+          66.5909090909091,
+          72.32083587867557,
+          22.256805553853894
+        ],
+        "max_edge_pct_panel": 0.19137405148739184,
+        "triangle_index": 4
+      },
+      {
+        "id": "H08_CANOPY_O4_B_A_B_B",
+        "material": "outer",
+        "max_abs_pct": 6.438507526788573,
+        "principal_pct": [
+          0.46982626305713815,
+          -6.438507526788573
+        ],
+        "area_mm2": 1130.6008049125016,
+        "uv_condition": 7.96758513978256,
+        "xyz_centroid_mm": [
+          460.6818181818182,
+          543.1823316440392,
+          614.4483525490323
+        ],
+        "max_edge_pct_panel": 0.4676142068272604,
+        "triangle_index": 17
+      },
+      {
+        "id": "H08_CANOPY_W4_B_A_B_B",
+        "material": "insulation",
+        "max_abs_pct": 6.40672409912022,
+        "principal_pct": [
+          0.467413983624021,
+          -6.40672409912022
+        ],
+        "area_mm2": 1103.2947136657197,
+        "uv_condition": 7.952939942548929,
+        "xyz_centroid_mm": [
+          460.6818181818182,
+          524.1988927009312,
+          613.9906418121099
+        ],
+        "max_edge_pct_panel": 0.4650620276800077,
+        "triangle_index": 17
+      },
+      {
+        "id": "S08_WRAP_-1_I1",
+        "material": "lining",
+        "max_abs_pct": 6.114926481375704,
+        "principal_pct": [
+          6.114926481375704,
+          -1.8823485945417828
+        ],
+        "area_mm2": 679.801949105335,
+        "uv_condition": 3.964967550476374,
+        "xyz_centroid_mm": [
+          1008.030303030303,
+          -529.8189861344945,
+          522.9308762472136
+        ],
+        "max_edge_pct_panel": 1.750896869853369,
+        "triangle_index": 126
+      },
+      {
+        "id": "S08_WRAP_-1_W1",
+        "material": "insulation",
+        "max_abs_pct": 5.809185174279619,
+        "principal_pct": [
+          5.809185174279619,
+          -1.7914574614595002
+        ],
+        "area_mm2": 686.3705526772429,
+        "uv_condition": 3.998040122578983,
+        "xyz_centroid_mm": [
+          1008.030303030303,
+          -529.8189861344945,
+          533.2086540249913
+        ],
+        "max_edge_pct_panel": 1.7163355165100591,
+        "triangle_index": 126
+      },
+      {
+        "id": "S08_WRAP_-1_O1",
+        "material": "outer",
+        "max_abs_pct": 5.493995310347843,
+        "principal_pct": [
+          5.493995310347843,
+          -1.6980591672965617
+        ],
+        "area_mm2": 693.0484614145113,
+        "uv_condition": 4.030896886523196,
+        "xyz_centroid_mm": [
+          1008.030303030303,
+          -529.8189861344945,
+          543.4864318027691
+        ],
+        "max_edge_pct_panel": 1.679274396204955,
+        "triangle_index": 126
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O1_A_B_B_A",
+        "material": "outer",
+        "max_abs_pct": 4.705799211010175,
+        "principal_pct": [
+          4.705799211010175,
+          -1.6241618369930766
+        ],
+        "area_mm2": 1832.8666982640575,
+        "uv_condition": 7.312755238698822,
+        "xyz_centroid_mm": [
+          495.4545454545455,
+          -529.6864595221599,
+          205.01378586759355
+        ],
+        "max_edge_pct_panel": 1.2242555101932284,
+        "triangle_index": 18
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W1_A_B_B_A",
+        "material": "insulation",
+        "max_abs_pct": 4.665755094635182,
+        "principal_pct": [
+          4.665755094635182,
+          -1.5961095095795907
+        ],
+        "area_mm2": 1779.2402081482226,
+        "uv_condition": 7.131222674257917,
+        "xyz_centroid_mm": [
+          495.4545454545455,
+          -511.3535751603313,
+          218.14172845488102
+        ],
+        "max_edge_pct_panel": 1.2323828595866781,
+        "triangle_index": 18
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I1_A_B_B_A",
+        "material": "lining",
+        "max_abs_pct": 4.621350321003148,
+        "principal_pct": [
+          4.621350321003148,
+          -1.5663544142974217
+        ],
+        "area_mm2": 1725.6465970321988,
+        "uv_condition": 6.950057624422421,
+        "xyz_centroid_mm": [
+          495.4545454545455,
+          -493.0206907985029,
+          231.2696710421685
+        ],
+        "max_edge_pct_panel": 1.239712774006907,
+        "triangle_index": 18
+      },
+      {
+        "id": "L08_CONTINUOUS_COVER_W4",
+        "material": "insulation",
+        "max_abs_pct": 4.55567135901509,
+        "principal_pct": [
+          4.55567135901509,
+          -1.1776130850414623
+        ],
+        "area_mm2": 1826.2675412117462,
+        "uv_condition": 5.264382335587178,
+        "xyz_centroid_mm": [
+          993.2291666666666,
+          509.6742295438134,
+          522.5370061782551
+        ],
+        "max_edge_pct_panel": 1.2324599742505438,
+        "triangle_index": 197
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I2_A_B_B_B_B",
+        "material": "lining",
+        "max_abs_pct": 4.540355021516129,
+        "principal_pct": [
+          4.540355021516129,
+          -1.0345923962879366
+        ],
+        "area_mm2": 2086.7036644296,
+        "uv_condition": 7.7922921315105915,
+        "xyz_centroid_mm": [
+          906.6666666666666,
+          -380.10042365074446,
+          89.6504697977994
+        ],
+        "max_edge_pct_panel": 0.3301246028531546,
+        "triangle_index": 10
+      },
+      {
+        "id": "L08_CONTINUOUS_COVER_O4_B",
+        "material": "outer",
+        "max_abs_pct": 4.515498857330846,
+        "principal_pct": [
+          1.896240201852728,
+          -4.515498857330846
+        ],
+        "area_mm2": 343.7902545648514,
+        "uv_condition": 5.754843497578225,
+        "xyz_centroid_mm": [
+          2305.8854166666665,
+          91.25322747823857,
+          332.0809420824593
+        ],
+        "max_edge_pct_panel": 0.7810028774256517,
+        "triangle_index": 186
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W6_B_B_B_B_A",
+        "material": "insulation",
+        "max_abs_pct": 4.486447979112196,
+        "principal_pct": [
+          4.486447979112196,
+          -1.3556538464626566
+        ],
+        "area_mm2": 519.6712086876103,
+        "uv_condition": 5.042284631511626,
+        "xyz_centroid_mm": [
+          2166.153846153846,
+          261.8364594546611,
+          60.39934235138072
+        ],
+        "max_edge_pct_panel": 0.6086919074305364,
+        "triangle_index": 12
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O6_B_B_B_B_A",
+        "material": "outer",
+        "max_abs_pct": 4.341981833293551,
+        "principal_pct": [
+          4.341981833293551,
+          -1.277702823596727
+        ],
+        "area_mm2": 572.9327474461971,
+        "uv_condition": 4.757301893599606,
+        "xyz_centroid_mm": [
+          2166.153846153846,
+          287.7895808646537,
+          32.35100172029893
+        ],
+        "max_edge_pct_panel": 0.630759404832304,
+        "triangle_index": 12
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I6_A_A_B_A",
+        "material": "lining",
+        "max_abs_pct": 4.211377248987402,
+        "principal_pct": [
+          1.7452647301619884,
+          -4.211377248987402
+        ],
+        "area_mm2": 375.1712192793448,
+        "uv_condition": 3.628173513504173,
+        "xyz_centroid_mm": [
+          275.2272727272727,
+          342.8563792373884,
+          64.3324748141708
+        ],
+        "max_edge_pct_panel": 1.6515838357385015,
+        "triangle_index": 1
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I2_A_A",
+        "material": "lining",
+        "max_abs_pct": 4.153306921481237,
+        "principal_pct": [
+          4.153306921481237,
+          -0.4129653715856829
+        ],
+        "area_mm2": 347.7494374793462,
+        "uv_condition": 7.366051646162312,
+        "xyz_centroid_mm": [
+          252.04545454545453,
+          -299.1919454226578,
+          54.406486173823396
+        ],
+        "max_edge_pct_panel": 0.5925968290896866,
+        "triangle_index": 85
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W6_A_A_B_A",
+        "material": "insulation",
+        "max_abs_pct": 3.9996293934768112,
+        "principal_pct": [
+          1.8011781763858536,
+          -3.9996293934768112
+        ],
+        "area_mm2": 406.31415086910926,
+        "uv_condition": 3.368875033714085,
+        "xyz_centroid_mm": [
+          275.2272727272727,
+          359.87861895837233,
+          47.241179476417095
+        ],
+        "max_edge_pct_panel": 1.7142893831899264,
+        "triangle_index": 1
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O6_A_A_B_A",
+        "material": "outer",
+        "max_abs_pct": 3.8286424437399935,
+        "principal_pct": [
+          1.8461495940595984,
+          -3.8286424437399935
+        ],
+        "area_mm2": 466.1484712013063,
+        "uv_condition": 1.6554560199105326,
+        "xyz_centroid_mm": [
+          286.8181818181818,
+          376.12035197302004,
+          23.897630667778543
+        ],
+        "max_edge_pct_panel": 1.7695190569324226,
+        "triangle_index": 18
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I2_A_B_A",
+        "material": "lining",
+        "max_abs_pct": 3.390687821390026,
+        "principal_pct": [
+          3.390687821390026,
+          -1.1587477361000187
+        ],
+        "area_mm2": 598.1782598923105,
+        "uv_condition": 2.9312618762700096,
+        "xyz_centroid_mm": [
+          495.4545454545455,
+          -433.4500258542948,
+          77.2443496577405
+        ],
+        "max_edge_pct_panel": 1.1711728337957972,
+        "triangle_index": 30
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W2_A_B_A",
+        "material": "insulation",
+        "max_abs_pct": 3.380016544632558,
+        "principal_pct": [
+          3.380016544632558,
+          -1.1580923768392593
+        ],
+        "area_mm2": 618.7876548511515,
+        "uv_condition": 2.9719170764308993,
+        "xyz_centroid_mm": [
+          495.4545454545455,
+          -449.56747561766656,
+          59.233001363793484
+        ],
+        "max_edge_pct_panel": 1.1664786426345275,
+        "triangle_index": 30
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O2_A_B_A",
+        "material": "outer",
+        "max_abs_pct": 3.3699450621113014,
+        "principal_pct": [
+          3.3699450621113014,
+          -1.1591952491051383
+        ],
+        "area_mm2": 639.4135970936079,
+        "uv_condition": 3.014861917736712,
+        "xyz_centroid_mm": [
+          495.4545454545455,
+          -465.68492538103834,
+          41.22165306984647
+        ],
+        "max_edge_pct_panel": 1.1610213131923786,
+        "triangle_index": 30
+      },
+      {
+        "id": "H08_CANOPY_O3_A_B_B",
+        "material": "outer",
+        "max_abs_pct": 3.205105814616571,
+        "principal_pct": [
+          0.5940999305924066,
+          -3.205105814616571
+        ],
+        "area_mm2": 2071.5315710751247,
+        "uv_condition": 2.959987092437055,
+        "xyz_centroid_mm": [
+          240.45454545454547,
+          248.05016592196753,
+          758.9386571174118
+        ],
+        "max_edge_pct_panel": 0.637427831621562,
+        "triangle_index": 4
+      },
+      {
+        "id": "H08_CANOPY_I2_B_A_B",
+        "material": "lining",
+        "max_abs_pct": 3.1752587746282313,
+        "principal_pct": [
+          3.1752587746282313,
+          -1.4320528633606888
+        ],
+        "area_mm2": 870.8516678731731,
+        "uv_condition": 2.7345976058043027,
+        "xyz_centroid_mm": [
+          460.6818181818182,
+          -183.943203594332,
+          1188.877943093169
+        ],
+        "max_edge_pct_panel": 1.8386444406379376,
+        "triangle_index": 25
+      },
+      {
+        "id": "H08_CANOPY_O3_B_B",
+        "material": "outer",
+        "max_abs_pct": 3.173897253419178,
+        "principal_pct": [
+          1.4429434700121702,
+          -3.173897253419178
+        ],
+        "area_mm2": 793.319488027469,
+        "uv_condition": 3.571890482612959,
+        "xyz_centroid_mm": [
+          634.5454545454545,
+          344.5529275274842,
+          1128.5775624126293
+        ],
+        "max_edge_pct_panel": 1.5494407280855715,
+        "triangle_index": 62
+      },
+      {
+        "id": "H08_CANOPY_W3_B_B",
+        "material": "insulation",
+        "max_abs_pct": 3.1715492656390287,
+        "principal_pct": [
+          1.4456345693622419,
+          -3.1715492656390287
+        ],
+        "area_mm2": 763.3077647073587,
+        "uv_condition": 3.5030757022942836,
+        "xyz_centroid_mm": [
+          634.5454545454545,
+          331.28922994547025,
+          1114.9968624145165
+        ],
+        "max_edge_pct_panel": 1.5706000028332223,
+        "triangle_index": 62
+      },
+      {
+        "id": "H08_CANOPY_I3_B_B",
+        "material": "lining",
+        "max_abs_pct": 3.168630297689601,
+        "principal_pct": [
+          1.4488224622277501,
+          -3.168630297689601
+        ],
+        "area_mm2": 733.2901763235833,
+        "uv_condition": 3.436959901842286,
+        "xyz_centroid_mm": [
+          634.5454545454545,
+          318.02553236345636,
+          1101.4161624164035
+        ],
+        "max_edge_pct_panel": 1.5920524823746396,
+        "triangle_index": 62
+      },
+      {
+        "id": "H08_CANOPY_W3_A_B_B",
+        "material": "insulation",
+        "max_abs_pct": 3.1588271701997073,
+        "principal_pct": [
+          0.5947827455161203,
+          -3.1588271701997073
+        ],
+        "area_mm2": 2017.9370346689018,
+        "uv_condition": 2.9963843805507357,
+        "xyz_centroid_mm": [
+          240.45454545454547,
+          231.26957533503864,
+          750.0658461445227
+        ],
+        "max_edge_pct_panel": 0.6361057950031945,
+        "triangle_index": 4
+      },
+      {
+        "id": "L08_CONTINUOUS_COVER_I4",
+        "material": "lining",
+        "max_abs_pct": 3.1462349596865558,
+        "principal_pct": [
+          3.1462349596865558,
+          -0.8112177967277923
+        ],
+        "area_mm2": 1934.1793453280552,
+        "uv_condition": 5.428580760075663,
+        "xyz_centroid_mm": [
+          993.2291666666666,
+          509.6742295438134,
+          516.2528131050118
+        ],
+        "max_edge_pct_panel": 0.91347565729476,
+        "triangle_index": 197
+      },
+      {
+        "id": "H08_CANOPY_W2_B_A_B",
+        "material": "insulation",
+        "max_abs_pct": 3.079050098810421,
+        "principal_pct": [
+          3.079050098810421,
+          -1.4305738544251656
+        ],
+        "area_mm2": 907.3083461939598,
+        "uv_condition": 2.7681814569605567,
+        "xyz_centroid_mm": [
+          460.6818181818182,
+          -192.33126416935804,
+          1205.9082214110224
+        ],
+        "max_edge_pct_panel": 1.8135221043326766,
+        "triangle_index": 25
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I6_A_B_B",
+        "material": "lining",
+        "max_abs_pct": 3.0625298777550936,
+        "principal_pct": [
+          0.40630217458603735,
+          -3.0625298777550936
+        ],
+        "area_mm2": 14892.194420522577,
+        "uv_condition": 7.274556335833981,
+        "xyz_centroid_mm": [
+          906.6666666666666,
+          446.5548641453385,
+          584.2078384787337
+        ],
+        "max_edge_pct_panel": 0.5824478255453736,
+        "triangle_index": 68
+      },
+      {
+        "id": "H08_CANOPY_O2_B_A_B",
+        "material": "outer",
+        "max_abs_pct": 2.986152461089997,
+        "principal_pct": [
+          2.986152461089997,
+          -1.431954851693773
+        ],
+        "area_mm2": 943.8125564901098,
+        "uv_condition": 2.805000967360529,
+        "xyz_centroid_mm": [
+          460.6818181818182,
+          -200.71932474438404,
+          1222.938499728876
+        ],
+        "max_edge_pct_panel": 1.786930682811727,
+        "triangle_index": 25
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O6_A_B_B",
+        "material": "outer",
+        "max_abs_pct": 2.9294897194949376,
+        "principal_pct": [
+          0.3892270244311824,
+          -2.9294897194949376
+        ],
+        "area_mm2": 25801.988444216255,
+        "uv_condition": 2.092450318056687,
+        "xyz_centroid_mm": [
+          863.3333333333334,
+          453.4671379906493,
+          568.3947288706527
+        ],
+        "max_edge_pct_panel": 0.6373081761318344,
+        "triangle_index": 32
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I6_B_B_B_A",
+        "material": "lining",
+        "max_abs_pct": 2.903514651659711,
+        "principal_pct": [
+          1.3252374588947902,
+          -2.903514651659711
+        ],
+        "area_mm2": 520.3753245512044,
+        "uv_condition": 4.3801540815329805,
+        "xyz_centroid_mm": [
+          2112.5,
+          263.67634216718557,
+          87.68504725376219
+        ],
+        "max_edge_pct_panel": 0.6591521934087963,
+        "triangle_index": 30
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W6_A_B_B",
+        "material": "insulation",
+        "max_abs_pct": 2.8920281878158094,
+        "principal_pct": [
+          0.3782565133335636,
+          -2.8920281878158094
+        ],
+        "area_mm2": 24133.365488667612,
+        "uv_condition": 2.1225624276222583,
+        "xyz_centroid_mm": [
+          863.3333333333334,
+          430.8791207883367,
+          573.917010004017
+        ],
+        "max_edge_pct_panel": 0.6117951720156611,
+        "triangle_index": 32
+      },
+      {
+        "id": "S08_WRAP_1_I1",
+        "material": "lining",
+        "max_abs_pct": 2.839007275164973,
+        "principal_pct": [
+          2.839007275164973,
+          -0.05628819825072018
+        ],
+        "area_mm2": 448.9554059079874,
+        "uv_condition": 6.676721021557228,
+        "xyz_centroid_mm": [
+          936.2121212121214,
+          55.47905693773449,
+          683.2052723334831
+        ],
+        "max_edge_pct_panel": 0.3555983533652163,
+        "triangle_index": 102
+      },
+      {
+        "id": "H08_CANOPY_I3_B_A_A",
+        "material": "lining",
+        "max_abs_pct": 2.835585001198493,
+        "principal_pct": [
+          2.835585001198493,
+          -1.1682896759399708
+        ],
+        "area_mm2": 816.2763065311916,
+        "uv_condition": 2.883723382241443,
+        "xyz_centroid_mm": [
+          460.6818181818182,
+          28.725670880225774,
+          1231.4666262611693
+        ],
+        "max_edge_pct_panel": 1.3755103129461377,
+        "triangle_index": 20
+      },
+      {
+        "id": "H08_CANOPY_W3_B_A_A",
+        "material": "insulation",
+        "max_abs_pct": 2.833756070974913,
+        "principal_pct": [
+          2.833756070974913,
+          -1.1730533103052387
+        ],
+        "area_mm2": 853.701205593273,
+        "uv_condition": 2.9703407028497284,
+        "xyz_centroid_mm": [
+          460.6818181818182,
+          30.11439346979854,
+          1250.3901335131864
+        ],
+        "max_edge_pct_panel": 1.3577253071393458,
+        "triangle_index": 20
+      },
+      {
+        "id": "H08_CANOPY_O3_B_A_A",
+        "material": "outer",
+        "max_abs_pct": 2.8302870759039145,
+        "principal_pct": [
+          2.8302870759039145,
+          -1.1793215723260086
+        ],
+        "area_mm2": 891.1667375649843,
+        "uv_condition": 3.0598475323885097,
+        "xyz_centroid_mm": [
+          460.6818181818182,
+          31.503116059371305,
+          1269.3136407652034
+        ],
+        "max_edge_pct_panel": 1.339537125992285,
+        "triangle_index": 20
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I6_B_B_A",
+        "material": "lining",
+        "max_abs_pct": 2.7928576224748536,
+        "principal_pct": [
+          1.6051461808432865,
+          -2.7928576224748536
+        ],
+        "area_mm2": 588.1529084416276,
+        "uv_condition": 3.459545256926903,
+        "xyz_centroid_mm": [
+          1951.5384615384617,
+          319.97169819653334,
+          86.58774173446814
+        ],
+        "max_edge_pct_panel": 0.9257783074060333,
+        "triangle_index": 66
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W6_B_B_B_A",
+        "material": "insulation",
+        "max_abs_pct": 2.7500220928307506,
+        "principal_pct": [
+          1.2423248297675826,
+          -2.7500220928307506
+        ],
+        "area_mm2": 574.1698628705042,
+        "uv_condition": 4.123072036681089,
+        "xyz_centroid_mm": [
+          2112.5,
+          289.6294635771781,
+          59.636706622680386
+        ],
+        "max_edge_pct_panel": 0.6758228311181225,
+        "triangle_index": 30
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O6_A_B_A_A_A",
+        "material": "outer",
+        "max_abs_pct": 2.699170999952938,
+        "principal_pct": [
+          2.699170999952938,
+          -1.4756994899604692
+        ],
+        "area_mm2": 1385.0083357794458,
+        "uv_condition": 2.0479226439018325,
+        "xyz_centroid_mm": [
+          553.4090909090909,
+          504.39400554288204,
+          132.71731990207164
+        ],
+        "max_edge_pct_panel": 1.3366784775480367,
+        "triangle_index": 8
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I6_A_B_A_A_A",
+        "material": "lining",
+        "max_abs_pct": 2.698649117423213,
+        "principal_pct": [
+          2.698649117423213,
+          -1.2571374568570048
+        ],
+        "area_mm2": 602.9787025722725,
+        "uv_condition": 2.465775485705648,
+        "xyz_centroid_mm": [
+          495.4545454545455,
+          442.01429991216133,
+          84.65667521060662
+        ],
+        "max_edge_pct_panel": 1.3605535317135042,
+        "triangle_index": 9
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W6_A_B_A_A_A",
+        "material": "insulation",
+        "max_abs_pct": 2.6847178735422528,
+        "principal_pct": [
+          2.6847178735422528,
+          -1.4455392561439906
+        ],
+        "area_mm2": 1345.5395856196758,
+        "uv_condition": 1.9900366248219596,
+        "xyz_centroid_mm": [
+          553.4090909090909,
+          486.63090933810173,
+          148.27101730163812
+        ],
+        "max_edge_pct_panel": 1.3492072404286293,
+        "triangle_index": 8
+      },
+      {
+        "id": "S08_WRAP_1_W1",
+        "material": "insulation",
+        "max_abs_pct": 2.6598411813365974,
+        "principal_pct": [
+          2.6598411813365974,
+          -0.05339148855350029
+        ],
+        "area_mm2": 449.7782361315476,
+        "uv_condition": 6.626530273409697,
+        "xyz_centroid_mm": [
+          936.2121212121214,
+          55.47905693773449,
+          702.1737317873085
+        ],
+        "max_edge_pct_panel": 0.35835045122725173,
+        "triangle_index": 102
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W6_B_B_A",
+        "material": "insulation",
+        "max_abs_pct": 2.6531452182744553,
+        "principal_pct": [
+          1.512208856062558,
+          -2.6531452182744553
+        ],
+        "area_mm2": 640.1028966351467,
+        "uv_condition": 3.304326892118581,
+        "xyz_centroid_mm": [
+          1951.5384615384617,
+          345.9248196065259,
+          58.539401103386375
+        ],
+        "max_edge_pct_panel": 0.9388451865912417,
+        "triangle_index": 66
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O6_B_B_B_A",
+        "material": "outer",
+        "max_abs_pct": 2.629621054864417,
+        "principal_pct": [
+          2.629621054864417,
+          -0.9538440385160607
+        ],
+        "area_mm2": 654.662666832904,
+        "uv_condition": 3.595523579867815,
+        "xyz_centroid_mm": [
+          2005.1923076923076,
+          356.5882618989892,
+          30.705229753069403
+        ],
+        "max_edge_pct_panel": 0.6875263602603487,
+        "triangle_index": 18
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W5_A_A",
+        "material": "insulation",
+        "max_abs_pct": 2.580835797085257,
+        "principal_pct": [
+          2.580835797085257,
+          -0.3673641648606174
+        ],
+        "area_mm2": 64.52937105470157,
+        "uv_condition": 24.953858229823226,
+        "xyz_centroid_mm": [
+          66.5909090909091,
+          61.80942277754974,
+          35.27789817993662
+        ],
+        "max_edge_pct_panel": 0.163585576996661,
+        "triangle_index": 4
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O6_B_A",
+        "material": "outer",
+        "max_abs_pct": 2.5687488512788237,
+        "principal_pct": [
+          0.8397186081528174,
+          -2.5687488512788237
+        ],
+        "area_mm2": 4511.078789984207,
+        "uv_condition": 7.32475711706356,
+        "xyz_centroid_mm": [
+          1039.423076923077,
+          544.10677864482,
+          450.93934176300354
+        ],
+        "max_edge_pct_panel": 0.5878099572450335,
+        "triangle_index": 77
+      },
+      {
+        "id": "H08_CANOPY_W2_A_A",
+        "material": "insulation",
+        "max_abs_pct": 2.5668973867770895,
+        "principal_pct": [
+          2.5668973867770895,
+          -2.183658928891985
+        ],
+        "area_mm2": 267.93266110279905,
+        "uv_condition": 47.18825279061531,
+        "xyz_centroid_mm": [
+          66.5909090909091,
+          -3.570450222175419,
+          291.00839676696523
+        ],
+        "max_edge_pct_panel": 0.0697677442528688,
+        "triangle_index": 8
+      },
+      {
+        "id": "H08_CANOPY_I4_B_A_B_B",
+        "material": "lining",
+        "max_abs_pct": 2.5537520622082033,
+        "principal_pct": [
+          2.5537520622082033,
+          -0.44784154150945277
+        ],
+        "area_mm2": 815.6979611257201,
+        "uv_condition": 4.831125465563505,
+        "xyz_centroid_mm": [
+          530.2272727272726,
+          471.06240161865145,
+          886.5151580705098
+        ],
+        "max_edge_pct_panel": 0.46033266956684304,
+        "triangle_index": 15
+      },
+      {
+        "id": "H08_CANOPY_W2_A_B_B",
+        "material": "insulation",
+        "max_abs_pct": 2.5464502852920567,
+        "principal_pct": [
+          2.5464502852920567,
+          -2.380489080374726
+        ],
+        "area_mm2": 1496.0732450844105,
+        "uv_condition": 3.9357403502971353,
+        "xyz_centroid_mm": [
+          240.45454545454547,
+          -19.910817829259603,
+          939.8105470148163
+        ],
+        "max_edge_pct_panel": 1.3713299438418813,
+        "triangle_index": 4
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O6_B_B_A",
+        "material": "outer",
+        "max_abs_pct": 2.522020184471352,
+        "principal_pct": [
+          1.4277634076318435,
+          -2.522020184471352
+        ],
+        "area_mm2": 692.054880284928,
+        "uv_condition": 3.1832142592444095,
+        "xyz_centroid_mm": [
+          1951.5384615384617,
+          371.87794101651843,
+          30.49106047230458
+        ],
+        "max_edge_pct_panel": 0.9462787466686162,
+        "triangle_index": 66
+      },
+      {
+        "id": "H08_CANOPY_O3_B_A_B_B",
+        "material": "outer",
+        "max_abs_pct": 2.511404426370345,
+        "principal_pct": [
+          2.511404426370345,
+          -0.7547775112773936
+        ],
+        "area_mm2": 1025.1905447492568,
+        "uv_condition": 3.5984372157304976,
+        "xyz_centroid_mm": [
+          460.6818181818182,
+          298.5330159989848,
+          1159.1550072607972
+        ],
+        "max_edge_pct_panel": 0.8322452557663507,
+        "triangle_index": 15
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_W6_B_A",
+        "material": "insulation",
+        "max_abs_pct": 2.4982112593620376,
+        "principal_pct": [
+          0.8098734015681508,
+          -2.4982112593620376
+        ],
+        "area_mm2": 4232.281016409133,
+        "uv_condition": 6.976698939141131,
+        "xyz_centroid_mm": [
+          1039.423076923077,
+          514.154931378098,
+          454.32033021200215
+        ],
+        "max_edge_pct_panel": 0.5794867137376869,
+        "triangle_index": 77
+      },
+      {
+        "id": "H08_CANOPY_O2_A_B_B",
+        "material": "outer",
+        "max_abs_pct": 2.4914860830996366,
+        "principal_pct": [
+          2.4914860830996366,
+          -0.9382478692167573
+        ],
+        "area_mm2": 996.5145762970875,
+        "uv_condition": 1.0576500163210578,
+        "xyz_centroid_mm": [
+          379.54545454545456,
+          -29.728514913696813,
+          1215.3065760000275
+        ],
+        "max_edge_pct_panel": 1.4169134059450084,
+        "triangle_index": 24
+      },
+      {
+        "id": "S08_WRAP_1_O1",
+        "material": "outer",
+        "max_abs_pct": 2.4810229082723234,
+        "principal_pct": [
+          2.4810229082723234,
+          -0.050372687945943184
+        ],
+        "area_mm2": 450.69394187737714,
+        "uv_condition": 6.579475932927537,
+        "xyz_centroid_mm": [
+          936.2121212121214,
+          55.47905693773449,
+          721.1421912411339
+        ],
+        "max_edge_pct_panel": 0.36044892589917055,
+        "triangle_index": 102
+      },
+      {
+        "id": "H08_CANOPY_I4_B_A_B_A",
+        "material": "lining",
+        "max_abs_pct": 2.4701482200918723,
+        "principal_pct": [
+          0.20064060723361532,
+          -2.4701482200918723
+        ],
+        "area_mm2": 1110.6026921946693,
+        "uv_condition": 3.260032784026148,
+        "xyz_centroid_mm": [
+          449.09090909090907,
+          501.1823131565308,
+          613.1911017735214
+        ],
+        "max_edge_pct_panel": 0.2919931326486713,
+        "triangle_index": 4
+      },
+      {
+        "id": "L08_CONTINUOUS_COVER_O4_A_A_B",
+        "material": "outer",
+        "max_abs_pct": 2.453010192674321,
+        "principal_pct": [
+          1.0127046816010399,
+          -2.453010192674321
+        ],
+        "area_mm2": 942.6429968150442,
+        "uv_condition": 1.0294129996478394,
+        "xyz_centroid_mm": [
+          1275.5208333333333,
+          493.7016710571652,
+          423.04238680113303
+        ],
+        "max_edge_pct_panel": 1.3876789843163317,
+        "triangle_index": 23
+      },
+      {
+        "id": "H08_CANOPY_W3_B_A_B_B",
+        "material": "insulation",
+        "max_abs_pct": 2.446331027798898,
+        "principal_pct": [
+          2.446331027798898,
+          -0.7514540814317905
+        ],
+        "area_mm2": 989.4262893121769,
+        "uv_condition": 3.485296477887871,
+        "xyz_centroid_mm": [
+          460.6818181818182,
+          286.533762560124,
+          1144.462518639564
+        ],
+        "max_edge_pct_panel": 0.8397300703721355,
+        "triangle_index": 15
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_I6_B_A",
+        "material": "lining",
+        "max_abs_pct": 2.414363577315759,
+        "principal_pct": [
+          0.7759079286869142,
+          -2.414363577315759
+        ],
+        "area_mm2": 3953.3457016464167,
+        "uv_condition": 6.6321849422650505,
+        "xyz_centroid_mm": [
+          1039.423076923077,
+          484.20308411137603,
+          457.7013186610008
+        ],
+        "max_edge_pct_panel": 0.5695195881228576,
+        "triangle_index": 77
+      },
+      {
+        "id": "H08_CANOPY_I3_A_A",
+        "material": "lining",
+        "max_abs_pct": 2.406437997155786,
+        "principal_pct": [
+          2.406437997155786,
+          -2.1011236359656515
+        ],
+        "area_mm2": 113.1569693230997,
+        "uv_condition": 100.46755499773916,
+        "xyz_centroid_mm": [
+          66.5909090909091,
+          1.8925069179971648,
+          277.97945462600575
+        ],
+        "max_edge_pct_panel": 0.062025401693022175,
+        "triangle_index": 1
+      },
+      {
+        "id": "H08_CANOPY_I3_B_A_B_B",
+        "material": "lining",
+        "max_abs_pct": 2.381762815915689,
+        "principal_pct": [
+          2.381762815915689,
+          -0.7478569130633717
+        ],
+        "area_mm2": 953.6626465290078,
+        "uv_condition": 3.374099953331509,
+        "xyz_centroid_mm": [
+          460.6818181818182,
+          274.5345091212633,
+          1129.7700300183303
+        ],
+        "max_edge_pct_panel": 0.8460256402143207,
+        "triangle_index": 15
+      },
+      {
+        "id": "H08_CANOPY_I2_B_B",
+        "material": "lining",
+        "max_abs_pct": 2.3418779314513416,
+        "principal_pct": [
+          1.8247057765742536,
+          -2.3418779314513416
+        ],
+        "area_mm2": 633.8730118444912,
+        "uv_condition": 2.317992920166643,
+        "xyz_centroid_mm": [
+          808.409090909091,
+          -250.93504834527573,
+          1085.4539281345885
+        ],
+        "max_edge_pct_panel": 1.663814071252423,
+        "triangle_index": 99
+      },
+      {
+        "id": "H08_CANOPY_O3_A_B_A",
+        "material": "outer",
+        "max_abs_pct": 2.3280434666535843,
+        "principal_pct": [
+          0.9094051388542468,
+          -2.3280434666535843
+        ],
+        "area_mm2": 1779.2977929839792,
+        "uv_condition": 3.339136006407484,
+        "xyz_centroid_mm": [
+          240.45454545454547,
+          106.70749917716614,
+          926.6512360696155
+        ],
+        "max_edge_pct_panel": 0.967524203524206,
+        "triangle_index": 3
+      },
+      {
+        "id": "H08_CANOPY_O4_B_A_B_A",
+        "material": "outer",
+        "max_abs_pct": 2.305025816355255,
+        "principal_pct": [
+          2.305025816355255,
+          -0.2463285685269656
+        ],
+        "area_mm2": 1157.479769011168,
+        "uv_condition": 5.910626320178612,
+        "xyz_centroid_mm": [
+          460.6818181818182,
+          504.98670408825836,
+          844.1395854677803
+        ],
+        "max_edge_pct_panel": 0.36826992236767,
+        "triangle_index": 10
+      },
+      {
+        "id": "H08_CANOPY_W2_B_B",
+        "material": "insulation",
+        "max_abs_pct": 2.2634919865146097,
+        "principal_pct": [
+          1.7598464767127453,
+          -2.2634919865146097
+        ],
+        "area_mm2": 665.9758754958735,
+        "uv_condition": 2.3551284979305174,
+        "xyz_centroid_mm": [
+          808.409090909091,
+          -263.64092702842305,
+          1099.5588875419332
+        ],
+        "max_edge_pct_panel": 1.6385091188112932,
+        "triangle_index": 99
+      },
+      {
+        "id": "H08_CANOPY_W4_B_A_B_A",
+        "material": "insulation",
+        "max_abs_pct": 2.2619280017057264,
+        "principal_pct": [
+          2.2619280017057264,
+          -0.24488237000193092
+        ],
+        "area_mm2": 1128.0291770954213,
+        "uv_condition": 5.838849871785931,
+        "xyz_centroid_mm": [
+          460.6818181818182,
+          486.9112868558829,
+          838.3395163986688
+        ],
+        "max_edge_pct_panel": 0.37168367791101664,
+        "triangle_index": 10
+      },
+      {
+        "id": "H08_CANOPY_O2_B_B",
+        "material": "outer",
+        "max_abs_pct": 2.260239126007735,
+        "principal_pct": [
+          1.7685640400715075,
+          -2.260239126007735
+        ],
+        "area_mm2": 761.9359221040902,
+        "uv_condition": 2.8771159786348273,
+        "xyz_centroid_mm": [
+          634.5454545454545,
+          -14.41895257134099,
+          1270.1841846135906
+        ],
+        "max_edge_pct_panel": 1.6123786898249448,
+        "triangle_index": 62
+      },
+      {
+        "id": "H08_CANOPY_W3_A_B_A",
+        "material": "insulation",
+        "max_abs_pct": 2.255991355148046,
+        "principal_pct": [
+          0.9003774624281036,
+          -2.255991355148046
+        ],
+        "area_mm2": 1646.0742290193166,
+        "uv_condition": 3.5802221219455075,
+        "xyz_centroid_mm": [
+          240.45454545454547,
+          96.53639233836452,
+          910.6689023254024
+        ],
+        "max_edge_pct_panel": 0.9439195516216414,
+        "triangle_index": 3
+      },
+      {
+        "id": "L08_CONTINUOUS_COVER_W1",
+        "material": "insulation",
+        "max_abs_pct": 2.2469755964726446,
+        "principal_pct": [
+          0.8134971990131135,
+          -2.2469755964726446
+        ],
+        "area_mm2": 1071.0064830282306,
+        "uv_condition": 2.5211468366632377,
+        "xyz_centroid_mm": [
+          1162.6041666666667,
+          -498.4741446930777,
+          434.17204464478453
+        ],
+        "max_edge_pct_panel": 1.3798785843548211,
+        "triangle_index": 216
+      },
+      {
+        "id": "L08_CONTINUOUS_COVER_O1_A_A_B",
+        "material": "outer",
+        "max_abs_pct": 2.224235122377616,
+        "principal_pct": [
+          1.0365122169379681,
+          -2.224235122377616
+        ],
+        "area_mm2": 1012.4330428956139,
+        "uv_condition": 2.4851970747827354,
+        "xyz_centroid_mm": [
+          1162.6041666666667,
+          -498.4741446930777,
+          442.91391596171417
+        ],
+        "max_edge_pct_panel": 1.2186031516254303,
+        "triangle_index": 24
+      },
+      {
+        "id": "H08_CANOPY_O3_A_A",
+        "material": "outer",
+        "max_abs_pct": 2.2207438432352955,
+        "principal_pct": [
+          0.3563739764099516,
+          -2.2207438432352955
+        ],
+        "area_mm2": 549.6947728764443,
+        "uv_condition": 16.933468029487482,
+        "xyz_centroid_mm": [
+          66.5909090909091,
+          60.504050920362396,
+          248.11338564653195
+        ],
+        "max_edge_pct_panel": 0.08686734536889062,
+        "triangle_index": 8
+      },
+      {
+        "id": "H08_CANOPY_I2_B_A_A",
+        "material": "lining",
+        "max_abs_pct": 2.136607514512545,
+        "principal_pct": [
+          2.136607514512545,
+          -1.1846892570318457
+        ],
+        "area_mm2": 1002.0127844904356,
+        "uv_condition": 2.280305518583713,
+        "xyz_centroid_mm": [
+          460.6818181818182,
+          -333.17683150487187,
+          1074.4731738742828
+        ],
+        "max_edge_pct_panel": 1.6379395604305902,
+        "triangle_index": 20
+      },
+      {
+        "id": "H08_CANOPY_W2_B_A_A",
+        "material": "insulation",
+        "max_abs_pct": 2.0940782943252634,
+        "principal_pct": [
+          2.0940782943252634,
+          -1.1906149031509883
+        ],
+        "area_mm2": 1035.9903742486817,
+        "uv_condition": 2.303895650004821,
+        "xyz_centroid_mm": [
+          460.6818181818182,
+          -347.2534623630616,
+          1087.2164649316842
+        ],
+        "max_edge_pct_panel": 1.6288473823375615,
+        "triangle_index": 20
+      },
+      {
+        "id": "H08_CANOPY_O2_B_A_A",
+        "material": "outer",
+        "max_abs_pct": 2.04998261128182,
+        "principal_pct": [
+          2.04998261128182,
+          -1.1971502632821318
+        ],
+        "area_mm2": 1070.0076931194005,
+        "uv_condition": 2.3296521985014698,
+        "xyz_centroid_mm": [
+          460.6818181818182,
+          -361.3300932212512,
+          1099.9597559890858
+        ],
+        "max_edge_pct_panel": 1.6191743421209992,
+        "triangle_index": 20
+      },
+      {
+        "id": "O08_SMOOTH_LOWER_O6_A_A_B_B",
+        "material": "outer",
+        "max_abs_pct": 2.033880242163877,
+        "principal_pct": [
+          0.28412957857295584,
+          -2.033880242163877
+        ],
+        "area_mm2": 3558.09946809224,
+        "uv_condition": 6.691479963584918,
+        "xyz_centroid_mm": [
+          425.90909090909093,
+          531.0007540317339,
+          470.1414162023077
+        ],
+        "max_edge_pct_panel": 0.5711045667720516,
+        "triangle_index": 32
+      },
+      {
+        "id": "H08_CANOPY_I3_A_B_A",
+        "material": "lining",
+        "max_abs_pct": 2.0217011738172252,
+        "principal_pct": [
+          0.35169301679380816,
+          -2.0217011738172252
+        ],
+        "area_mm2": 1947.2005876598344,
+        "uv_condition": 3.0688710959275234,
+        "xyz_centroid_mm": [
+          240.45454545454547,
+          214.48898474810971,
+          741.1930351716336
+        ],
+        "max_edge_pct_panel": 0.4551989897350506,
+        "triangle_index": 8
+      }
+    ],
+    "note": "Geometric distortion of linear triangles. Not a fabric stress or strain prediction. Check thin triangles first and review the full panel area before resizing."
+  }
+}

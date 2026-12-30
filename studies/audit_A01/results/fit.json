@@ -1,0 +1,290 @@
+{
+  "section": [
+    {
+      "x": 1050,
+      "z": 230,
+      "y_intercepts": {
+        "M_TORSO": [
+          -99.10442,
+          99.10442
+        ],
+        "M_PELVIS": [
+          -194.10914,
+          194.10914
+        ],
+        "M_THIGH-1": [
+          -197.87827,
+          -32.12173
+        ],
+        "M_THIGH1": [
+          32.12173,
+          197.87827
+        ],
+        "O08_SMOOTH_LOWER": [
+          -533.71304,
+          -471.92381,
+          472.2497,
+          534.27412
+        ]
+      },
+      "shell_width_y": 62.02442000000002,
+      "body_to_shell_y": 274.37143000000003
+    },
+    {
+      "x": 1110,
+      "z": 230,
+      "y_intercepts": {
+        "D_C1_LEFT_COLUMN": [
+          -467.5,
+          -465.0,
+          -425.0,
+          -422.5
+        ],
+        "PAD_D_C1_LEFT_COLUMN": [
+          -495.9252,
+          -394.0748
+        ],
+        "M_PELVIS": [
+          -169.51382,
+          169.51382
+        ],
+        "M_THIGH-1": [
+          -197.79825,
+          -32.20175
+        ],
+        "M_THIGH1": [
+          32.20175,
+          197.79825
+        ],
+        "O08_SMOOTH_LOWER": [
+          -530.68224,
+          -471.58614,
+          472.10121,
+          534.53969
+        ]
+      },
+      "shell_width_y": 62.43847999999997,
+      "body_to_shell_y": 274.30296
+    },
+    {
+      "x": 1250,
+      "z": 230,
+      "y_intercepts": {
+        "M_THIGH-1": [
+          -196.02542,
+          -33.97458
+        ],
+        "M_THIGH1": [
+          33.97458,
+          196.02542
+        ],
+        "O08_SMOOTH_LOWER": [
+          -526.05996,
+          -462.39407,
+          461.95924,
+          525.44281
+        ]
+      },
+      "shell_width_y": 63.483569999999986,
+      "body_to_shell_y": 265.93382
+    },
+    {
+      "x": 1400,
+      "z": 230,
+      "y_intercepts": {
+        "PAD_D_C2_LEFT_COLUMN": [
+          -491.85828,
+          -398.14172
+        ],
+        "M_THIGH-1": [
+          -192.17817,
+          -37.82183
+        ],
+        "M_THIGH1": [
+          37.82183,
+          192.17817
+        ],
+        "O08_SMOOTH_LOWER": [
+          -513.52337,
+          -449.89671,
+          449.97921,
+          511.9605
+        ]
+      },
+      "shell_width_y": 61.98129,
+      "body_to_shell_y": 257.80104000000006
+    }
+  ],
+  "thigh_width_y": 165.75654669928656,
+  "desk_plane": {
+    "slope": 0.2867453857588079,
+    "initial_vertical_clearance": -3.826113937290927,
+    "park_vertical_clearance": -26.76574479799556,
+    "test_vertical_shift": 6.0,
+    "additional_rise_for_80": 22.939630860704632,
+    "test_clearance_to_beams_vertical": 2.173886062709073,
+    "test_lower_bound_normal_to_beams": 2.0896734034163984,
+    "test_clearance_to_risers_normal": 3.690093667456507,
+    "note": "Full plane envelope vs both tube walls. Test shifts plate +6 and follows slope, laptop follows slope only. Excludes slides, joints, real supports, tolerances, hands and cover."
+  },
+  "head_yaw": {
+    "scope": "Sampled head vertices to mesh, yaw at fixed head centre. No anatomy or textile movement.",
+    "measurements": [
+      {
+        "angle": -90,
+        "distances": {
+          "H08_CANOPY": 150.865,
+          "S08_WRAP_1": 155.111,
+          "S08_WRAP_-1": 148.999,
+          "H08_REMOVABLE_NAPE_PILLOW": 51.853
+        }
+      },
+      {
+        "angle": -75,
+        "distances": {
+          "H08_CANOPY": 152.101,
+          "S08_WRAP_1": 155.316,
+          "S08_WRAP_-1": 149.742,
+          "H08_REMOVABLE_NAPE_PILLOW": 52.701
+        }
+      },
+      {
+        "angle": -60,
+        "distances": {
+          "H08_CANOPY": 153.189,
+          "S08_WRAP_1": 156.072,
+          "S08_WRAP_-1": 150.53,
+          "H08_REMOVABLE_NAPE_PILLOW": 53.156
+        }
+      },
+      {
+        "angle": -45,
+        "distances": {
+          "H08_CANOPY": 154.241,
+          "S08_WRAP_1": 156.986,
+          "S08_WRAP_-1": 151.683,
+          "H08_REMOVABLE_NAPE_PILLOW": 53.567
+        }
+      },
+      {
+        "angle": -30,
+        "distances": {
+          "H08_CANOPY": 154.747,
+          "S08_WRAP_1": 157.794,
+          "S08_WRAP_-1": 153.729,
+          "H08_REMOVABLE_NAPE_PILLOW": 53.345
+        }
+      },
+      {
+        "angle": -15,
+        "distances": {
+          "H08_CANOPY": 154.821,
+          "S08_WRAP_1": 158.124,
+          "S08_WRAP_-1": 155.52,
+          "H08_REMOVABLE_NAPE_PILLOW": 52.499
+        }
+      },
+      {
+        "angle": 0,
+        "distances": {
+          "H08_CANOPY": 154.921,
+          "S08_WRAP_1": 156.915,
+          "S08_WRAP_-1": 156.915,
+          "H08_REMOVABLE_NAPE_PILLOW": 52.446
+        }
+      },
+      {
+        "angle": 15,
+        "distances": {
+          "H08_CANOPY": 154.962,
+          "S08_WRAP_1": 155.52,
+          "S08_WRAP_-1": 158.124,
+          "H08_REMOVABLE_NAPE_PILLOW": 52.499
+        }
+      },
+      {
+        "angle": 30,
+        "distances": {
+          "H08_CANOPY": 154.749,
+          "S08_WRAP_1": 153.729,
+          "S08_WRAP_-1": 157.794,
+          "H08_REMOVABLE_NAPE_PILLOW": 53.345
+        }
+      },
+      {
+        "angle": 45,
+        "distances": {
+          "H08_CANOPY": 154.403,
+          "S08_WRAP_1": 151.683,
+          "S08_WRAP_-1": 156.986,
+          "H08_REMOVABLE_NAPE_PILLOW": 53.567
+        }
+      },
+      {
+        "angle": 60,
+        "distances": {
+          "H08_CANOPY": 153.228,
+          "S08_WRAP_1": 150.53,
+          "S08_WRAP_-1": 156.072,
+          "H08_REMOVABLE_NAPE_PILLOW": 53.156
+        }
+      },
+      {
+        "angle": 75,
+        "distances": {
+          "H08_CANOPY": 152.063,
+          "S08_WRAP_1": 149.742,
+          "S08_WRAP_-1": 155.316,
+          "H08_REMOVABLE_NAPE_PILLOW": 52.653
+        }
+      },
+      {
+        "angle": 90,
+        "distances": {
+          "H08_CANOPY": 150.944,
+          "S08_WRAP_1": 148.999,
+          "S08_WRAP_-1": 155.111,
+          "H08_REMOVABLE_NAPE_PILLOW": 51.738
+        }
+      }
+    ]
+  },
+  "e01_rest_screen": {
+    "LAPTOP_BASE": {
+      "M_FOREARM-1": {
+        "inside_vertex_count": 0,
+        "nearest_vertex_mm": 28.568
+      },
+      "M_HAND-1": {
+        "inside_vertex_count": 0,
+        "nearest_vertex_mm": 15.243
+      },
+      "M_FOREARM1": {
+        "inside_vertex_count": 0,
+        "nearest_vertex_mm": 28.568
+      },
+      "M_HAND1": {
+        "inside_vertex_count": 0,
+        "nearest_vertex_mm": 15.243
+      }
+    },
+    "K07_PASSIVE_FLAP_CLOSED": {
+      "M_FOREARM-1": {
+        "inside_vertex_count": 185,
+        "nearest_vertex_mm": 0.035
+      },
+      "M_HAND-1": {
+        "inside_vertex_count": 0,
+        "nearest_vertex_mm": 11.798
+      },
+      "M_FOREARM1": {
+        "inside_vertex_count": 185,
+        "nearest_vertex_mm": 0.057
+      },
+      "M_HAND1": {
+        "inside_vertex_count": 0,
+        "nearest_vertex_mm": 11.781
+      }
+    }
+  }
+}

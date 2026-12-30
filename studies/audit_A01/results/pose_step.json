@@ -1,0 +1,42 @@
+{
+  "M_FOREARM-1": {
+    "K07_PASSIVE_FLAP_CLOSED": {
+      "gap_mm": 0.0,
+      "intersection_cm3": 9.65433
+    },
+    "LAPTOP_BASE": {
+      "gap_mm": 11.74395,
+      "intersection_cm3": 0.0
+    }
+  },
+  "M_HAND-1": {
+    "K07_PASSIVE_FLAP_CLOSED": {
+      "gap_mm": 12.54974,
+      "intersection_cm3": 0.0
+    },
+    "LAPTOP_BASE": {
+      "gap_mm": 15.18418,
+      "intersection_cm3": 0.0
+    }
+  },
+  "M_FOREARM1": {
+    "K07_PASSIVE_FLAP_CLOSED": {
+      "gap_mm": 0.0,
+      "intersection_cm3": 9.65415
+    },
+    "LAPTOP_BASE": {
+      "gap_mm": 11.74395,
+      "intersection_cm3": 0.0
+    }
+  },
+  "M_HAND1": {
+    "K07_PASSIVE_FLAP_CLOSED": {
+      "gap_mm": 12.54974,
+      "intersection_cm3": 0.0
+    },
+    "LAPTOP_BASE": {
+      "gap_mm": 15.18418,
+      "intersection_cm3": 0.0
+    }
+  }
+}
