@@ -1,0 +1,89 @@
+{
+  "revision": "R10",
+  "verification": {
+    "STEP": true,
+    "support_contacts": true,
+    "cloth_equipment": true,
+    "slide": true,
+    "work_and_exit": true,
+    "profile_triangles": true,
+    "flap": true,
+    "fit": true,
+    "motion": true,
+    "P2": true,
+    "P2_source": true,
+    "pull_bounds": true,
+    "split": true,
+    "routes": true,
+    "simulation": true,
+    "areas": true
+  },
+  "production_ready": false,
+  "physical_testing": false,
+  "assisted_exit_only": true,
+  "input_sha256": {
+    "R08/cad/model_R08.json": "24e9297daa3b5defa1f84e015e33c6ce3ce87777a7f79eac96e84dc9689d5d0a",
+    "R08/cad/Lezhandr_R08_interior.step": "56535fe6d6fe6c6db9f91c0dba33ba93d97db43cf69d44601bd3fde764ae667e"
+  },
+  "fit": {
+    "roll_width_mm": 166.0000002000005,
+    "thigh_y_span_mm": 165.75654669928656,
+    "minimum_lateral_mm": 17.12172655035647,
+    "above_deck_mm": 220.00000010000025,
+    "roof_lower_bound_mm": 152.22024429245243,
+    "reach_mm": {
+      "K_R": 410.8835261987608,
+      "Z01": 505.38266890921403,
+      "Z05a": 504.80665423203897,
+      "Z05b": 586.5736631783193,
+      "W07_release": 593.0616455795898,
+      "W07_previous_deck": 701.925766535247
+    },
+    "upper_arm_and_forearm_mm": 615.6055050963307,
+    "panel_y_extents_mm": [
+      -1330.0000001,
+      2223.136641167759
+    ],
+    "right_of_deck_mm": 1823.136641167759,
+    "motion_width_mm": 3553.136641267759,
+    "base_and_parked_desk_mm": 2040.0000001,
+    "scope": "Bounds for one manikin. No head rotation, walls, helper, retained parts or handling room."
+  },
+  "pose_samples": 541,
+  "profiles_passed": 1424,
+  "flap_angles": 37,
+  "cut_count": 137,
+  "joins": 27,
+  "step_count": 5,
+  "air_reference": {
+    "outside_C": 10,
+    "quilt_R": 1.2,
+    "flow_m3_h": 10,
+    "laptop_retained": 0.15,
+    "laptop_air_W": 5.25,
+    "air_target_C": 26,
+    "G_W_K": 8.712577175825562,
+    "demand_W": 79.15123481320899,
+    "shortfall_W": 39.15123481320899,
+    "within_ideal_budget": false
+  },
+  "controller": {
+    "tests_passed": 98,
+    "link_stop_observed_ms": {
+      "status": 900,
+      "ack": 900,
+      "repeat": 1000,
+      "boot": 900,
+      "late": 900
+    },
+    "link_sweep_from_confirmed_frame_ms": [
+      1000,
+      1296
+    ],
+    "java_case_count": 729,
+    "max_java_case_error_W": 2.842170943040401e-14,
+    "two_simulated_zones": true,
+    "physical_outputs": false,
+    "legacy_HW_compatible": false
+  }
+}

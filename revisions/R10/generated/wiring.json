@@ -1,0 +1,97 @@
+{
+  "routes": {
+    "W01_POWER_TO_DESK": {
+      "axis_mm": 927.8354928246694,
+      "endpoint_gaps_mm": {
+        "LAPTOP_BASE": 0.0,
+        "J10_EXTERNAL": 0.0
+      },
+      "nearest_other_part": "T10_TRAY",
+      "axis_gap_mm": 11.751349705488126,
+      "nominal_6mm_cable_gap_mm": 8.751349705488126
+    },
+    "W02_USB_DATA": {
+      "axis_mm": 866.8470112646202,
+      "endpoint_gaps_mm": {
+        "LAPTOP_BASE": 0.0,
+        "J10_EXTERNAL": 0.0
+      },
+      "nearest_other_part": "KEY_1_0",
+      "axis_gap_mm": 13.766739019357454,
+      "nominal_6mm_cable_gap_mm": 10.766739019357454
+    },
+    "W03_BACK_HEATER": {
+      "axis_mm": 480.59813616599604,
+      "endpoint_gaps_mm": {
+        "EH08_BACK_CASSETTE": 0.0,
+        "J10_EXTERNAL": 0.0
+      },
+      "nearest_other_part": "T10_TRAY",
+      "axis_gap_mm": 273.92250536802504,
+      "nominal_6mm_cable_gap_mm": 270.92250536802504
+    },
+    "W04_SEAT_HEATER": {
+      "axis_mm": 441.69087564366134,
+      "endpoint_gaps_mm": {
+        "EH08_SEAT_CASSETTE": 0.0,
+        "J10_EXTERNAL": 0.0
+      },
+      "nearest_other_part": "D10_SKID1",
+      "axis_gap_mm": 79.40403012442127,
+      "nominal_6mm_cable_gap_mm": 76.40403012442127
+    },
+    "W05_BACK_NTC": {
+      "axis_mm": 473.9750517882097,
+      "endpoint_gaps_mm": {
+        "EH08_BACK_CASSETTE": 0.0,
+        "J10_EXTERNAL": 0.0
+      },
+      "nearest_other_part": "T10_TRAY",
+      "axis_gap_mm": 298.56606670392773,
+      "nominal_6mm_cable_gap_mm": 295.56606670392773
+    },
+    "W06_SEAT_NTC": {
+      "axis_mm": 588.9028045845656,
+      "endpoint_gaps_mm": {
+        "EH08_SEAT_CASSETTE": 0.0,
+        "J10_EXTERNAL": 0.0
+      },
+      "nearest_other_part": "D10_SKID1",
+      "axis_gap_mm": 77.9289390746727,
+      "nominal_6mm_cable_gap_mm": 74.9289390746727
+    },
+    "W07_Z01_INTERLOCK": {
+      "axis_mm": 1322.7740323013243,
+      "endpoint_gaps_mm": {
+        "B10_R": 0.0,
+        "L10_QUILT": 0.0,
+        "J10_EXTERNAL": 0.0
+      },
+      "nearest_other_part": "EH08_SEAT_CASSETTE",
+      "axis_gap_mm": 43.826885093593866,
+      "nominal_6mm_cable_gap_mm": 40.826885093593866
+    }
+  },
+  "release": {
+    "position_mm": [
+      1035,
+      394,
+      258
+    ],
+    "name": "J10_Z01_RELEASE",
+    "action": "Hand-disconnect NC and diagnostic pairs before releasing the right bolster",
+    "base_exit_mm": 0.0,
+    "BASE_axis_mm": 1181.7915348905449,
+    "REMOVABLE_axis_mm": 140.9824974107795
+  },
+  "minimum_axis_spacing_mm": 25.000914886856556,
+  "closest_pair": [
+    "W04_SEAT_HEATER",
+    "W06_SEAT_NTC"
+  ],
+  "step_segments_read_back": 33,
+  "minimum_other_axis_gap_mm": 11.751349705488126,
+  "file": "Lezhandr_R10_routes.step",
+  "step_valid": true,
+  "scope": "Stationary work setup. Connector bodies and port positions unverified. No bend, textile compression or moving cable validation. Disconnect desk leads and remove loose ends before slide travel."
+}

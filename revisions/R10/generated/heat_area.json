@@ -1,0 +1,15 @@
+{
+  "upper_area_m2": 4.83889481114688,
+  "components_m2": {
+    "hood": 1.5957653029304601,
+    "rear": 0.9139927472517154,
+    "upper": 0.29517194635953437,
+    "flap": 0.19290638150448364,
+    "flap_sides": 0.067646,
+    "quilt": 0.8124331122500197,
+    "toe": 0.20815299999999998,
+    "bolster_sides": 0.7528263208506668
+  },
+  "base_area_m2": 1.616,
+  "scope": "Estimate of outer patches, including side cushions. Openings, gaps and overlaps unmeasured."
+}

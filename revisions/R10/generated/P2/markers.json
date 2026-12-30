@@ -1,0 +1,1267 @@
+{
+  "outer": {
+    "width_mm": 1500,
+    "length_mm": 24621.895083923162,
+    "selvedge_mm": 15,
+    "gap_mm": 20,
+    "placements": [
+      {
+        "id": "H10_ARCH_M",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          602.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "H10_REAR_M",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          686.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "S10_SHOULDER_M",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          920.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z02_LAP",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          964.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "B10_RAMP_M",
+        "copy": 1,
+        "translation_mm": [
+          5578.1527904342165,
+          827.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "F10_DECK_M_P01",
+        "copy": 1,
+        "translation_mm": [
+          7877.89508392316,
+          27.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "F10_DECK_M_P02",
+        "copy": 1,
+        "translation_mm": [
+          9941.89508392316,
+          27.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "L10_TOE_M",
+        "copy": 1,
+        "translation_mm": [
+          9941.89508392316,
+          946.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "E10_MAT_M",
+        "copy": 1,
+        "translation_mm": [
+          12005.89508392316,
+          27.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "B10_L_M",
+        "copy": 1,
+        "translation_mm": [
+          13409.89508392316,
+          27.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "B10_R_M",
+        "copy": 1,
+        "translation_mm": [
+          13409.89508392316,
+          756.5487653313728
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z01_LAP",
+        "copy": 1,
+        "translation_mm": [
+          14813.89508392316,
+          27.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z06_LAP",
+        "copy": 1,
+        "translation_mm": [
+          14813.89508392316,
+          201.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "L10_QUILT_M",
+        "copy": 1,
+        "translation_mm": [
+          16067.89508392316,
+          27.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "H10_ARCH_A",
+        "copy": 1,
+        "translation_mm": [
+          17719.895083923162,
+          -98.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "H10_ARCH_B",
+        "copy": 1,
+        "translation_mm": [
+          18639.895083923162,
+          -98.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "H10_REAR_A",
+        "copy": 1,
+        "translation_mm": [
+          19559.895083923162,
+          -98.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "H10_REAR_B",
+        "copy": 1,
+        "translation_mm": [
+          20479.895083923162,
+          -98.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "F10_DECK_A",
+        "copy": 1,
+        "translation_mm": [
+          20441.895083923162,
+          1161.0107639634446
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "F10_DECK_B",
+        "copy": 1,
+        "translation_mm": [
+          20441.895083923162,
+          1285.0107639634446
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "S10_SHOULDER_A",
+        "copy": 1,
+        "translation_mm": [
+          21356.895083923162,
+          -313.44310933264
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "S10_SHOULDER_B",
+        "copy": 1,
+        "translation_mm": [
+          21356.895083923162,
+          193.11797643783086
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "L10_TOE_A",
+        "copy": 1,
+        "translation_mm": [
+          21341.895083923162,
+          915.1221715409417
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "L10_TOE_B",
+        "copy": 1,
+        "translation_mm": [
+          22175.895083923162,
+          -98.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "L10_QUILT_A",
+        "copy": 1,
+        "translation_mm": [
+          22103.126027364673,
+          26.37138012066663
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "L10_QUILT_B",
+        "copy": 1,
+        "translation_mm": [
+          22103.126027364673,
+          150.74276024133326
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "B10_RAMP_A",
+        "copy": 1,
+        "translation_mm": [
+          21535.895083923162,
+          493.7441375727582
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "B10_RAMP_B",
+        "copy": 1,
+        "translation_mm": [
+          22339.895083923162,
+          -98.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K10_BRIDGE_A",
+        "copy": 1,
+        "translation_mm": [
+          22867.895083923162,
+          141.09012288050258
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K10_BRIDGE_B",
+        "copy": 1,
+        "translation_mm": [
+          22867.895083923162,
+          216.09012288050258
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K10_BROW_M",
+        "copy": 1,
+        "translation_mm": [
+          22599.895083923162,
+          909.0901228805026
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "B10_LUMBAR_M",
+        "copy": 1,
+        "translation_mm": [
+          23228.895083923162,
+          27.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "E10_MAT_A",
+        "copy": 1,
+        "translation_mm": [
+          22828.895083923162,
+          616.6782493669713
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "E10_MAT_B",
+        "copy": 1,
+        "translation_mm": [
+          22828.895083923162,
+          785.6782493669713
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K10_R_A",
+        "copy": 1,
+        "translation_mm": [
+          22193.895083923162,
+          449.48827867046685
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K10_R_B",
+        "copy": 1,
+        "translation_mm": [
+          22667.895083923162,
+          -478.1899706965044
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K10_L_A",
+        "copy": 1,
+        "translation_mm": [
+          22667.895083923162,
+          -154.37994139300883
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K10_L_B",
+        "copy": 1,
+        "translation_mm": [
+          22667.895083923162,
+          169.43008791048675
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K10_BRIDGE_M",
+        "copy": 1,
+        "translation_mm": [
+          24011.895083923162,
+          27.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "B10_L_A",
+        "copy": 1,
+        "translation_mm": [
+          24392.895083923162,
+          1078.064449134018
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "B10_L_B",
+        "copy": 1,
+        "translation_mm": [
+          24628.895083923162,
+          -98.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "B10_R_A",
+        "copy": 1,
+        "translation_mm": [
+          24032.895083923162,
+          166.0371063990363
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "B10_R_B",
+        "copy": 1,
+        "translation_mm": [
+          24032.895083923162,
+          430.0742127980726
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "B10_LUMBAR_A",
+        "copy": 1,
+        "translation_mm": [
+          23402.895083923162,
+          694.111319197109
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "B10_LUMBAR_B",
+        "copy": 1,
+        "translation_mm": [
+          23402.895083923162,
+          947.6287557244407
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K10_BROW_A",
+        "copy": 1,
+        "translation_mm": [
+          23422.895083923162,
+          -591.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K10_BROW_B",
+        "copy": 1,
+        "translation_mm": [
+          23422.895083923162,
+          -380.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K10_R_M",
+        "copy": 1,
+        "translation_mm": [
+          24457.895083923162,
+          449.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K10_L_M",
+        "copy": 1,
+        "translation_mm": [
+          24574.895083923162,
+          27.0
+        ],
+        "rotation_deg": 0
+      }
+    ]
+  },
+  "technical": {
+    "width_mm": 1500,
+    "length_mm": 8209.244005096452,
+    "selvedge_mm": 15,
+    "gap_mm": 20,
+    "placements": [
+      {
+        "id": "Z02_FACE_A",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          27.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "F10_FOOT0_M",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          961.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "F10_FOOT1_M",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          1085.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "F10_FOOT2_M",
+        "copy": 1,
+        "translation_mm": [
+          2846.244005096453,
+          917.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "B_L_FIX_BASE_A",
+        "copy": 1,
+        "translation_mm": [
+          2846.244005096453,
+          961.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "B_L_FIX_BASE_B",
+        "copy": 1,
+        "translation_mm": [
+          2846.244005096453,
+          1057.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "MAT_R_BASE_A",
+        "copy": 1,
+        "translation_mm": [
+          2846.244005096453,
+          1153.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "MAT_R_BASE_B",
+        "copy": 1,
+        "translation_mm": [
+          2846.244005096453,
+          1249.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "W07_Z01_INTERLOCK_SLEEVE",
+        "copy": 1,
+        "translation_mm": [
+          2846.244005096453,
+          1345.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z01_FACE_A",
+        "copy": 1,
+        "translation_mm": [
+          4580.244005096452,
+          27.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z01_FACE_B",
+        "copy": 1,
+        "translation_mm": [
+          4580.244005096452,
+          111.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z06_FACE_A",
+        "copy": 1,
+        "translation_mm": [
+          4580.244005096452,
+          195.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z06_FACE_B",
+        "copy": 1,
+        "translation_mm": [
+          4580.244005096452,
+          279.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z05b_GUIDE",
+        "copy": 1,
+        "translation_mm": [
+          4580.244005096452,
+          363.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "W01_POWER_TO_DESK_SLEEVE",
+        "copy": 1,
+        "translation_mm": [
+          4580.244005096452,
+          477.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z02_FACE_B",
+        "copy": 1,
+        "translation_mm": [
+          6232.244005096452,
+          -98.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "W02_USB_DATA_SLEEVE",
+        "copy": 1,
+        "translation_mm": [
+          5794.244005096452,
+          1206.0107639634446
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "F10_FOOT0_A",
+        "copy": 1,
+        "translation_mm": [
+          6194.244005096452,
+          1296.0107639634446
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "F10_FOOT0_B",
+        "copy": 1,
+        "translation_mm": [
+          6194.244005096452,
+          1385.0107639634446
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "F10_FOOT1_A",
+        "copy": 1,
+        "translation_mm": [
+          7114.244005096452,
+          27.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "F10_FOOT1_B",
+        "copy": 1,
+        "translation_mm": [
+          7114.244005096452,
+          116.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "F10_FOOT2_A",
+        "copy": 1,
+        "translation_mm": [
+          7114.244005096452,
+          205.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "F10_FOOT2_B",
+        "copy": 1,
+        "translation_mm": [
+          7114.244005096452,
+          294.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "TOE_BASE_BASE_A",
+        "copy": 1,
+        "translation_mm": [
+          6714.244005096452,
+          383.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "TOE_BASE_BASE_B",
+        "copy": 1,
+        "translation_mm": [
+          6714.244005096452,
+          479.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "BACK_BASE_BASE_A",
+        "copy": 1,
+        "translation_mm": [
+          6714.244005096452,
+          575.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "BACK_BASE_BASE_B",
+        "copy": 1,
+        "translation_mm": [
+          6714.244005096452,
+          671.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "W06_SEAT_NTC_SLEEVE",
+        "copy": 1,
+        "translation_mm": [
+          6714.244005096452,
+          767.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "TOE_BASE_A",
+        "copy": 1,
+        "translation_mm": [
+          6714.244005096452,
+          857.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "TOE_BASE_B",
+        "copy": 1,
+        "translation_mm": [
+          6714.244005096452,
+          953.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "H_B_R_BASE_A",
+        "copy": 1,
+        "translation_mm": [
+          6714.244005096452,
+          1049.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "H_B_R_BASE_B",
+        "copy": 1,
+        "translation_mm": [
+          6714.244005096452,
+          1129.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "H_B_L_BASE_A",
+        "copy": 1,
+        "translation_mm": [
+          6714.244005096452,
+          1209.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "H_B_L_BASE_B",
+        "copy": 1,
+        "translation_mm": [
+          6714.244005096452,
+          1289.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "W03_BACK_HEATER_SLEEVE",
+        "copy": 1,
+        "translation_mm": [
+          6714.244005096452,
+          1369.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "W05_BACK_NTC_SLEEVE",
+        "copy": 1,
+        "translation_mm": [
+          7558.244005096452,
+          27.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "W04_SEAT_HEATER_SLEEVE",
+        "copy": 1,
+        "translation_mm": [
+          7558.244005096452,
+          117.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "BACK_CENTER_BASE_A",
+        "copy": 1,
+        "translation_mm": [
+          7558.244005096452,
+          207.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "BACK_CENTER_BASE_B",
+        "copy": 1,
+        "translation_mm": [
+          7558.244005096452,
+          303.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K_R_BASE_A",
+        "copy": 1,
+        "translation_mm": [
+          7558.244005096452,
+          399.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K_R_BASE_B",
+        "copy": 1,
+        "translation_mm": [
+          7558.244005096452,
+          479.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K_L_BRIDGE",
+        "copy": 1,
+        "translation_mm": [
+          7558.244005096452,
+          559.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "S_R_BASE_A",
+        "copy": 1,
+        "translation_mm": [
+          7558.244005096452,
+          651.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "S_R_BASE_B",
+        "copy": 1,
+        "translation_mm": [
+          7558.244005096452,
+          735.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "S_L_BASE_A",
+        "copy": 1,
+        "translation_mm": [
+          7558.244005096452,
+          819.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "S_L_BASE_B",
+        "copy": 1,
+        "translation_mm": [
+          7558.244005096452,
+          903.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z05a_GUIDE",
+        "copy": 1,
+        "translation_mm": [
+          7558.244005096452,
+          987.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "W07_Z01_INTERLOCK_SLEEVE_R",
+        "copy": 1,
+        "translation_mm": [
+          7558.244005096452,
+          1101.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z05a_BASE_A",
+        "copy": 1,
+        "translation_mm": [
+          7558.244005096452,
+          1191.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z05a_BASE_B",
+        "copy": 1,
+        "translation_mm": [
+          7558.244005096452,
+          1287.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z05b_BASE_A",
+        "copy": 1,
+        "translation_mm": [
+          7558.244005096452,
+          1383.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z05b_BASE_B",
+        "copy": 1,
+        "translation_mm": [
+          8077.244005096452,
+          27.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K_S_R_BASE_A",
+        "copy": 1,
+        "translation_mm": [
+          8077.244005096452,
+          123.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K_S_R_BASE_B",
+        "copy": 1,
+        "translation_mm": [
+          8077.244005096452,
+          197.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K_S_L_BASE_A",
+        "copy": 1,
+        "translation_mm": [
+          8077.244005096452,
+          271.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K_S_L_BASE_B",
+        "copy": 1,
+        "translation_mm": [
+          8077.244005096452,
+          345.0
+        ],
+        "rotation_deg": 0
+      }
+    ]
+  },
+  "lining": {
+    "width_mm": 1500,
+    "length_mm": 2373.0,
+    "selvedge_mm": 15,
+    "gap_mm": 20,
+    "placements": [
+      {
+        "id": "SV001_GUARD",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          27.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "SV002_GUARD",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          151.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "SV005_GUARD",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          275.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "SV006_GUARD",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          399.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "SV013_GUARD",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          523.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "SV008_GUARD",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          647.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "SV003_GUARD",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          771.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "SV014_GUARD",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          895.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "SV007_GUARD",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          1019.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "SV010_GUARD",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          1143.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "SV004_GUARD",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          1267.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "SV011_GUARD",
+        "copy": 1,
+        "translation_mm": [
+          27.0,
+          1391.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "SV012_GUARD",
+        "copy": 1,
+        "translation_mm": [
+          2081.0,
+          27.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "SV009_GUARD",
+        "copy": 1,
+        "translation_mm": [
+          2081.0,
+          151.0
+        ],
+        "rotation_deg": 0
+      }
+    ]
+  },
+  "webbing": {
+    "width_mm": 1500,
+    "length_mm": 1500.0,
+    "selvedge_mm": 15,
+    "gap_mm": 20,
+    "placements": [
+      {
+        "id": "Z05b_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          15.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z05a_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          60.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z01_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          105.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "S_R_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          150.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z06_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          195.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "S_L_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          240.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "Z02_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          285.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "B_L_FIX_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          330.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K_R_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          375.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K_S_R_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          420.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "H_B_R_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          465.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "K_S_L_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          510.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "H_B_L_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          555.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "BACK_CENTER_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          600.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "MAT_R_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          645.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "BACK_BASE_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          690.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "TOE_BASE_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          735.0
+        ],
+        "rotation_deg": 0
+      },
+      {
+        "id": "TOE_PULL",
+        "copy": 1,
+        "translation_mm": [
+          15.0,
+          780.0
+        ],
+        "rotation_deg": 0
+      }
+    ]
+  }
+}

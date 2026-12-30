@@ -1,0 +1,1658 @@
+[
+  {
+    "page": 1,
+    "panel": "F10_DECK_M_P01",
+    "width_mm": 1044.0,
+    "height_mm": 2166.0,
+    "x_range_mm": [
+      -12.0,
+      2032.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 2,
+    "panel": "F10_DECK_M_P02",
+    "width_mm": 884.0,
+    "height_mm": 2166.0,
+    "x_range_mm": [
+      -12.0,
+      2032.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 3,
+    "panel": "F10_DECK_A",
+    "width_mm": 210.0,
+    "height_mm": 946.0,
+    "x_range_mm": [
+      -412.0,
+      412.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 4,
+    "panel": "F10_DECK_B",
+    "width_mm": 210.0,
+    "height_mm": 946.0,
+    "x_range_mm": [
+      -412.0,
+      412.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 5,
+    "panel": "F10_FOOT0_M",
+    "width_mm": 934.0,
+    "height_mm": 1836.0,
+    "x_range_mm": [
+      -12.0,
+      1702.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 6,
+    "panel": "F10_FOOT0_A",
+    "width_mm": 210.0,
+    "height_mm": 946.0,
+    "x_range_mm": [
+      -412.0,
+      412.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 7,
+    "panel": "F10_FOOT0_B",
+    "width_mm": 210.0,
+    "height_mm": 946.0,
+    "x_range_mm": [
+      -412.0,
+      412.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 8,
+    "panel": "F10_FOOT1_M",
+    "width_mm": 210.0,
+    "height_mm": 1836.0,
+    "x_range_mm": [
+      -12.0,
+      1702.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 9,
+    "panel": "F10_FOOT1_A",
+    "width_mm": 210.0,
+    "height_mm": 946.0,
+    "x_range_mm": [
+      -412.0,
+      412.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 10,
+    "panel": "F10_FOOT1_B",
+    "width_mm": 210.0,
+    "height_mm": 946.0,
+    "x_range_mm": [
+      -412.0,
+      412.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 11,
+    "panel": "F10_FOOT2_M",
+    "width_mm": 974.0,
+    "height_mm": 1836.0,
+    "x_range_mm": [
+      -12.0,
+      1702.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 12,
+    "panel": "F10_FOOT2_A",
+    "width_mm": 210.0,
+    "height_mm": 946.0,
+    "x_range_mm": [
+      -412.0,
+      412.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 13,
+    "panel": "F10_FOOT2_B",
+    "width_mm": 210.0,
+    "height_mm": 946.0,
+    "x_range_mm": [
+      -412.0,
+      412.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 14,
+    "panel": "E10_MAT_M",
+    "width_mm": 954.0,
+    "height_mm": 1506.0,
+    "x_range_mm": [
+      -12.0,
+      1372.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 15,
+    "panel": "E10_MAT_A",
+    "width_mm": 210.0,
+    "height_mm": 456.0,
+    "x_range_mm": [
+      388.0,
+      722.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 16,
+    "panel": "E10_MAT_B",
+    "width_mm": 210.0,
+    "height_mm": 456.0,
+    "x_range_mm": [
+      388.0,
+      722.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 17,
+    "panel": "B10_RAMP_M",
+    "width_mm": 884.0,
+    "height_mm": 2401.742293488944,
+    "x_range_mm": [
+      -12.0,
+      2267.742293488944
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 18,
+    "panel": "B10_RAMP_A",
+    "width_mm": 772.0901228805026,
+    "height_mm": 731.0,
+    "x_range_mm": [
+      248.0,
+      857.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 19,
+    "panel": "B10_RAMP_B",
+    "width_mm": 772.0901228805026,
+    "height_mm": 731.0,
+    "x_range_mm": [
+      248.0,
+      857.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 20,
+    "panel": "B10_LUMBAR_M",
+    "width_mm": 629.6782493669713,
+    "height_mm": 576.0,
+    "x_range_mm": [
+      -12.0,
+      442.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 21,
+    "panel": "B10_LUMBAR_A",
+    "width_mm": 293.51743652733165,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      833.0,
+      998.8598517955373
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 22,
+    "panel": "B10_LUMBAR_B",
+    "width_mm": 293.51743652733165,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      833.0,
+      998.8598517955373
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 23,
+    "panel": "B10_L_M",
+    "width_mm": 769.5487653313728,
+    "height_mm": 1506.0,
+    "x_range_mm": [
+      -12.0,
+      1372.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 24,
+    "panel": "B10_L_A",
+    "width_mm": 304.0371063990363,
+    "height_mm": 312.0,
+    "x_range_mm": [
+      -393.0,
+      -203.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 25,
+    "panel": "B10_L_B",
+    "width_mm": 304.0371063990363,
+    "height_mm": 312.0,
+    "x_range_mm": [
+      -393.0,
+      -203.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 26,
+    "panel": "B10_R_M",
+    "width_mm": 769.5487653313728,
+    "height_mm": 1506.0,
+    "x_range_mm": [
+      -12.0,
+      1372.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 27,
+    "panel": "B10_R_A",
+    "width_mm": 304.0371063990363,
+    "height_mm": 312.0,
+    "x_range_mm": [
+      203.0,
+      393.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 28,
+    "panel": "B10_R_B",
+    "width_mm": 304.0371063990363,
+    "height_mm": 312.0,
+    "x_range_mm": [
+      203.0,
+      393.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 29,
+    "panel": "H10_ARCH_M",
+    "width_mm": 659.0,
+    "height_mm": 2907.5763952171083,
+    "x_range_mm": [
+      -12.0,
+      2773.5763952171083
+    ],
+    "section": 1,
+    "sections": 2
+  },
+  {
+    "page": 30,
+    "panel": "H10_ARCH_M",
+    "width_mm": 659.0,
+    "height_mm": 2907.5763952171083,
+    "x_range_mm": [
+      2733.5763952171083,
+      5519.1527904342165
+    ],
+    "section": 2,
+    "sections": 2
+  },
+  {
+    "page": 31,
+    "panel": "H10_ARCH_A",
+    "width_mm": 1219.0107639634446,
+    "height_mm": 1022.0,
+    "x_range_mm": [
+      -450.0,
+      450.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 32,
+    "panel": "H10_ARCH_B",
+    "width_mm": 1219.0107639634446,
+    "height_mm": 1022.0,
+    "x_range_mm": [
+      -450.0,
+      450.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 33,
+    "panel": "H10_REAR_M",
+    "width_mm": 210.0,
+    "height_mm": 3797.2440050964533,
+    "x_range_mm": [
+      -12.0,
+      3663.2440050964533
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 34,
+    "panel": "H10_REAR_A",
+    "width_mm": 1219.0107639634446,
+    "height_mm": 1022.0,
+    "x_range_mm": [
+      -450.0,
+      450.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 35,
+    "panel": "H10_REAR_B",
+    "width_mm": 1219.0107639634446,
+    "height_mm": 1022.0,
+    "x_range_mm": [
+      -450.0,
+      450.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 36,
+    "panel": "S10_SHOULDER_M",
+    "width_mm": 274.0,
+    "height_mm": 3154.141777683689,
+    "x_range_mm": [
+      -12.0,
+      3020.141777683689
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 37,
+    "panel": "S10_SHOULDER_A",
+    "width_mm": 546.5610857704709,
+    "height_mm": 936.0,
+    "x_range_mm": [
+      -407.0,
+      407.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 38,
+    "panel": "S10_SHOULDER_B",
+    "width_mm": 546.5610857704709,
+    "height_mm": 936.0,
+    "x_range_mm": [
+      -407.0,
+      407.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 39,
+    "panel": "K10_BROW_M",
+    "width_mm": 482.25096838102263,
+    "height_mm": 682.0,
+    "x_range_mm": [
+      -12.0,
+      548.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 40,
+    "panel": "K10_BROW_A",
+    "width_mm": 251.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      1023.0,
+      1120.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 41,
+    "panel": "K10_BROW_B",
+    "width_mm": 251.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      1023.0,
+      1120.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 42,
+    "panel": "K10_BRIDGE_M",
+    "width_mm": 1216.064449134018,
+    "height_mm": 338.0,
+    "x_range_mm": [
+      -12.0,
+      204.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 43,
+    "panel": "K10_BRIDGE_A",
+    "width_mm": 210.0,
+    "height_mm": 682.7991416002651,
+    "x_range_mm": [
+      -280.0,
+      280.79914160026505
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 44,
+    "panel": "K10_BRIDGE_B",
+    "width_mm": 210.0,
+    "height_mm": 682.7991416002651,
+    "x_range_mm": [
+      -280.0,
+      280.79914160026505
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 45,
+    "panel": "K10_R_M",
+    "width_mm": 1061.0381126123007,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      -12.0,
+      32.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 46,
+    "panel": "K10_R_A",
+    "width_mm": 363.8100293034956,
+    "height_mm": 411.0,
+    "x_range_mm": [
+      1023.0,
+      1312.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 47,
+    "panel": "K10_R_B",
+    "width_mm": 363.8100293034956,
+    "height_mm": 411.0,
+    "x_range_mm": [
+      1023.0,
+      1312.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 48,
+    "panel": "K10_L_M",
+    "width_mm": 1061.0381126123007,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      -12.0,
+      32.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 49,
+    "panel": "K10_L_A",
+    "width_mm": 363.8100293034956,
+    "height_mm": 411.0,
+    "x_range_mm": [
+      1023.0,
+      1312.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 50,
+    "panel": "K10_L_B",
+    "width_mm": 363.8100293034956,
+    "height_mm": 411.0,
+    "x_range_mm": [
+      1023.0,
+      1312.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 51,
+    "panel": "L10_QUILT_M",
+    "width_mm": 1377.885474436701,
+    "height_mm": 1316.0,
+    "x_range_mm": [
+      -12.0,
+      1182.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 52,
+    "panel": "L10_QUILT_A",
+    "width_mm": 210.0,
+    "height_mm": 760.4618868830219,
+    "x_range_mm": [
+      -319.23094344151093,
+      319.23094344151093
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 53,
+    "panel": "L10_QUILT_B",
+    "width_mm": 210.0,
+    "height_mm": 760.4618868830219,
+    "x_range_mm": [
+      -319.23094344151093,
+      319.23094344151093
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 54,
+    "panel": "L10_TOE_M",
+    "width_mm": 210.0,
+    "height_mm": 2099.819250051953,
+    "x_range_mm": [
+      -12.0,
+      1965.819250051953
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 55,
+    "panel": "L10_TOE_A",
+    "width_mm": 383.0013773314249,
+    "height_mm": 906.0,
+    "x_range_mm": [
+      -392.0,
+      392.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 56,
+    "panel": "L10_TOE_B",
+    "width_mm": 383.0013773314249,
+    "height_mm": 906.0,
+    "x_range_mm": [
+      -392.0,
+      392.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 57,
+    "panel": "SV001_GUARD",
+    "width_mm": 210.0,
+    "height_mm": 2156.0,
+    "x_range_mm": [
+      -12.0,
+      2022.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 58,
+    "panel": "SV002_GUARD",
+    "width_mm": 210.0,
+    "height_mm": 1496.0,
+    "x_range_mm": [
+      -12.0,
+      1362.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 59,
+    "panel": "SV003_GUARD",
+    "width_mm": 210.0,
+    "height_mm": 936.0,
+    "x_range_mm": [
+      -12.0,
+      802.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 60,
+    "panel": "SV004_GUARD",
+    "width_mm": 210.0,
+    "height_mm": 566.0,
+    "x_range_mm": [
+      -12.0,
+      432.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 61,
+    "panel": "SV005_GUARD",
+    "width_mm": 210.0,
+    "height_mm": 1496.0,
+    "x_range_mm": [
+      -12.0,
+      1362.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 62,
+    "panel": "SV006_GUARD",
+    "width_mm": 210.0,
+    "height_mm": 1496.0,
+    "x_range_mm": [
+      -12.0,
+      1362.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 63,
+    "panel": "SV007_GUARD",
+    "width_mm": 210.0,
+    "height_mm": 711.0,
+    "x_range_mm": [
+      -12.0,
+      577.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 64,
+    "panel": "SV008_GUARD",
+    "width_mm": 210.0,
+    "height_mm": 1011.0,
+    "x_range_mm": [
+      -12.0,
+      877.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 65,
+    "panel": "SV009_GUARD",
+    "width_mm": 210.0,
+    "height_mm": 326.0,
+    "x_range_mm": [
+      -12.0,
+      192.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 66,
+    "panel": "SV010_GUARD",
+    "width_mm": 210.0,
+    "height_mm": 671.0,
+    "x_range_mm": [
+      -12.0,
+      537.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 67,
+    "panel": "SV011_GUARD",
+    "width_mm": 210.0,
+    "height_mm": 411.0,
+    "x_range_mm": [
+      -12.0,
+      277.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 68,
+    "panel": "SV012_GUARD",
+    "width_mm": 210.0,
+    "height_mm": 411.0,
+    "x_range_mm": [
+      -12.0,
+      277.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 69,
+    "panel": "SV013_GUARD",
+    "width_mm": 210.0,
+    "height_mm": 1306.0,
+    "x_range_mm": [
+      -12.0,
+      1172.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 70,
+    "panel": "SV014_GUARD",
+    "width_mm": 210.0,
+    "height_mm": 896.0,
+    "x_range_mm": [
+      -12.0,
+      762.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 71,
+    "panel": "Z01_FACE_A",
+    "width_mm": 210.0,
+    "height_mm": 1316.0,
+    "x_range_mm": [
+      -12.0,
+      1182.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 72,
+    "panel": "Z01_FACE_B",
+    "width_mm": 210.0,
+    "height_mm": 1316.0,
+    "x_range_mm": [
+      -12.0,
+      1182.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 73,
+    "panel": "Z01_LAP",
+    "width_mm": 214.0,
+    "height_mm": 1356.0,
+    "x_range_mm": [
+      -12.0,
+      1222.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 74,
+    "panel": "Z01_PULL",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      0.0,
+      90.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 75,
+    "panel": "S_R_BASE_A",
+    "width_mm": 210.0,
+    "height_mm": 336.0,
+    "x_range_mm": [
+      -12.0,
+      202.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 76,
+    "panel": "S_R_BASE_B",
+    "width_mm": 210.0,
+    "height_mm": 336.0,
+    "x_range_mm": [
+      -12.0,
+      202.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 77,
+    "panel": "S_R_PULL",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      0.0,
+      90.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 78,
+    "panel": "Z06_FACE_A",
+    "width_mm": 210.0,
+    "height_mm": 1316.0,
+    "x_range_mm": [
+      -12.0,
+      1182.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 79,
+    "panel": "Z06_FACE_B",
+    "width_mm": 210.0,
+    "height_mm": 1316.0,
+    "x_range_mm": [
+      -12.0,
+      1182.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 80,
+    "panel": "Z06_LAP",
+    "width_mm": 214.0,
+    "height_mm": 1356.0,
+    "x_range_mm": [
+      -12.0,
+      1222.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 81,
+    "panel": "Z06_PULL",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      0.0,
+      90.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 82,
+    "panel": "S_L_BASE_A",
+    "width_mm": 210.0,
+    "height_mm": 336.0,
+    "x_range_mm": [
+      -12.0,
+      202.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 83,
+    "panel": "S_L_BASE_B",
+    "width_mm": 210.0,
+    "height_mm": 336.0,
+    "x_range_mm": [
+      -12.0,
+      202.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 84,
+    "panel": "S_L_PULL",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      0.0,
+      90.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 85,
+    "panel": "Z05a_BASE_A",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      -12.0,
+      117.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 86,
+    "panel": "Z05a_BASE_B",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      -12.0,
+      117.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 87,
+    "panel": "Z05a_PULL",
+    "width_mm": 210.0,
+    "height_mm": 607.0,
+    "x_range_mm": [
+      0.0,
+      485.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 88,
+    "panel": "Z05a_GUIDE",
+    "width_mm": 210.0,
+    "height_mm": 326.0,
+    "x_range_mm": [
+      -12.0,
+      192.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 89,
+    "panel": "Z05b_BASE_A",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      -12.0,
+      117.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 90,
+    "panel": "Z05b_BASE_B",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      -12.0,
+      117.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 91,
+    "panel": "Z05b_PULL",
+    "width_mm": 210.0,
+    "height_mm": 1592.0,
+    "x_range_mm": [
+      0.0,
+      1470.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 92,
+    "panel": "Z05b_GUIDE",
+    "width_mm": 210.0,
+    "height_mm": 1306.0,
+    "x_range_mm": [
+      -12.0,
+      1172.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 93,
+    "panel": "Z02_FACE_A",
+    "width_mm": 210.0,
+    "height_mm": 2921.244005096453,
+    "x_range_mm": [
+      -12.0,
+      2787.244005096453
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 94,
+    "panel": "Z02_FACE_B",
+    "width_mm": 1219.0107639634446,
+    "height_mm": 1022.0,
+    "x_range_mm": [
+      -450.0,
+      450.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 95,
+    "panel": "Z02_LAP",
+    "width_mm": 214.0,
+    "height_mm": 2961.244005096453,
+    "x_range_mm": [
+      -12.0,
+      2827.244005096453
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 96,
+    "panel": "Z02_PULL",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      0.0,
+      90.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 97,
+    "panel": "B_L_FIX_BASE_A",
+    "width_mm": 210.0,
+    "height_mm": 1506.0,
+    "x_range_mm": [
+      -12.0,
+      1372.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 98,
+    "panel": "B_L_FIX_BASE_B",
+    "width_mm": 210.0,
+    "height_mm": 1506.0,
+    "x_range_mm": [
+      -12.0,
+      1372.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 99,
+    "panel": "B_L_FIX_PULL",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      0.0,
+      90.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 100,
+    "panel": "K_R_BASE_A",
+    "width_mm": 210.0,
+    "height_mm": 338.0,
+    "x_range_mm": [
+      -12.0,
+      204.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 101,
+    "panel": "K_R_BASE_B",
+    "width_mm": 210.0,
+    "height_mm": 338.0,
+    "x_range_mm": [
+      -12.0,
+      204.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 102,
+    "panel": "K_R_PULL",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      0.0,
+      90.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 103,
+    "panel": "K_S_R_BASE_A",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      -12.0,
+      32.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 104,
+    "panel": "K_S_R_BASE_B",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      -12.0,
+      32.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 105,
+    "panel": "K_S_R_PULL",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      0.0,
+      90.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 106,
+    "panel": "H_B_R_BASE_A",
+    "width_mm": 210.0,
+    "height_mm": 661.0,
+    "x_range_mm": [
+      -12.0,
+      527.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 107,
+    "panel": "H_B_R_BASE_B",
+    "width_mm": 210.0,
+    "height_mm": 661.0,
+    "x_range_mm": [
+      -12.0,
+      527.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 108,
+    "panel": "H_B_R_PULL",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      0.0,
+      90.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 109,
+    "panel": "K_L_BRIDGE",
+    "width_mm": 210.0,
+    "height_mm": 338.0,
+    "x_range_mm": [
+      -12.0,
+      204.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 110,
+    "panel": "K_S_L_BASE_A",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      -12.0,
+      32.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 111,
+    "panel": "K_S_L_BASE_B",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      -12.0,
+      32.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 112,
+    "panel": "K_S_L_PULL",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      0.0,
+      90.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 113,
+    "panel": "H_B_L_BASE_A",
+    "width_mm": 210.0,
+    "height_mm": 661.0,
+    "x_range_mm": [
+      -12.0,
+      527.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 114,
+    "panel": "H_B_L_BASE_B",
+    "width_mm": 210.0,
+    "height_mm": 661.0,
+    "x_range_mm": [
+      -12.0,
+      527.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 115,
+    "panel": "H_B_L_PULL",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      0.0,
+      90.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 116,
+    "panel": "BACK_CENTER_BASE_A",
+    "width_mm": 210.0,
+    "height_mm": 576.0,
+    "x_range_mm": [
+      -12.0,
+      442.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 117,
+    "panel": "BACK_CENTER_BASE_B",
+    "width_mm": 210.0,
+    "height_mm": 576.0,
+    "x_range_mm": [
+      -12.0,
+      442.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 118,
+    "panel": "BACK_CENTER_PULL",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      0.0,
+      90.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 119,
+    "panel": "MAT_R_BASE_A",
+    "width_mm": 210.0,
+    "height_mm": 1506.0,
+    "x_range_mm": [
+      -12.0,
+      1372.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 120,
+    "panel": "MAT_R_BASE_B",
+    "width_mm": 210.0,
+    "height_mm": 1506.0,
+    "x_range_mm": [
+      -12.0,
+      1372.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 121,
+    "panel": "MAT_R_PULL",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      0.0,
+      90.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 122,
+    "panel": "BACK_BASE_BASE_A",
+    "width_mm": 210.0,
+    "height_mm": 746.0,
+    "x_range_mm": [
+      -12.0,
+      612.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 123,
+    "panel": "BACK_BASE_BASE_B",
+    "width_mm": 210.0,
+    "height_mm": 746.0,
+    "x_range_mm": [
+      -12.0,
+      612.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 124,
+    "panel": "BACK_BASE_PULL",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      0.0,
+      90.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 125,
+    "panel": "TOE_BASE_BASE_A",
+    "width_mm": 210.0,
+    "height_mm": 906.0,
+    "x_range_mm": [
+      -12.0,
+      772.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 126,
+    "panel": "TOE_BASE_BASE_B",
+    "width_mm": 210.0,
+    "height_mm": 906.0,
+    "x_range_mm": [
+      -12.0,
+      772.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 127,
+    "panel": "TOE_BASE_PULL",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      0.0,
+      90.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 128,
+    "panel": "TOE_BASE_A",
+    "width_mm": 210.0,
+    "height_mm": 674.5373227850262,
+    "x_range_mm": [
+      -12.0,
+      540.5373227850262
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 129,
+    "panel": "TOE_BASE_B",
+    "width_mm": 210.0,
+    "height_mm": 674.5373227850262,
+    "x_range_mm": [
+      -12.0,
+      540.5373227850262
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 130,
+    "panel": "TOE_PULL",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      0.0,
+      90.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 131,
+    "panel": "W01_POWER_TO_DESK_SLEEVE",
+    "width_mm": 210.0,
+    "height_mm": 1076.0,
+    "x_range_mm": [
+      -12.0,
+      942.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 132,
+    "panel": "W02_USB_DATA_SLEEVE",
+    "width_mm": 210.0,
+    "height_mm": 1016.0,
+    "x_range_mm": [
+      -12.0,
+      882.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 133,
+    "panel": "W03_BACK_HEATER_SLEEVE",
+    "width_mm": 210.0,
+    "height_mm": 631.0,
+    "x_range_mm": [
+      -12.0,
+      497.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 134,
+    "panel": "W04_SEAT_HEATER_SLEEVE",
+    "width_mm": 210.0,
+    "height_mm": 591.0,
+    "x_range_mm": [
+      -12.0,
+      457.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 135,
+    "panel": "W05_BACK_NTC_SLEEVE",
+    "width_mm": 210.0,
+    "height_mm": 621.0,
+    "x_range_mm": [
+      -12.0,
+      487.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 136,
+    "panel": "W06_SEAT_NTC_SLEEVE",
+    "width_mm": 210.0,
+    "height_mm": 736.0,
+    "x_range_mm": [
+      -12.0,
+      602.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 137,
+    "panel": "W07_Z01_INTERLOCK_SLEEVE",
+    "width_mm": 210.0,
+    "height_mm": 1331.0,
+    "x_range_mm": [
+      -12.0,
+      1197.0
+    ],
+    "section": 1,
+    "sections": 1
+  },
+  {
+    "page": 138,
+    "panel": "W07_Z01_INTERLOCK_SLEEVE_R",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "x_range_mm": [
+      -12.0,
+      157.0
+    ],
+    "section": 1,
+    "sections": 1
+  }
+]

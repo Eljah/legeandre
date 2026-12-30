@@ -1,0 +1,753 @@
+{
+  "slide_static": {
+    "count": 1162,
+    "possible_contact": [],
+    "minimum_bound_mm": [
+      13.0,
+      "D10_SKID1",
+      "F10_DECK"
+    ]
+  },
+  "slide_withdrawn": {
+    "count": 1328,
+    "possible_contact": [],
+    "minimum_bound_mm": [
+      12.642970455201976,
+      "T10_TRAY",
+      "M_TORSO"
+    ]
+  },
+  "body": {
+    "work": {
+      "rigid": {
+        "count": 1376,
+        "possible_contact": [],
+        "minimum_bound_mm": [
+          1.4878269449622508,
+          "M_HAND-1",
+          "KEY_4_1"
+        ]
+      },
+      "soft_vertex_hits": []
+    },
+    "ready": {
+      "rigid": {
+        "count": 1376,
+        "possible_contact": [],
+        "minimum_bound_mm": [
+          11.104097895820473,
+          "M_PELVIS",
+          "EH08_BACK_CASSETTE"
+        ]
+      },
+      "soft_vertex_hits": []
+    },
+    "release": {
+      "rigid": {
+        "count": 1376,
+        "possible_contact": [],
+        "minimum_bound_mm": [
+          14.5,
+          "M_PELVIS",
+          "EH08_SEAT_CASSETTE"
+        ]
+      },
+      "soft_vertex_hits": []
+    },
+    "turn": {
+      "rigid": {
+        "count": 1376,
+        "possible_contact": [],
+        "minimum_bound_mm": [
+          3.7692362539619353,
+          "M_TORSO",
+          "EH08_BACK_CASSETTE"
+        ]
+      },
+      "soft_vertex_hits": []
+    },
+    "second": {
+      "rigid": {
+        "count": 1376,
+        "possible_contact": [],
+        "minimum_bound_mm": [
+          4.715565860141169,
+          "M_TORSO",
+          "EH08_BACK_CASSETTE"
+        ]
+      },
+      "soft_vertex_hits": []
+    },
+    "edge": {
+      "rigid": {
+        "count": 1376,
+        "possible_contact": [],
+        "minimum_bound_mm": [
+          236.03443390740404,
+          "M_TORSO",
+          "EH08_BACK_CASSETTE"
+        ]
+      },
+      "soft_vertex_hits": []
+    },
+    "brace": {
+      "rigid": {
+        "count": 1376,
+        "possible_contact": [],
+        "minimum_bound_mm": [
+          243.36088351826916,
+          "M_PELVIS",
+          "EH08_BACK_CASSETTE"
+        ]
+      },
+      "soft_vertex_hits": []
+    },
+    "kneel": {
+      "rigid": {
+        "count": 1376,
+        "possible_contact": [],
+        "minimum_bound_mm": [
+          533.6518974948823,
+          "M_FOOT-1",
+          "EH08_SEAT_CASSETTE"
+        ]
+      },
+      "soft_vertex_hits": []
+    },
+    "rise": {
+      "rigid": {
+        "count": 1376,
+        "possible_contact": [],
+        "minimum_bound_mm": [
+          895.0034916129767,
+          "M_FOOT-1",
+          "EH08_SEAT_CASSETTE"
+        ]
+      },
+      "soft_vertex_hits": []
+    },
+    "stand": {
+      "rigid": {
+        "count": 1376,
+        "possible_contact": [],
+        "minimum_bound_mm": [
+          1403.3470809118096,
+          "M_PELVIS",
+          "EH08_BACK_CASSETTE"
+        ]
+      },
+      "soft_vertex_hits": []
+    }
+  },
+  "soft_prisms": {
+    "pairs": 1424,
+    "prism_tests": 89,
+    "possible_contact": []
+  },
+  "flap": {
+    "angle_deg": 108.0,
+    "poses": [
+      {
+        "angle_deg": 0,
+        "low_z_mm": 618.0,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 3,
+        "low_z_mm": 618.0424844226083,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 6,
+        "low_z_mm": 618.1698212435836,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 9,
+        "low_z_mm": 618.3816614415507,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 12,
+        "low_z_mm": 618.677424377252,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 15,
+        "low_z_mm": 619.0562993850389,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 18,
+        "low_z_mm": 619.5172479948502,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 21,
+        "low_z_mm": 620.0590067785868,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 24,
+        "low_z_mm": 620.6800908130793,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 27,
+        "low_z_mm": 621.3787977501606,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 30,
+        "low_z_mm": 622.1532124826824,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 33,
+        "low_z_mm": 623.0012123936918,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 36,
+        "low_z_mm": 623.9204731743766,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 39,
+        "low_z_mm": 624.908475194834,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 42,
+        "low_z_mm": 625.9625104102008,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 45,
+        "low_z_mm": 627.079689783217,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 48,
+        "low_z_mm": 628.2569512028754,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 51,
+        "low_z_mm": 629.491067877455,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 54,
+        "low_z_mm": 630.7786571789334,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 57,
+        "low_z_mm": 632.1161899145341,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 60,
+        "low_z_mm": 633.5,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 63,
+        "low_z_mm": 634.926294508074,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 66,
+        "low_z_mm": 636.3911640646502,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 69,
+        "low_z_mm": 637.8905935640956,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 72,
+        "low_z_mm": 639.4204731743766,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 75,
+        "low_z_mm": 640.9766096018218,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 78,
+        "low_z_mm": 642.5547375846495,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 81,
+        "low_z_mm": 644.1505315837528,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 84,
+        "low_z_mm": 645.7596176387027,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 87,
+        "low_z_mm": 647.3775853564687,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 90,
+        "low_z_mm": 649.0,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 93,
+        "low_z_mm": 649.0,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 96,
+        "low_z_mm": 649.0,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 99,
+        "low_z_mm": 649.0,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 102,
+        "low_z_mm": 648.9999999999999,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 105,
+        "low_z_mm": 649.0000000000001,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      },
+      {
+        "angle_deg": 108,
+        "low_z_mm": 649.0,
+        "overlap_cm3": {
+          "K10_BROW": 0.0,
+          "K10_R": 0.0,
+          "K10_L": 0.0
+        }
+      }
+    ],
+    "man_max_z_mm": 605.9891496225594,
+    "lower_bound_mm": 12.010850377440647,
+    "max_overlap_cm3": 0.0,
+    "scope": "Fixed axis, no cloth sag, fingers on the pull or holding force."
+  },
+  "load_path": [
+    {
+      "a": "D10_SKID1",
+      "b": "D10_POST1",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "D10_POST1",
+      "b": "D10_BEAM1",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "D10_BEAM1",
+      "b": "T10_TRAY",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "D10_SKID2",
+      "b": "D10_POST2",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "D10_POST2",
+      "b": "D10_BEAM2",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "D10_BEAM2",
+      "b": "T10_TRAY",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "T10_SPACER_0_-1",
+      "b": "T10_TRAY",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "T10_SPACER_0_-1",
+      "b": "LAPTOP_BASE",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "T10_SPACER_0_1",
+      "b": "T10_TRAY",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "T10_SPACER_0_1",
+      "b": "LAPTOP_BASE",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "T10_SPACER_1_-1",
+      "b": "T10_TRAY",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "T10_SPACER_1_-1",
+      "b": "LAPTOP_BASE",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "T10_SPACER_1_1",
+      "b": "T10_TRAY",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "T10_SPACER_1_1",
+      "b": "LAPTOP_BASE",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    }
+  ],
+  "cloth_equipment": [
+    {
+      "a": "L10_QUILT",
+      "b": "T10_TRAY",
+      "dist_mm": 22.756432,
+      "volume_cm3": 0
+    },
+    {
+      "a": "L10_QUILT",
+      "b": "D10_BEAM1",
+      "dist_mm": 21.938074,
+      "volume_cm3": 0
+    },
+    {
+      "a": "S10_SHOULDER",
+      "b": "T10_TRAY",
+      "dist_mm": 6.680245,
+      "volume_cm3": 0
+    },
+    {
+      "a": "S10_SHOULDER",
+      "b": "LAPTOP_BASE",
+      "dist_mm": 130.702247,
+      "volume_cm3": 0
+    },
+    {
+      "a": "K10_L",
+      "b": "T10_TRAY",
+      "dist_mm": 57.915101,
+      "volume_cm3": 0
+    },
+    {
+      "a": "K10_L",
+      "b": "D10_BEAM1",
+      "dist_mm": 60.9287,
+      "volume_cm3": 0
+    },
+    {
+      "a": "K10_L",
+      "b": "D10_BEAM2",
+      "dist_mm": 60.418985,
+      "volume_cm3": 0
+    },
+    {
+      "a": "K10_L",
+      "b": "LAPTOP_BASE",
+      "dist_mm": 76.817524,
+      "volume_cm3": 0
+    },
+    {
+      "a": "K10_R",
+      "b": "T10_TRAY",
+      "dist_mm": 57.915101,
+      "volume_cm3": 0
+    },
+    {
+      "a": "K10_R",
+      "b": "D10_BEAM1",
+      "dist_mm": 60.9287,
+      "volume_cm3": 0
+    },
+    {
+      "a": "K10_R",
+      "b": "D10_BEAM2",
+      "dist_mm": 60.418985,
+      "volume_cm3": 0
+    },
+    {
+      "a": "K10_R",
+      "b": "LAPTOP_BASE",
+      "dist_mm": 76.817524,
+      "volume_cm3": 0
+    }
+  ],
+  "surface_contacts": [
+    {
+      "a": "H10_REAR",
+      "b": "H10_ARCH",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "H10_ARCH",
+      "b": "B10_RAMP",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "B10_RAMP",
+      "b": "B10_LUMBAR",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "B10_LUMBAR",
+      "b": "B10_R",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "B10_LUMBAR",
+      "b": "B10_L",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "B10_R",
+      "b": "B10_RAMP",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "B10_L",
+      "b": "B10_RAMP",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "L10_QUILT",
+      "b": "B10_R",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "L10_QUILT",
+      "b": "B10_L",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "S10_SHOULDER",
+      "b": "B10_L",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "S10_SHOULDER",
+      "b": "B10_R",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "K10_L",
+      "b": "K10_BROW",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "K10_R",
+      "b": "K10_BROW",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "K10_BROW",
+      "b": "K10_BRIDGE",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "K10_L",
+      "b": "K10_BRIDGE",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "K10_R",
+      "b": "K10_BRIDGE",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    },
+    {
+      "a": "L10_TOE",
+      "b": "L10_QUILT",
+      "dist_mm": 0.0,
+      "volume_cm3": 0.0
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "revision": "R10",
+  "routes": {
+    "checked": true,
+    "routes": 7,
+    "Z01_loop_mm": 1322.774,
+    "closest_axes_mm": 25.000914886856552,
+    "closest_pair": [
+      "W04_SEAT_HEATER",
+      "W06_SEAT_NTC"
+    ],
+    "check_sleeve_orientation": [],
+    "scope": "Static axes, nominal lengths and named endpoints, no physical continuity test."
+  },
+  "thermal": {
+    "upper_area_m2": 4.83889481114688,
+    "base_equivalent_area_m2": 1.616,
+    "rated_model_budget_W": 40,
+    "by_outside_C": {
+      "0": {
+        "air_cases": 27,
+        "within_ideal_budget": 0,
+        "min_demand_W": 89.09939307427746,
+        "max_demand_W": 294.3498147602331,
+        "coupled_cases": 243,
+        "min_coupled_air_C": 3.191911369569592,
+        "max_coupled_air_C": 12.302007710362869
+      },
+      "10": {
+        "air_cases": 27,
+        "within_ideal_budget": 2,
+        "min_demand_W": 29.63808804570921,
+        "max_demand_W": 159.98450139091267,
+        "coupled_cases": 243,
+        "min_coupled_air_C": 13.41717812984281,
+        "max_coupled_air_C": 21.735865487270388
+      },
+      "20": {
+        "air_cases": 27,
+        "within_ideal_budget": 27,
+        "min_demand_W": 0,
+        "max_demand_W": 25.61918802159225,
+        "coupled_cases": 243,
+        "min_coupled_air_C": 23.642444890116025,
+        "max_coupled_air_C": 31.240764581312874
+      }
+    },
+    "air_reference": {
+      "outside_C": 10,
+      "quilt_R": 1.2,
+      "flow_m3_h": 10,
+      "laptop_retained": 0.15,
+      "laptop_air_W": 5.25,
+      "air_target_C": 26,
+      "G_W_K": 8.712577175825562,
+      "demand_W": 79.15123481320899,
+      "shortfall_W": 39.15123481320899,
+      "within_ideal_budget": false
+    },
+    "isolated_reference": {
+      "back": {
+        "zone": "back",
+        "outside_C": 10,
+        "lining_R": 0.35,
+        "grid_mm": 5.0,
+        "active_m2": 0.1748,
+        "heater_W": 8.599999999999996,
+        "mean_C": 31.0,
+        "peak_C": 32.58894304820974,
+        "min_C": 26.428931790640068,
+        "skin_to_mat_W": 1.2,
+        "mat_to_air_W": 0.0,
+        "mat_to_outside_W": 9.799999999999999,
+        "residual_W": -3.552713678800501e-15
+      },
+      "seat": {
+        "zone": "seat",
+        "outside_C": 10,
+        "lining_R": 0.35,
+        "grid_mm": 5.0,
+        "active_m2": 0.12350000000000001,
+        "heater_W": 6.277999999999998,
+        "mean_C": 31.0,
+        "peak_C": 32.85825607883473,
+        "min_C": 26.544699716513687,
+        "skin_to_mat_W": 0.876,
+        "mat_to_air_W": 0.0,
+        "mat_to_outside_W": 7.153999999999999,
+        "residual_W": -8.881784197001252e-16
+      }
+    },
+    "coupled_reference": {
+      "outside_C": 10,
+      "quilt_R": 1.2,
+      "flow_m3_h": 10,
+      "laptop_retained": 0.15,
+      "lining_R": 0.35,
+      "mat_air_fraction": 0.15,
+      "estimated_air_C": 16.95545397262253,
+      "body_to_air_W": 50.17420113519328,
+      "laptop_air_W": 5.25,
+      "mats_to_air_W": 3.201574934609752,
+      "mats_to_skin_W": 0,
+      "mats_electric_W": 12.528679069326284,
+      "back_W": 7.104595118646935,
+      "seat_W": 5.424083950679349,
+      "back_peak_C": 28.63180162711769,
+      "seat_peak_C": 29.191972016440218,
+      "total_outward_W": 72.77867906932627,
+      "residual_W": 1.4210854715202004e-14
+    },
+    "coupled_max_abs_residual_W": 8.526512829121202e-14,
+    "scope": "Three alternative steady-state calculations. No addition of individual demands. No validated thermal rating or real skin temperature."
+  },
+  "control": {
+    "tests_passed": 98,
+    "link_stop_observed_ms": {
+      "status": 900,
+      "ack": 900,
+      "repeat": 1000,
+      "boot": 900,
+      "late": 900
+    },
+    "link_sweep_from_confirmed_frame_ms": [
+      1000,
+      1296
+    ],
+    "java_case_count": 729,
+    "max_java_case_error_W": 2.842170943040401e-14,
+    "two_simulated_zones": true,
+    "physical_outputs": false,
+    "legacy_HW_compatible": false
+  },
+  "checks": {
+    "exact_route_set": true,
+    "route_source": true,
+    "route_lengths": true,
+    "left_power_and_data": true,
+    "right_interlock": true,
+    "desk_disconnects": true,
+    "mat_destinations": true,
+    "nonzero_wire_segments": true,
+    "finite_positive_areas": true,
+    "A01_bound_40W": true,
+    "area_sensitivity": true,
+    "isolated_balance": true,
+    "A01_isolated_reference": true,
+    "grid_stability_back": true,
+    "grid_stability_seat": true,
+    "coupled_budget": true,
+    "cases": true,
+    "controller_model_constants": true,
+    "cutout_contacts": true,
+    "java_bench": true,
+    "two_zones_only": true,
+    "seven_distinct_routes": true,
+    "offline_only": true,
+    "client_regulator_thermal_agreement": true
+  },
+  "energized_hardware_tested": false,
+  "human_testing": false,
+  "production_ready": false
+}

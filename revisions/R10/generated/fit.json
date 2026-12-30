@@ -1,0 +1,24 @@
+{
+  "roll_width_mm": 166.0000002000005,
+  "thigh_y_span_mm": 165.75654669928656,
+  "minimum_lateral_mm": 17.12172655035647,
+  "above_deck_mm": 220.00000010000025,
+  "roof_lower_bound_mm": 152.22024429245243,
+  "reach_mm": {
+    "K_R": 410.8835261987608,
+    "Z01": 505.38266890921403,
+    "Z05a": 504.80665423203897,
+    "Z05b": 586.5736631783193,
+    "W07_release": 593.0616455795898,
+    "W07_previous_deck": 701.925766535247
+  },
+  "upper_arm_and_forearm_mm": 615.6055050963307,
+  "panel_y_extents_mm": [
+    -1330.0000001,
+    2223.136641167759
+  ],
+  "right_of_deck_mm": 1823.136641167759,
+  "motion_width_mm": 3553.136641267759,
+  "base_and_parked_desk_mm": 2040.0000001,
+  "scope": "Bounds for one manikin. No head rotation, walls, helper, retained parts or handling room."
+}

@@ -1,0 +1,388 @@
+{
+  "units": "mm",
+  "poses": {
+    "work": {
+      "pelvis_contact_vertex_xyz": [
+        1050.0,
+        0.0,
+        125.0
+      ],
+      "feet_yz_bounds": {
+        "M_FOOT-1": [
+          [
+            -165.96226414576924,
+            144.51149447592044
+          ],
+          [
+            -64.03773585421926,
+            247.51149447592
+          ]
+        ],
+        "M_FOOT1": [
+          [
+            64.03773585422363,
+            144.51149447592044
+          ],
+          [
+            165.96226414577157,
+            247.51149447592
+          ]
+        ]
+      },
+      "body_z_min": 125.0,
+      "max_arm_or_leg_length_error": 5.684341886080802e-14,
+      "nonadjacent_pairs": 105,
+      "separation_lower_bound": 25.2071388415128,
+      "connected_joints": 15,
+      "min_joint_common_chord": 22.482817655679412,
+      "y_max": 323.639744534754
+    },
+    "ready": {
+      "pelvis_contact_vertex_xyz": [
+        1050.0,
+        0.0,
+        125.0
+      ],
+      "feet_yz_bounds": {
+        "M_FOOT-1": [
+          [
+            -165.96226414576924,
+            144.51149447592044
+          ],
+          [
+            -64.03773585421926,
+            247.51149447592
+          ]
+        ],
+        "M_FOOT1": [
+          [
+            64.03773585422363,
+            144.51149447592044
+          ],
+          [
+            165.96226414577157,
+            247.51149447592
+          ]
+        ]
+      },
+      "body_z_min": 125.0,
+      "max_arm_or_leg_length_error": 5.684341886080802e-14,
+      "nonadjacent_pairs": 105,
+      "separation_lower_bound": 2.696313427914106,
+      "connected_joints": 15,
+      "min_joint_common_chord": 22.482817655679412,
+      "y_max": 343.78941745980035
+    },
+    "release": {
+      "pelvis_contact_vertex_xyz": [
+        1080.0,
+        32.0,
+        125.0
+      ],
+      "feet_yz_bounds": {
+        "M_FOOT-1": [
+          [
+            -136.10341254006167,
+            125.00000000000001
+          ],
+          [
+            -34.179374726433835,
+            227.99999999999955
+          ]
+        ],
+        "M_FOOT1": [
+          [
+            315.28891702773876,
+            195.0
+          ],
+          [
+            427.6121058481715,
+            297.99999999999955
+          ]
+        ]
+      },
+      "body_z_min": 125.0,
+      "max_arm_or_leg_length_error": 2.2737367544323206e-13,
+      "nonadjacent_pairs": 105,
+      "separation_lower_bound": 24.174082411434085,
+      "connected_joints": 15,
+      "min_joint_common_chord": 17.908817953723712,
+      "y_max": 427.6121058481715
+    },
+    "turn": {
+      "pelvis_contact_vertex_xyz": [
+        1140.0,
+        175.0,
+        125.0
+      ],
+      "feet_yz_bounds": {
+        "M_FOOT-1": [
+          [
+            61.25785303167486,
+            125.0
+          ],
+          [
+            163.06756602037046,
+            227.99999999999955
+          ]
+        ],
+        "M_FOOT1": [
+          [
+            942.2785202863276,
+            7.105427357601002e-15
+          ],
+          [
+            1139.5290951267095,
+            102.99999999999955
+          ]
+        ]
+      },
+      "body_z_min": 7.105427357601002e-15,
+      "max_arm_or_leg_length_error": 1.7053025658242404e-13,
+      "nonadjacent_pairs": 105,
+      "separation_lower_bound": 5.906347518079315,
+      "connected_joints": 15,
+      "min_joint_common_chord": 15.17696119284409,
+      "y_max": 1139.5290951267095
+    },
+    "second": {
+      "pelvis_contact_vertex_xyz": [
+        1150.0,
+        360.0,
+        125.0
+      ],
+      "feet_yz_bounds": {
+        "M_FOOT-1": [
+          [
+            615.1658908133282,
+            170.0
+          ],
+          [
+            748.9043858130427,
+            272.99999999999955
+          ]
+        ],
+        "M_FOOT1": [
+          [
+            1186.6131986706553,
+            7.105427357601002e-15
+          ],
+          [
+            1409.6066144106403,
+            102.99999999999955
+          ]
+        ]
+      },
+      "body_z_min": 7.105427357601002e-15,
+      "max_arm_or_leg_length_error": 1.1368683772161603e-13,
+      "nonadjacent_pairs": 105,
+      "separation_lower_bound": 8.837199803218681,
+      "connected_joints": 15,
+      "min_joint_common_chord": 14.715953104904486,
+      "y_max": 1409.6066144106403
+    },
+    "edge": {
+      "pelvis_contact_vertex_xyz": [
+        1125.0,
+        575.0,
+        125.0
+      ],
+      "feet_yz_bounds": {
+        "M_FOOT-1": [
+          [
+            1284.9999999996758,
+            7.105427357601002e-15
+          ],
+          [
+            1514.9821074580102,
+            102.99999999999955
+          ]
+        ],
+        "M_FOOT1": [
+          [
+            1284.9999999996758,
+            7.105427357601002e-15
+          ],
+          [
+            1514.9821074580102,
+            102.99999999999955
+          ]
+        ]
+      },
+      "body_z_min": 7.105427357601002e-15,
+      "max_arm_or_leg_length_error": 1.1368683772161603e-13,
+      "nonadjacent_pairs": 105,
+      "separation_lower_bound": 3.111177061007538,
+      "connected_joints": 15,
+      "min_joint_common_chord": 15.175689575370882,
+      "y_max": 1514.9821074580102
+    },
+    "brace": {
+      "pelvis_contact_vertex_xyz": [
+        1125.0,
+        575.0,
+        125.0
+      ],
+      "feet_yz_bounds": {
+        "M_FOOT-1": [
+          [
+            1154.9999999996758,
+            7.105427357601002e-15
+          ],
+          [
+            1384.9821074580102,
+            102.99999999999955
+          ]
+        ],
+        "M_FOOT1": [
+          [
+            1164.9999999996758,
+            7.105427357601002e-15
+          ],
+          [
+            1394.9821074580102,
+            102.99999999999955
+          ]
+        ]
+      },
+      "body_z_min": 7.105427357601002e-15,
+      "max_arm_or_leg_length_error": 5.684341886080802e-14,
+      "nonadjacent_pairs": 105,
+      "separation_lower_bound": 3.0809456251713527,
+      "connected_joints": 15,
+      "min_joint_common_chord": 16.338056762946223,
+      "y_max": 1394.9821074580102
+    },
+    "kneel": {
+      "pelvis_contact_vertex_xyz": [
+        1125.0,
+        1540.0,
+        447.0
+      ],
+      "feet_yz_bounds": {
+        "M_FOOT-1": [
+          [
+            743.6460415855142,
+            7.105427357601002e-15
+          ],
+          [
+            973.6281490438487,
+            102.99999999999955
+          ]
+        ],
+        "M_FOOT1": [
+          [
+            1864.9999999996758,
+            7.105427357601002e-15
+          ],
+          [
+            2094.9821074580104,
+            102.99999999999955
+          ]
+        ]
+      },
+      "body_z_min": 7.105427357601002e-15,
+      "max_arm_or_leg_length_error": 1.7053025658242404e-13,
+      "nonadjacent_pairs": 105,
+      "separation_lower_bound": 21.327097270190052,
+      "connected_joints": 15,
+      "min_joint_common_chord": 18.77911512672017,
+      "y_max": 2164.288627241895
+    },
+    "rise": {
+      "pelvis_contact_vertex_xyz": [
+        1125.0,
+        1690.0,
+        710.0
+      ],
+      "feet_yz_bounds": {
+        "M_FOOT-1": [
+          [
+            1104.9999999996758,
+            7.105427357601002e-15
+          ],
+          [
+            1334.9821074580102,
+            102.99999999999955
+          ]
+        ],
+        "M_FOOT1": [
+          [
+            1864.9999999996758,
+            7.105427357601002e-15
+          ],
+          [
+            2094.9821074580104,
+            102.99999999999955
+          ]
+        ]
+      },
+      "body_z_min": 7.105427357601002e-15,
+      "max_arm_or_leg_length_error": 1.1368683772161603e-13,
+      "nonadjacent_pairs": 105,
+      "separation_lower_bound": 2.8216551088626147,
+      "connected_joints": 15,
+      "min_joint_common_chord": 16.464751601408466,
+      "y_max": 2223.136641167759
+    },
+    "stand": {
+      "pelvis_contact_vertex_xyz": [
+        1125.0,
+        1700.0,
+        920.0
+      ],
+      "feet_yz_bounds": {
+        "M_FOOT-1": [
+          [
+            1679.9999999996758,
+            7.105427357601002e-15
+          ],
+          [
+            1909.9821074580102,
+            102.99999999999955
+          ]
+        ],
+        "M_FOOT1": [
+          [
+            1679.9999999996758,
+            7.105427357601002e-15
+          ],
+          [
+            1909.9821074580102,
+            102.99999999999955
+          ]
+        ]
+      },
+      "body_z_min": 7.105427357601002e-15,
+      "max_arm_or_leg_length_error": 1.7053025658242404e-13,
+      "nonadjacent_pairs": 105,
+      "separation_lower_bound": 5.019662525513468,
+      "connected_joints": 15,
+      "min_joint_common_chord": 16.362176537835694,
+      "y_max": 1909.9821074580102
+    }
+  },
+  "body_model": "R08 pelvis and 490 mm leg links retained. Lower torso ends 88 mm along spine above hip, upper chest widened at shoulders. Ankle-to-sole distance 60 mm included in the foot mesh. Same body in all poses.",
+  "method": "Non-neighbour pairs separated by bounding boxes or explicit separating planes on vertices. Adjacent pairs must share an interior vertical chord through both triangle meshes. No balance, anthropometric fit or continuous exit certification.",
+  "keyboard_R08": {
+    "M_HAND-1": {
+      "upper_witness_key": "KEY_4_1",
+      "clearance_lower_mm": 1.4878269449621087,
+      "clearance_upper_mm": 1.9641883399145854,
+      "evaluated_key_count": 70
+    },
+    "M_HAND1": {
+      "upper_witness_key": "KEY_4_12",
+      "clearance_lower_mm": 1.487826944962194,
+      "clearance_upper_mm": 1.9641883399145854,
+      "evaluated_key_count": 70
+    }
+  },
+  "ready_arms_max_x": 954.7329348076715,
+  "ready_arms_min_z": 394.28705457150215,
+  "ready_max_x_among_parts_reaching_z440": 1029.037274746515,
+  "tested_poses": 10,
+  "nonadjacent_checks": 1050,
+  "joint_checks": 150,
+  "failures": []
+}

@@ -1,0 +1,80 @@
+{
+  "samples_per_interval": 61,
+  "distinct_samples": 541,
+  "intervals": [
+    {
+      "start": "work",
+      "end": "ready",
+      "endpoint_error_mm": 1.7053025658242404e-13,
+      "max_link_error_mm": 1.7053025658242404e-13,
+      "min_body_z_mm": 124.99999999999997,
+      "unseparated": {}
+    },
+    {
+      "start": "ready",
+      "end": "release",
+      "endpoint_error_mm": 4.547473508864641e-13,
+      "max_link_error_mm": 3.979039320256561e-13,
+      "min_body_z_mm": 124.99999999999997,
+      "unseparated": {}
+    },
+    {
+      "start": "release",
+      "end": "turn",
+      "endpoint_error_mm": 6.821210263296962e-13,
+      "max_link_error_mm": 2.8421709430404007e-13,
+      "min_body_z_mm": 7.105427357601002e-15,
+      "unseparated": {}
+    },
+    {
+      "start": "turn",
+      "end": "second",
+      "endpoint_error_mm": 6.821210263296962e-13,
+      "max_link_error_mm": 2.2737367544323206e-13,
+      "min_body_z_mm": 0.0,
+      "unseparated": {}
+    },
+    {
+      "start": "second",
+      "end": "edge",
+      "endpoint_error_mm": 2.2737367544323206e-13,
+      "max_link_error_mm": 2.2737367544323206e-13,
+      "min_body_z_mm": -7.105427357601002e-15,
+      "unseparated": {}
+    },
+    {
+      "start": "edge",
+      "end": "brace",
+      "endpoint_error_mm": 0.0,
+      "max_link_error_mm": 2.2737367544323206e-13,
+      "min_body_z_mm": 0.0,
+      "unseparated": {}
+    },
+    {
+      "start": "brace",
+      "end": "kneel",
+      "endpoint_error_mm": 4.547473508864641e-13,
+      "max_link_error_mm": 2.8421709430404007e-13,
+      "min_body_z_mm": -7.105427357601002e-15,
+      "unseparated": {}
+    },
+    {
+      "start": "kneel",
+      "end": "rise",
+      "endpoint_error_mm": 4.547473508864641e-13,
+      "max_link_error_mm": 2.8421709430404007e-13,
+      "min_body_z_mm": -7.105427357601002e-15,
+      "unseparated": {}
+    },
+    {
+      "start": "rise",
+      "end": "stand",
+      "endpoint_error_mm": 0.0,
+      "max_link_error_mm": 2.2737367544323206e-13,
+      "min_body_z_mm": 0.0,
+      "unseparated": {}
+    }
+  ],
+  "unseparated_pair_intervals": 0,
+  "scope": "Diagnostic sampled path. Interpolated pelvis and ankles, two-link IK, explicit foot lifts at the mat edge. No-slip, force balance, joint limits, cloth, fasteners and full furniture clearances are not validated. Tests nonadjacent body envelopes, mat, deck, left roll bounding box and floor. R08 laptop and keys tested only during arm retraction. A failed separation needs review. No conclusion about unobserved fractions."
+}

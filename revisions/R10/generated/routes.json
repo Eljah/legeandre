@@ -1,0 +1,312 @@
+[
+  {
+    "id": "W01_POWER_TO_DESK",
+    "points_mm": [
+      [
+        800,
+        -570,
+        136
+      ],
+      [
+        941,
+        -558,
+        152
+      ],
+      [
+        1090,
+        -545,
+        222
+      ],
+      [
+        1190,
+        -532,
+        460
+      ],
+      [
+        1220,
+        -445,
+        507
+      ],
+      [
+        1260,
+        -330,
+        524
+      ],
+      [
+        1260,
+        -195,
+        536
+      ]
+    ],
+    "source": "J10_EXTERNAL",
+    "end": "notebook power",
+    "disconnect": "left plug",
+    "length_mm": 927.835,
+    "sleeve_length_mm": 930,
+    "sleeve_width_mm": 23,
+    "service_mm": 250,
+    "minimum_blank_mm": 1275,
+    "status": "planning only, verify ports, lead lengths, bends and strain relief on mockup"
+  },
+  {
+    "id": "W02_USB_DATA",
+    "points_mm": [
+      [
+        800,
+        -540,
+        106
+      ],
+      [
+        942,
+        -525,
+        134
+      ],
+      [
+        1060,
+        -512,
+        277
+      ],
+      [
+        1105,
+        -508,
+        470
+      ],
+      [
+        1150,
+        -405,
+        515
+      ],
+      [
+        1175,
+        -330,
+        530
+      ],
+      [
+        1175,
+        -195,
+        516
+      ]
+    ],
+    "source": "J10_EXTERNAL",
+    "end": "notebook data",
+    "disconnect": "left plug",
+    "length_mm": 866.847,
+    "sleeve_length_mm": 870,
+    "sleeve_width_mm": 23,
+    "service_mm": 250,
+    "minimum_blank_mm": 1200,
+    "status": "planning only, verify ports, lead lengths, bends and strain relief on mockup"
+  },
+  {
+    "id": "W03_BACK_HEATER",
+    "points_mm": [
+      [
+        720,
+        -505,
+        98
+      ],
+      [
+        724,
+        -422,
+        105
+      ],
+      [
+        690,
+        -362,
+        175
+      ],
+      [
+        680,
+        -295,
+        277
+      ],
+      [
+        771.86,
+        -210,
+        401.45
+      ]
+    ],
+    "source": "J10_EXTERNAL",
+    "end": "EH08_BACK_CASSETTE",
+    "disconnect": "external",
+    "length_mm": 480.598,
+    "sleeve_length_mm": 485,
+    "sleeve_width_mm": 23,
+    "service_mm": 120,
+    "minimum_blank_mm": 700,
+    "status": "planning only, verify ports, lead lengths, bends and strain relief on mockup"
+  },
+  {
+    "id": "W04_SEAT_HEATER",
+    "points_mm": [
+      [
+        790,
+        -505,
+        90
+      ],
+      [
+        894,
+        -380,
+        92
+      ],
+      [
+        1040,
+        -310,
+        98
+      ],
+      [
+        1100,
+        -210,
+        108
+      ]
+    ],
+    "source": "J10_EXTERNAL",
+    "end": "EH08_SEAT_CASSETTE",
+    "disconnect": "external",
+    "length_mm": 441.691,
+    "sleeve_length_mm": 445,
+    "sleeve_width_mm": 23,
+    "service_mm": 120,
+    "minimum_blank_mm": 650,
+    "status": "planning only, verify ports, lead lengths, bends and strain relief on mockup"
+  },
+  {
+    "id": "W05_BACK_NTC",
+    "points_mm": [
+      [
+        675,
+        -505,
+        150
+      ],
+      [
+        651,
+        -420,
+        173
+      ],
+      [
+        622,
+        -310,
+        302
+      ],
+      [
+        743.1800000000001,
+        -210,
+        442.40999999999997
+      ]
+    ],
+    "source": "J10_EXTERNAL",
+    "end": "EH08_BACK_CASSETTE",
+    "disconnect": "external",
+    "length_mm": 473.975,
+    "sleeve_length_mm": 475,
+    "sleeve_width_mm": 23,
+    "service_mm": 120,
+    "minimum_blank_mm": 675,
+    "status": "planning only, verify ports, lead lengths, bends and strain relief on mockup"
+  },
+  {
+    "id": "W06_SEAT_NTC",
+    "points_mm": [
+      [
+        765,
+        -505,
+        117
+      ],
+      [
+        900,
+        -389,
+        116
+      ],
+      [
+        1135,
+        -355,
+        114
+      ],
+      [
+        1230,
+        -210,
+        108
+      ]
+    ],
+    "source": "J10_EXTERNAL",
+    "end": "EH08_SEAT_CASSETTE",
+    "disconnect": "external",
+    "length_mm": 588.903,
+    "sleeve_length_mm": 590,
+    "sleeve_width_mm": 23,
+    "service_mm": 120,
+    "minimum_blank_mm": 800,
+    "status": "planning only, verify ports, lead lengths, bends and strain relief on mockup"
+  },
+  {
+    "id": "W07_Z01_INTERLOCK",
+    "points_mm": [
+      [
+        734,
+        -505,
+        75
+      ],
+      [
+        860,
+        -393,
+        73
+      ],
+      [
+        878,
+        0,
+        78
+      ],
+      [
+        900,
+        291,
+        78
+      ],
+      [
+        1010,
+        389,
+        85
+      ],
+      [
+        1035,
+        394,
+        125
+      ],
+      [
+        1035,
+        394,
+        258
+      ],
+      [
+        1035,
+        368,
+        319
+      ],
+      [
+        1035,
+        298,
+        345
+      ]
+    ],
+    "source": "J10_EXTERNAL",
+    "end": "Z01",
+    "disconnect": "manual at outside of roll (1035,394,258) before removing right bolster",
+    "length_mm": 1322.774,
+    "sleeve_length_mm": 1330,
+    "sleeve_width_mm": 23,
+    "service_mm": 180,
+    "minimum_blank_mm": 1700,
+    "status": "planning only, verify ports, lead lengths, bends and strain relief on mockup",
+    "sections": [
+      {
+        "axis_mm": 1181.792,
+        "sleeve_mm": 1185,
+        "minimum_blank_mm": 1375
+      },
+      {
+        "axis_mm": 140.982,
+        "sleeve_mm": 145,
+        "minimum_blank_mm": 325
+      }
+    ]
+  }
+]

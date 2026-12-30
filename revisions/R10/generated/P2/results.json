@@ -1,0 +1,68 @@
+{
+  "release": "P2 cold mock-up only",
+  "production_approved": false,
+  "fit_tested": false,
+  "source_sha256": "91863aac56e37f34ccbdcd80b85c23c9e9cd0031bf9a529ff246b16507b670b0",
+  "patterns": 137,
+  "copies": 137,
+  "shells": 18,
+  "shell_pieces": 55,
+  "seams": 61,
+  "seam_segments": 709,
+  "max_seam_mismatch_mm": 2.2737367544323206e-12,
+  "max_principal_pct": 1.2323475573339238e-12,
+  "max_reverse_pct": 1.2434497875801753e-12,
+  "triangles": 690,
+  "hardware": {
+    "service_zipper": 14,
+    "zipper": 3,
+    "release": 15,
+    "sew": 8,
+    "hinge": 1,
+    "sleeve": 7
+  },
+  "joint_groups": [
+    [
+      "B10_L",
+      "B10_LUMBAR",
+      "B10_R",
+      "B10_RAMP",
+      "E10_MAT",
+      "F10_DECK",
+      "F10_FOOT0",
+      "F10_FOOT1",
+      "F10_FOOT2",
+      "H10_ARCH",
+      "H10_REAR",
+      "K10_BRIDGE",
+      "K10_BROW",
+      "K10_L",
+      "K10_R",
+      "L10_QUILT",
+      "L10_TOE",
+      "S10_SHOULDER"
+    ]
+  ],
+  "external_joins": 27,
+  "max_station_gap_mm": 4.831690603168681e-13,
+  "free_pull_before_fixation_mm": {
+    "Z05a": 92.46771650297609,
+    "Z05b": 97.46771650297609
+  },
+  "marks": {
+    "NOTCH": 962,
+    "ATTACHMENT": 574
+  },
+  "roll_m": {
+    "outer": 24.62189508392316,
+    "technical": 8.209244005096453,
+    "lining": 2.373,
+    "webbing": 1.5
+  },
+  "dxf_readback": 137,
+  "pdf": "Lezhandr_R10_P2_1to1.pdf",
+  "pdf_pages_checked": 138,
+  "unmatched_edges": [],
+  "narrow_shells": [],
+  "issues": []
+}
