@@ -1,0 +1,38 @@
+{
+  "revision": "R10",
+  "mode": "SIMULATION_ONLY",
+  "physical_outputs": false,
+  "hardware_qualified": false,
+  "supports_h1": false,
+  "channels": {
+    "back": {"envelope": "EH08_BACK_CASSETTE", "L_m": 0.500, "W_m": 0.420, "limit_W": 20, "power": "W03_BACK_HEATER", "ntc": "W05_BACK_NTC"},
+    "seat": {"envelope": "EH08_SEAT_CASSETTE", "L_m": 0.365, "W_m": 0.420, "limit_W": 20, "power": "W04_SEAT_HEATER", "ntc": "W06_SEAT_NTC"}
+  },
+  "routes": {
+    "W01_POWER_TO_DESK": ["DESK_POWER_LINK"],
+    "W02_USB_DATA": ["DESK_DATA_LINK"],
+    "W03_BACK_HEATER": ["BACK_H_PLUS", "BACK_H_SWITCHED_RETURN", "BACK_NC_IN", "BACK_NC_OUT"],
+    "W04_SEAT_HEATER": ["SEAT_H_PLUS", "SEAT_H_SWITCHED_RETURN", "SEAT_NC_IN", "SEAT_NC_OUT"],
+    "W05_BACK_NTC": ["BACK_A", "BACK_A_RETURN", "BACK_B", "BACK_B_RETURN"],
+    "W06_SEAT_NTC": ["SEAT_A", "SEAT_A_RETURN", "SEAT_B", "SEAT_B_RETURN"],
+    "W07_Z01_INTERLOCK": ["Z01_NC_IN", "Z01_NC_OUT", "Z01_AUX", "Z01_AUX_RETURN"]
+  },
+  "cutout_contacts": ["LOCAL_STOP", "Z01", "DEPLOYED", "DRY", "LIMIT_BACK", "LIMIT_SEAT"],
+  "controller": {
+    "nominal_supply_V": 12, "target_C": 31, "trip_C": 37, "proportional_per_K": 0.15,
+    "link_ms": 1000, "max_sample_age_ms": 250, "watchdog_ms": 350,
+    "work_ms": 1800000, "preheat_ms": 600000, "sleep_W": 0
+  },
+  "thermal": {
+    "upper_area_m2": 4.83889481114688, "base_equivalent_area_m2": 1.616,
+    "air_target_C": 26, "body_sensible_W": 55, "skin_boundary_C": 33,
+    "laptop_W": 35, "direct_laptop_link_W_K": 0, "retained_fractions": [0, 0.15, 0.30],
+    "outside_C": [0, 10, 20], "ventilation_m3_h": [4, 10, 20],
+    "air_density_kg_m3": 1.2, "cp_air_J_kgK": 1005,
+    "quilt_R": [0.8, 1.2, 1.6], "seam_R": 0.22, "seam_fraction": 0.04, "surface_R": 0.18,
+    "base_R": 1.28, "other_W_K": 0.25,
+    "lining_R": [0.12, 0.35, 0.75], "mat_back_R": 0.45, "mat_air_R": 0.18,
+    "mat_air_fractions": [0, 0.15, 0.30],
+    "k_times_thickness_W_K": 0.006, "unheated_strip_m": 0.020, "dx_m": 0.005
+  }
+}
