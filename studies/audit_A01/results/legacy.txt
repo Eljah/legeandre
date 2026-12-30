@@ -1,0 +1,96 @@
+PASS boot-off
+PASS no-remote-arm
+PASS arm-not-in-protocol
+PASS valid-start-heats
+PASS start-cannot-renew
+PASS stop-immediate
+PASS stop-disarms
+PASS second-sensor-overheat
+PASS stop-cannot-clear-fault
+PASS each-sensor-disconnection
+PASS each-sensor-disconnection
+PASS each-sensor-disconnection
+PASS each-sensor-disconnection
+PASS each-sensor-disconnection
+PASS each-sensor-disconnection
+PASS each-sensor-disconnection
+PASS each-sensor-disconnection
+PASS each-sensor-hotspot
+PASS each-sensor-hotspot
+PASS each-sensor-hotspot
+PASS each-sensor-hotspot
+PASS each-sensor-hotspot
+PASS each-sensor-hotspot
+PASS each-sensor-hotspot
+PASS each-sensor-hotspot
+PASS pair-mismatch
+PASS physical-interlock
+PASS physical-interlock
+PASS physical-interlock
+PASS lost-link-5s
+PASS control-task-stall
+PASS stale-sample
+PASS heater-voltage-range
+PASS heater-voltage-range
+PASS heater-voltage-range
+PASS battery-voltage-range
+PASS battery-voltage-range
+PASS battery-voltage-range
+PASS invalid-command-rejected
+PASS invalid-command-rejected
+PASS invalid-command-rejected
+PASS invalid-command-rejected
+PASS invalid-command-rejected
+PASS invalid-command-rejected
+PASS invalid-command-rejected
+PASS sleep-always-unheated
+PASS 30min-hard-deadline
+PASS arm-expires
+PASS physical-reset-only
+PASS millis-rollover
+TOTAL 50 PASS
+one_way_loss t_ms=12000 mode=WORK relay_request=1 fault=NONE
+one_way_loss t_ms=16900 mode=WORK relay_request=1 fault=NONE
+one_way_loss t_ms=17000 mode=FAULT relay_request=0 fault=LINK_TIMEOUT
+sensor_pair_0=32,39 output=H1 S WORK NONE 0 32.0 25.0 25.0 25.0 25.60 12.00 0 100 100 100
+sensor_pair_0=32,40 output=H1 S FAULT OVERTEMP 0 32.0 25.0 25.0 25.0 25.60 12.00 0 0 0 0
+PASS decode-status
+PASS decode-duty
+PASS start-frame
+PASS bad-frame-rejected
+PASS bad-frame-rejected
+PASS bad-frame-rejected
+PASS bad-frame-rejected
+PASS bad-target-rejected
+PASS bad-target-rejected
+PASS bad-target-rejected
+PASS bad-target-rejected
+PASS nan-displayed-as-fault
+TOTAL 12 PASS
+R01 native core simulator on 127.0.0.1:18765
+PASS boot-is-off
+PASS remote-start-cannot-arm
+PASS physical-arm-window
+PASS work-reaches-real-core
+PASS stop-deenergizes
+PASS stop-consumes-arm
+PASS rearm-before-SENSOR
+PASS work-before-SENSOR
+PASS fault-SENSOR
+PASS fault-latched-SENSOR
+PASS rearm-before-FOLD
+PASS work-before-FOLD
+PASS fault-FOLD
+PASS fault-latched-FOLD
+PASS rearm-before-WET
+PASS work-before-WET
+PASS fault-WET
+PASS fault-latched-WET
+PASS rearm-for-preheat
+PASS preheat-reaches-core
+PASS sleep-disables-heating
+PASS rearm-for-link-test
+PASS work-before-link-loss
+PASS lost-heartbeat-safe-off
+PASS reconnect-starts-off
+TOTAL 25 PASS

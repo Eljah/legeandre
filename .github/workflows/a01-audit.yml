@@ -1,0 +1,48 @@
+name: A01 independent engineering review
+on:
+  push:
+    branches: ['audit/a01-20261230']
+    paths: ['studies/audit_A01/**', '.github/workflows/a01-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify historical files and rerun controller tests
+        run: |
+          mkdir -p /tmp/A01
+          python studies/audit_A01/snapshot.py > /tmp/A01/snapshot.json
+          bash studies/audit_A01/check_legacy.sh | tee /tmp/A01/legacy.txt
+          diff -u studies/audit_A01/results/legacy.txt /tmp/A01/legacy.txt
+      - name: Install CAD and numerical packages
+        run: |
+          python -m pip install cadquery==2.7.0 vtk==9.3.1 numpy==2.3.5 scipy==1.17.0
+      - name: Recompute the engineering checks
+        run: |
+          python studies/audit_A01/step_check.py > /tmp/A01/step.json
+          cat /tmp/A01/step.json
+          git diff --exit-code HEAD -- revisions studies/exit_E01
+          echo "Reproducing a design conflict is a successful audit, not acceptance of the design." >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: A01-review-results
+          path: /tmp/A01
+          retention-days: 30

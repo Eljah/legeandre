@@ -1,0 +1,130 @@
+{
+  "scope": "R08 STEP interior and open. Pairwise volumes must not be summed. No contact physics.",
+  "cadquery": "2.7.0",
+  "traces": [
+    {
+      "cable": "W01_POWER_TO_DESK",
+      "nearest_frame": "D_JOINT_1",
+      "axis_distance_mm": 69.8478,
+      "nominal_clearance_mm": 66.8478
+    },
+    {
+      "cable": "W02_USB_DATA",
+      "nearest_frame": "D_C2_CANTILEVER",
+      "axis_distance_mm": 49.7853,
+      "nominal_clearance_mm": 46.7853
+    },
+    {
+      "cable": "W03_BACK_HEATER",
+      "nearest_frame": "D_BASE_CROSS_955.0",
+      "axis_distance_mm": 245.4497,
+      "nominal_clearance_mm": 242.4497
+    },
+    {
+      "cable": "W04_SEAT_HEATER",
+      "nearest_frame": "D_BASE_LONG_-1",
+      "axis_distance_mm": 33.6886,
+      "nominal_clearance_mm": 30.6886
+    },
+    {
+      "cable": "W05_BACK_NTC",
+      "nearest_frame": "D_BASE_CROSS_955.0",
+      "axis_distance_mm": 251.168,
+      "nominal_clearance_mm": 248.168
+    },
+    {
+      "cable": "W06_SEAT_NTC",
+      "nearest_frame": "D_BASE_CROSS_1120",
+      "axis_distance_mm": 56.0304,
+      "nominal_clearance_mm": 53.0304
+    }
+  ],
+  "cassette_minimum_mm": {
+    "EH08_BACK_CASSETTE": 15.0,
+    "EH08_SEAT_CASSETTE": 14.5
+  },
+  "tray_cantilever_cm3": {
+    "0": [
+      6.07446,
+      11.3485
+    ],
+    "40": [
+      2.68372,
+      6.50187
+    ],
+    "80": [
+      1.07714,
+      6.45285
+    ]
+  },
+  "laptop_body_cm3": {
+    "M_FOREARM-1": 116.26759,
+    "M_HAND-1": 92.03235,
+    "M_FOREARM1": 116.26759,
+    "M_HAND1": 92.03235
+  },
+  "riser_clearance_mm": {
+    "RUBBER_RISER_1130_-177": [
+      9.45766,
+      0.30271
+    ],
+    "RUBBER_RISER_1130_177": [
+      9.45766,
+      0.30271
+    ],
+    "RUBBER_RISER_1310_-177": [
+      9.45766,
+      0.30271
+    ],
+    "RUBBER_RISER_1310_177": [
+      9.45766,
+      0.30271
+    ]
+  },
+  "EH08_BACK_CASSETTE": {
+    "M_TORSO": 15.0,
+    "M_PELVIS": 15.85461,
+    "M_NECK": 105.476071,
+    "M_HEAD": 233.3574,
+    "M_ARM-1": 61.56657,
+    "M_FOREARM-1": 70.56657,
+    "M_HAND-1": 341.245335,
+    "M_THIGH-1": 53.786066,
+    "M_SHIN-1": 566.665163,
+    "M_FOOT-1": 1041.488495,
+    "M_ARM1": 61.56657,
+    "M_FOREARM1": 70.56657,
+    "M_HAND1": 341.245335,
+    "M_THIGH1": 53.786066,
+    "M_SHIN1": 566.665163,
+    "M_FOOT1": 1041.488495
+  },
+  "EH08_SEAT_CASSETTE": {
+    "M_TORSO": 75.428734,
+    "M_PELVIS": 14.5,
+    "M_NECK": 634.254025,
+    "M_HEAD": 751.865747,
+    "M_ARM-1": 289.207654,
+    "M_FOREARM-1": 298.207654,
+    "M_HAND-1": 387.139517,
+    "M_THIGH-1": 36.5,
+    "M_SHIN-1": 235.745368,
+    "M_FOOT-1": 672.443461,
+    "M_ARM1": 289.207654,
+    "M_FOREARM1": 298.207654,
+    "M_HAND1": 387.139517,
+    "M_THIGH1": 36.5,
+    "M_SHIN1": 235.745368,
+    "M_FOOT1": 672.443461
+  },
+  "quilt_torso_cm3": 1095.24363,
+  "blanket_vs_frame_cm3": {
+    "D_C1_CANTILEVER": 74.28704,
+    "D_C2_CANTILEVER": 0.0,
+    "D_C1_LEFT_COLUMN": 8.33539,
+    "D_C2_LEFT_COLUMN": 11.06464
+  },
+  "desk_spacers_in_R08": [],
+  "open_has_heaters": false,
+  "interior_has_cover": false
+}
