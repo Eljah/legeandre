@@ -9,7 +9,7 @@
   "legacy_fourth_channel_disabled_in_firmware": false,
   "production_ready": false,
   "thermal_revision": "R10_SIMULATION",
-  "pattern_release": "R10_P2_COLD_PROTOTYPE",
+  "pattern_release": "R10_P3_COLD_PROTOTYPE",
   "passive_laptop_metal_link_enabled": false,
   "control_simulation": "R10",
   "assisted_exit_only": true,

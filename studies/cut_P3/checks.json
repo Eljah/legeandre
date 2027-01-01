@@ -1,0 +1,42 @@
+{
+  "release": "P3",
+  "model": "R10",
+  "references": "H02",
+  "prototype_heating_enabled": false,
+  "production_ready": false,
+  "assisted_exit_only": true,
+  "atlas_A3": 20,
+  "plotter_pages": 134,
+  "max_sheet_width_mm": 1383.885,
+  "max_sheet_length_mm": 3807.244,
+  "pieces": 133,
+  "covers": 18,
+  "seam_pairs": 61,
+  "segment_pairs": 709,
+  "paired_notches": 481,
+  "verified_labels": 1528,
+  "REF_only": 6,
+  "counts": {
+    "outer": 49,
+    "technical": 52,
+    "lining": 14,
+    "webbing": 18
+  },
+  "length_mm": {
+    "outer": 17949.153,
+    "technical": 5242.0,
+    "lining": 2064.0,
+    "webbing": 3395
+  },
+  "inputs_sha256": {
+    "revisions/R10/generated/P2/pieces.json": "2426f8b2f5fa1660de9196d2f84a4b1f1033bfed882b75269c78d639bc43f35e",
+    "revisions/R10/generated/P2/seams.json": "32597297de3f03c270df80ad435944866f202b109ab712d7dd8f34c494e00d26",
+    "revisions/R10/generated/P2/sew_pairs.csv": "fefcc885a24b08998e82ee2447a847a496c4297181f1833154d7959a3662b65d",
+    "revisions/R10/generated/P2/hardware.csv": "f5396817f0d4b8c4cef08b2e55b269589e59be040fd4eedaba6ee8a18ceaa675",
+    "revisions/R10/generated/P2/hardware.json": "43d6d182f46d6b12e9ef7797f2a8560a4bf9a08b2d6cc87a64a008a4de4a5f63",
+    "revisions/R10/generated/panels.json": "91863aac56e37f34ccbdcd80b85c23c9e9cd0031bf9a529ff246b16507b670b0",
+    "revisions/R10/generated/inserts.csv": "5654a55da7c1984e972d4f9f73b52fb7fa4462e041ba661447678010ec1c288d",
+    "studies/heat_H02/cad/results.json": "32e841069d83596eed53c6a4b44c03f0cdd112d59f7db5084997051cc2f31443",
+    "studies/heat_H02/cad/H02_ports.svg": "d2917776ed12558608bb538b84a79f9237d9ae44d6691bef795ebba23aceaf84"
+  }
+}
